@@ -1,0 +1,688 @@
+{
+ "meta": {
+  "cohort": "2019",
+  "model": "claude-opus-5-5",
+  "runs": 3,
+  "batch_id": "msgbatch_016BNQw8HDHYZqjpSzr7hvBg",
+  "requests": 12,
+  "input_tokens": 15636,
+  "output_tokens": 1158,
+  "cost_usd": 0.0429
+ },
+ "records": [
+  {
+   "key": "de-personio",
+   "country": "DE",
+   "company": "Personio",
+   "site": "https://www.personio.de",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-contentful",
+   "country": "DE",
+   "company": "Contentful",
+   "site": "https://www.contentful.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-staffbase",
+   "country": "DE",
+   "company": "Staffbase",
+   "site": "https://staffbase.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-commercetools",
+   "country": "DE",
+   "company": "commercetools",
+   "site": "https://commercetools.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-sennder",
+   "country": "DE",
+   "company": "sennder",
+   "site": "https://www.sennder.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-forto",
+   "country": "DE",
+   "company": "Forto",
+   "site": "https://forto.com",
+   "page": "https://forto.com/de/impressum/#archived-20200930093400",
+   "candidates": [
+    "DE306034628"
+   ],
+   "reads": [
+    {
+     "legal_name": "Forto GmbH",
+     "tax_id_as_printed": "DE306034628",
+     "label_as_printed": "Umsatzsteuer-Identifikationsnummer gemäß §27a Umsatzsteuergesetz:",
+     "other_entities": true,
+     "problems": []
+    },
+    {
+     "legal_name": "Forto GmbH",
+     "tax_id_as_printed": "DE306034628",
+     "label_as_printed": "Umsatzsteuer-Identifikationsnummer gemäß §27a Umsatzsteuergesetz:",
+     "other_entities": true,
+     "problems": []
+    },
+    {
+     "legal_name": "Forto GmbH",
+     "tax_id_as_printed": "DE306034628",
+     "label_as_printed": "Umsatzsteuer-Identifikationsnummer gemäß §27a Umsatzsteuergesetz:",
+     "other_entities": true,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "DE306034628",
+   "legal_name": "Forto GmbH",
+   "label_as_printed": "Umsatzsteuer-Identifikationsnummer gemäß §27a Umsatzsteuergesetz:",
+   "other_entities": true,
+   "parsed": {
+    "country": "DE",
+    "raw": "DE306034628",
+    "compact": "DE306034628",
+    "number": "306034628",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "de-pitch",
+   "country": "DE",
+   "company": "Pitch",
+   "site": "https://pitch.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-n26",
+   "country": "DE",
+   "company": "N26",
+   "site": "https://n26.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-trade-republic",
+   "country": "DE",
+   "company": "Trade Republic",
+   "site": "https://traderepublic.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-scalable-capital",
+   "country": "DE",
+   "company": "Scalable Capital",
+   "site": "https://de.scalable.capital",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-babbel",
+   "country": "DE",
+   "company": "Babbel",
+   "site": "https://www.babbel.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-ecosia",
+   "country": "DE",
+   "company": "Ecosia",
+   "site": "https://www.ecosia.org",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-deepl",
+   "country": "DE",
+   "company": "DeepL",
+   "site": "https://www.deepl.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-raisin",
+   "country": "DE",
+   "company": "Raisin",
+   "site": "https://www.raisin.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-tado",
+   "country": "DE",
+   "company": "tado",
+   "site": "https://www.tado.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-moss",
+   "country": "DE",
+   "company": "Moss",
+   "site": "https://www.getmoss.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-candis",
+   "country": "DE",
+   "company": "Candis",
+   "site": "https://www.candis.io",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-billie",
+   "country": "DE",
+   "company": "Billie",
+   "site": "https://www.billie.io",
+   "page": "https://www.billie.io/impressum/#archived-20190507234854",
+   "candidates": [
+    "DE310295470"
+   ],
+   "reads": [
+    {
+     "legal_name": "Billie GmbH",
+     "tax_id_as_printed": "DE310295470",
+     "label_as_printed": "Ust.-ID:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Billie GmbH",
+     "tax_id_as_printed": "DE310295470",
+     "label_as_printed": "Ust.-ID:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Billie GmbH",
+     "tax_id_as_printed": "DE310295470",
+     "label_as_printed": "Ust.-ID:",
+     "other_entities": false,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "DE310295470",
+   "legal_name": "Billie GmbH",
+   "label_as_printed": "Ust.-ID:",
+   "other_entities": false,
+   "parsed": {
+    "country": "DE",
+    "raw": "DE310295470",
+    "compact": "DE310295470",
+    "number": "310295470",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "de-mondu",
+   "country": "DE",
+   "company": "Mondu",
+   "site": "https://www.mondu.ai",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-finn",
+   "country": "DE",
+   "company": "FINN",
+   "site": "https://www.finn.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-enpal",
+   "country": "DE",
+   "company": "Enpal",
+   "site": "https://www.enpal.de",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-1komma5",
+   "country": "DE",
+   "company": "1KOMMA5",
+   "site": "https://1komma5.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-idealo",
+   "country": "DE",
+   "company": "idealo",
+   "site": "https://www.idealo.de",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-auto1-group",
+   "country": "DE",
+   "company": "AUTO1 Group",
+   "site": "https://www.auto1-group.com",
+   "page": "https://www.auto1-group.com/imprint/#archived-20180906022921",
+   "candidates": [
+    "DE286118911"
+   ],
+   "reads": [
+    {
+     "legal_name": "AUTO1 Group GmbH",
+     "tax_id_as_printed": "DE286118911",
+     "label_as_printed": "VAT registration number:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "AUTO1 Group GmbH",
+     "tax_id_as_printed": "DE286118911",
+     "label_as_printed": "VAT registration number:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "AUTO1 Group GmbH",
+     "tax_id_as_printed": "DE286118911",
+     "label_as_printed": "VAT registration number:",
+     "other_entities": false,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "DE286118911",
+   "legal_name": "AUTO1 Group GmbH",
+   "label_as_printed": "VAT registration number:",
+   "other_entities": false,
+   "parsed": {
+    "country": "DE",
+    "raw": "DE286118911",
+    "compact": "DE286118911",
+    "number": "286118911",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "de-teamviewer",
+   "country": "DE",
+   "company": "TeamViewer",
+   "site": "https://www.teamviewer.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-shopware",
+   "country": "DE",
+   "company": "Shopware",
+   "site": "https://www.shopware.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-spryker",
+   "country": "DE",
+   "company": "Spryker",
+   "site": "https://spryker.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-datev",
+   "country": "DE",
+   "company": "DATEV",
+   "site": "https://www.datev.de",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-sevdesk",
+   "country": "DE",
+   "company": "sevDesk",
+   "site": "https://sevdesk.de",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-lexoffice",
+   "country": "DE",
+   "company": "lexoffice",
+   "site": "https://www.lexoffice.de",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-blinkist",
+   "country": "DE",
+   "company": "Blinkist",
+   "site": "https://www.blinkist.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-getyourguide-deutschland",
+   "country": "DE",
+   "company": "GetYourGuide Deutschland",
+   "site": "https://www.getyourguide.de",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-hellofresh",
+   "country": "DE",
+   "company": "HelloFresh",
+   "site": "https://www.hellofresh.de",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-zalando",
+   "country": "DE",
+   "company": "Zalando",
+   "site": "https://www.zalando.de",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-delivery-hero",
+   "country": "DE",
+   "company": "Delivery Hero",
+   "site": "https://www.deliveryhero.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-flixbus",
+   "country": "DE",
+   "company": "FlixBus",
+   "site": "https://www.flixbus.de",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-mytheresa",
+   "country": "DE",
+   "company": "Mytheresa",
+   "site": "https://www.mytheresa.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-westwing",
+   "country": "DE",
+   "company": "Westwing",
+   "site": "https://www.westwing.de",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-solaris",
+   "country": "DE",
+   "company": "Solaris",
+   "site": "https://www.solarisgroup.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-taxfix",
+   "country": "DE",
+   "company": "Taxfix",
+   "site": "https://taxfix.de",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-doctolib-deutschland",
+   "country": "DE",
+   "company": "Doctolib Deutschland",
+   "site": "https://www.doctolib.de",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-usercentrics",
+   "country": "DE",
+   "company": "Usercentrics",
+   "site": "https://usercentrics.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-leapsome",
+   "country": "DE",
+   "company": "Leapsome",
+   "site": "https://www.leapsome.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-factorial-deutschland",
+   "country": "DE",
+   "company": "Factorial Deutschland",
+   "site": "https://factorialhr.de",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "at-bitpanda",
+   "country": "AT",
+   "company": "Bitpanda",
+   "site": "https://www.bitpanda.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "at-gostudent",
+   "country": "AT",
+   "company": "GoStudent",
+   "site": "https://www.gostudent.org",
+   "page": "https://www.gostudent.org/impressum#archived-20190722062454",
+   "candidates": [
+    "ATU70362118"
+   ],
+   "reads": [
+    {
+     "legal_name": "GoStudent GmbH",
+     "tax_id_as_printed": "ATU70362118",
+     "label_as_printed": "UID-Nr.:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "GoStudent GmbH",
+     "tax_id_as_printed": "ATU70362118",
+     "label_as_printed": "UID-Nr.:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "GoStudent GmbH",
+     "tax_id_as_printed": "ATU70362118",
+     "label_as_printed": "UID-Nr.:",
+     "other_entities": false,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "ATU70362118",
+   "legal_name": "GoStudent GmbH",
+   "label_as_printed": "UID-Nr.:",
+   "other_entities": false,
+   "parsed": {
+    "country": "AT",
+    "raw": "ATU70362118",
+    "compact": "ATU70362118",
+    "number": "70362118",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "at-refurbed",
+   "country": "AT",
+   "company": "refurbed",
+   "site": "https://www.refurbed.at",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "at-tourradar",
+   "country": "AT",
+   "company": "TourRadar",
+   "site": "https://www.tourradar.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "at-storyblok",
+   "country": "AT",
+   "company": "Storyblok",
+   "site": "https://www.storyblok.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "at-anyline",
+   "country": "AT",
+   "company": "Anyline",
+   "site": "https://anyline.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "at-prewave",
+   "country": "AT",
+   "company": "Prewave",
+   "site": "https://www.prewave.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "at-byrd",
+   "country": "AT",
+   "company": "byrd",
+   "site": "https://getbyrd.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "at-tricentis",
+   "country": "AT",
+   "company": "Tricentis",
+   "site": "https://www.tricentis.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  }
+ ]
+}

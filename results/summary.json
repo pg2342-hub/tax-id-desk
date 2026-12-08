@@ -14,11 +14,11 @@
    "funnel": {
     "companies": 92,
     "page_with_id": 56,
-    "extracted": 54,
-    "reads_disagree": 2,
-    "format_valid": 54,
-    "checksum_ok": 54,
-    "authority_valid": 54
+    "extracted": 55,
+    "reads_disagree": 0,
+    "format_valid": 55,
+    "checksum_ok": 55,
+    "authority_valid": 55
    },
    "by_country": {
     "DE": {
@@ -49,20 +49,20 @@
     },
     "NO": {
      "companies": 23,
-     "checked": 8,
+     "checked": 9,
      "statuses": {
-      "VALID": 8
+      "VALID": 9
      },
      "actions": {
-      "Auto": 8
+      "Auto": 9
      },
      "name_check": {
-      "matches": 8
+      "matches": 9
      }
     }
    },
    "actions": {
-    "Auto": 54
+    "Auto": 55
    },
    "tax_changes": 0,
    "records": [
@@ -81,8 +81,8 @@
      "format_status": "Valid",
      "authority": "VIES",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:37:53+00:00",
-     "proof": "2026-12-08T10:37:53.602Z",
+     "checked_at": "2026-12-08T15:48:44+00:00",
+     "proof": "2026-12-08T15:48:44.419Z",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -110,8 +110,8 @@
      "format_status": "Valid",
      "authority": "VIES",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:37:57+00:00",
-     "proof": "2026-12-08T10:37:57.347Z",
+     "checked_at": "2026-12-08T15:48:46+00:00",
+     "proof": "2026-12-08T15:48:46.001Z",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -139,8 +139,8 @@
      "format_status": "Valid",
      "authority": "VIES",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:38:00+00:00",
-     "proof": "2026-12-08T10:38:00.801Z",
+     "checked_at": "2026-12-08T15:48:47+00:00",
+     "proof": "2026-12-08T15:48:47.638Z",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -168,8 +168,8 @@
      "format_status": "Valid",
      "authority": "VIES",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:38:03+00:00",
-     "proof": "2026-12-08T10:38:03.578Z",
+     "checked_at": "2026-12-08T15:48:49+00:00",
+     "proof": "2026-12-08T15:48:49.225Z",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -197,8 +197,8 @@
      "format_status": "Valid",
      "authority": "VIES",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:38:06+00:00",
-     "proof": "2026-12-08T10:38:06.245Z",
+     "checked_at": "2026-12-08T15:48:50+00:00",
+     "proof": "2026-12-08T15:48:50.809Z",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -226,8 +226,8 @@
      "format_status": "Valid",
      "authority": "VIES",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:38:08+00:00",
-     "proof": "2026-12-08T10:38:08.795Z",
+     "checked_at": "2026-12-08T15:48:52+00:00",
+     "proof": "2026-12-08T15:48:52.415Z",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -255,8 +255,8 @@
      "format_status": "Valid",
      "authority": "VIES",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:38:11+00:00",
-     "proof": "2026-12-08T10:38:11.744Z",
+     "checked_at": "2026-12-08T15:48:54+00:00",
+     "proof": "2026-12-08T15:48:54.047Z",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -284,8 +284,8 @@
      "format_status": "Valid",
      "authority": "VIES",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:38:14+00:00",
-     "proof": "2026-12-08T10:38:14.410Z",
+     "checked_at": "2026-12-08T15:48:55+00:00",
+     "proof": "2026-12-08T15:48:55.631Z",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -313,8 +313,8 @@
      "format_status": "Valid",
      "authority": "VIES",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:38:17+00:00",
-     "proof": "2026-12-08T10:38:17.158Z",
+     "checked_at": "2026-12-08T15:48:57+00:00",
+     "proof": "2026-12-08T15:48:57.309Z",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -342,8 +342,8 @@
      "format_status": "Valid",
      "authority": "VIES",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:38:19+00:00",
-     "proof": "2026-12-08T10:38:19.472Z",
+     "checked_at": "2026-12-08T15:48:58+00:00",
+     "proof": "2026-12-08T15:48:58.943Z",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -371,8 +371,8 @@
      "format_status": "Valid",
      "authority": "VIES",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:38:21+00:00",
-     "proof": "2026-12-08T10:38:21.811Z",
+     "checked_at": "2026-12-08T15:49:00+00:00",
+     "proof": "2026-12-08T15:49:00.611Z",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -400,8 +400,8 @@
      "format_status": "Valid",
      "authority": "VIES",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:38:24+00:00",
-     "proof": "2026-12-08T10:38:24.264Z",
+     "checked_at": "2026-12-08T15:49:02+00:00",
+     "proof": "2026-12-08T15:49:02.207Z",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -429,8 +429,8 @@
      "format_status": "Valid",
      "authority": "VIES",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:38:26+00:00",
-     "proof": "2026-12-08T10:38:26.797Z",
+     "checked_at": "2026-12-08T15:49:03+00:00",
+     "proof": "2026-12-08T15:49:03.788Z",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -458,8 +458,8 @@
      "format_status": "Valid",
      "authority": "VIES",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:38:29+00:00",
-     "proof": "2026-12-08T10:38:29.618Z",
+     "checked_at": "2026-12-08T15:49:05+00:00",
+     "proof": "2026-12-08T15:49:05.383Z",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -487,8 +487,8 @@
      "format_status": "Valid",
      "authority": "VIES",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:38:32+00:00",
-     "proof": "2026-12-08T10:38:32.276Z",
+     "checked_at": "2026-12-08T15:49:07+00:00",
+     "proof": "2026-12-08T15:49:07.011Z",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -516,8 +516,8 @@
      "format_status": "Valid",
      "authority": "VIES",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:38:35+00:00",
-     "proof": "2026-12-08T10:38:35.430Z",
+     "checked_at": "2026-12-08T15:49:08+00:00",
+     "proof": "2026-12-08T15:49:08.740Z",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -545,8 +545,8 @@
      "format_status": "Valid",
      "authority": "VIES",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:38:38+00:00",
-     "proof": "2026-12-08T10:38:38.312Z",
+     "checked_at": "2026-12-08T15:49:10+00:00",
+     "proof": "2026-12-08T15:49:10.322Z",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -574,8 +574,8 @@
      "format_status": "Valid",
      "authority": "VIES",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:38:41+00:00",
-     "proof": "2026-12-08T10:38:41.586Z",
+     "checked_at": "2026-12-08T15:49:11+00:00",
+     "proof": "2026-12-08T15:49:11.896Z",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -603,8 +603,8 @@
      "format_status": "Valid",
      "authority": "VIES",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:38:45+00:00",
-     "proof": "2026-12-08T10:38:45.586Z",
+     "checked_at": "2026-12-08T15:49:13+00:00",
+     "proof": "2026-12-08T15:49:13.472Z",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -632,8 +632,8 @@
      "format_status": "Valid",
      "authority": "VIES",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:38:49+00:00",
-     "proof": "2026-12-08T10:38:49.152Z",
+     "checked_at": "2026-12-08T15:49:15+00:00",
+     "proof": "2026-12-08T15:49:15.061Z",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -661,8 +661,8 @@
      "format_status": "Valid",
      "authority": "VIES",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:38:52+00:00",
-     "proof": "2026-12-08T10:38:52.586Z",
+     "checked_at": "2026-12-08T15:49:16+00:00",
+     "proof": "2026-12-08T15:49:16.696Z",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -690,8 +690,8 @@
      "format_status": "Valid",
      "authority": "VIES",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:38:56+00:00",
-     "proof": "2026-12-08T10:38:56.078Z",
+     "checked_at": "2026-12-08T15:49:18+00:00",
+     "proof": "2026-12-08T15:49:18.353Z",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -719,8 +719,8 @@
      "format_status": "Valid",
      "authority": "VIES",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:39:00+00:00",
-     "proof": "2026-12-08T10:39:00.395Z",
+     "checked_at": "2026-12-08T15:49:19+00:00",
+     "proof": "2026-12-08T15:49:19.947Z",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -748,8 +748,8 @@
      "format_status": "Valid",
      "authority": "VIES",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:39:04+00:00",
-     "proof": "2026-12-08T10:39:04.502Z",
+     "checked_at": "2026-12-08T15:49:21+00:00",
+     "proof": "2026-12-08T15:49:21.542Z",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -777,8 +777,8 @@
      "format_status": "Valid",
      "authority": "VIES",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:39:08+00:00",
-     "proof": "2026-12-08T10:39:08.111Z",
+     "checked_at": "2026-12-08T15:49:23+00:00",
+     "proof": "2026-12-08T15:49:23.106Z",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -806,8 +806,8 @@
      "format_status": "Valid",
      "authority": "VIES",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:39:11+00:00",
-     "proof": "2026-12-08T10:39:11.321Z",
+     "checked_at": "2026-12-08T15:49:24+00:00",
+     "proof": "2026-12-08T15:49:24.736Z",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -835,8 +835,8 @@
      "format_status": "Valid",
      "authority": "VIES",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:39:14+00:00",
-     "proof": "2026-12-08T10:39:14.373Z",
+     "checked_at": "2026-12-08T15:49:26+00:00",
+     "proof": "2026-12-08T15:49:26.334Z",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -864,8 +864,8 @@
      "format_status": "Valid",
      "authority": "VIES",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:39:17+00:00",
-     "proof": "2026-12-08T10:39:17.202Z",
+     "checked_at": "2026-12-08T15:49:27+00:00",
+     "proof": "2026-12-08T15:49:27.931Z",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -893,8 +893,8 @@
      "format_status": "Valid",
      "authority": "VIES",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:39:20+00:00",
-     "proof": "2026-12-08T10:39:20.083Z",
+     "checked_at": "2026-12-08T15:49:29+00:00",
+     "proof": "2026-12-08T15:49:29.532Z",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -922,8 +922,8 @@
      "format_status": "Valid",
      "authority": "VIES",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:39:23+00:00",
-     "proof": "2026-12-08T10:39:23.140Z",
+     "checked_at": "2026-12-08T15:49:31+00:00",
+     "proof": "2026-12-08T15:49:31.168Z",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -951,8 +951,8 @@
      "format_status": "Valid",
      "authority": "VIES",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:39:26+00:00",
-     "proof": "2026-12-08T10:39:26.243Z",
+     "checked_at": "2026-12-08T15:49:32+00:00",
+     "proof": "2026-12-08T15:49:32.933Z",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -980,8 +980,8 @@
      "format_status": "Valid",
      "authority": "VIES",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:39:28+00:00",
-     "proof": "2026-12-08T10:39:28.006Z",
+     "checked_at": "2026-12-08T15:49:34+00:00",
+     "proof": "2026-12-08T15:49:34.532Z",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -1009,8 +1009,8 @@
      "format_status": "Valid",
      "authority": "VIES",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:39:29+00:00",
-     "proof": "2026-12-08T10:39:29.819Z",
+     "checked_at": "2026-12-08T15:49:36+00:00",
+     "proof": "2026-12-08T15:49:36.146Z",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -1038,8 +1038,8 @@
      "format_status": "Valid",
      "authority": "VIES",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:39:31+00:00",
-     "proof": "2026-12-08T10:39:31.575Z",
+     "checked_at": "2026-12-08T15:49:37+00:00",
+     "proof": "2026-12-08T15:49:37.808Z",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -1067,8 +1067,8 @@
      "format_status": "Valid",
      "authority": "VIES",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:39:33+00:00",
-     "proof": "2026-12-08T10:39:33.358Z",
+     "checked_at": "2026-12-08T15:49:39+00:00",
+     "proof": "2026-12-08T15:49:39.393Z",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -1096,8 +1096,8 @@
      "format_status": "Valid",
      "authority": "VIES",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:39:35+00:00",
-     "proof": "2026-12-08T10:39:35.130Z",
+     "checked_at": "2026-12-08T15:49:41+00:00",
+     "proof": "2026-12-08T15:49:41.002Z",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -1125,8 +1125,8 @@
      "format_status": "Valid",
      "authority": "VIES",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:39:36+00:00",
-     "proof": "2026-12-08T10:39:36.889Z",
+     "checked_at": "2026-12-08T15:49:42+00:00",
+     "proof": "2026-12-08T15:49:42.603Z",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -1154,8 +1154,8 @@
      "format_status": "Valid",
      "authority": "VIES",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:39:38+00:00",
-     "proof": "2026-12-08T10:39:38.645Z",
+     "checked_at": "2026-12-08T15:49:44+00:00",
+     "proof": "2026-12-08T15:49:44.202Z",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -1183,8 +1183,8 @@
      "format_status": "Valid",
      "authority": "VIES",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:39:40+00:00",
-     "proof": "2026-12-08T10:39:40.502Z",
+     "checked_at": "2026-12-08T15:49:45+00:00",
+     "proof": "2026-12-08T15:49:45.826Z",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -1212,8 +1212,8 @@
      "format_status": "Valid",
      "authority": "VIES",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:39:42+00:00",
-     "proof": "2026-12-08T10:39:42.334Z",
+     "checked_at": "2026-12-08T15:49:47+00:00",
+     "proof": "2026-12-08T15:49:47.434Z",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -1241,8 +1241,8 @@
      "format_status": "Valid",
      "authority": "VIES",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:39:44+00:00",
-     "proof": "2026-12-08T10:39:44.177Z",
+     "checked_at": "2026-12-08T15:49:49+00:00",
+     "proof": "2026-12-08T15:49:49.017Z",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -1270,8 +1270,8 @@
      "format_status": "Valid",
      "authority": "VIES",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:39:46+00:00",
-     "proof": "2026-12-08T10:39:45.940Z",
+     "checked_at": "2026-12-08T15:49:50+00:00",
+     "proof": "2026-12-08T15:49:50.612Z",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -1299,8 +1299,8 @@
      "format_status": "Valid",
      "authority": "VIES",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:39:47+00:00",
-     "proof": "2026-12-08T10:39:47.699Z",
+     "checked_at": "2026-12-08T15:49:52+00:00",
+     "proof": "2026-12-08T15:49:52.228Z",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -1328,8 +1328,8 @@
      "format_status": "Valid",
      "authority": "VIES",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:39:49+00:00",
-     "proof": "2026-12-08T10:39:49.484Z",
+     "checked_at": "2026-12-08T15:49:53+00:00",
+     "proof": "2026-12-08T15:49:53.833Z",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -1357,8 +1357,8 @@
      "format_status": "Valid",
      "authority": "VIES",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:39:51+00:00",
-     "proof": "2026-12-08T10:39:51.240Z",
+     "checked_at": "2026-12-08T15:49:55+00:00",
+     "proof": "2026-12-08T15:49:55.428Z",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -1386,8 +1386,8 @@
      "format_status": "Valid",
      "authority": "VIES",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:39:53+00:00",
-     "proof": "2026-12-08T10:39:53.118Z",
+     "checked_at": "2026-12-08T15:49:57+00:00",
+     "proof": "2026-12-08T15:49:57.033Z",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -1415,8 +1415,8 @@
      "format_status": "Valid",
      "authority": "Brreg",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:39:55+00:00",
-     "proof": "2026-12-08T10:39:55+00:00",
+     "checked_at": "2026-12-08T15:49:58+00:00",
+     "proof": "2026-12-08T15:49:58+00:00",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -1444,8 +1444,8 @@
      "format_status": "Valid",
      "authority": "Brreg",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:39:57+00:00",
-     "proof": "2026-12-08T10:39:57+00:00",
+     "checked_at": "2026-12-08T15:50:00+00:00",
+     "proof": "2026-12-08T15:50:00+00:00",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -1454,6 +1454,35 @@
      "action": "Auto",
      "reasons": [],
      "invoice_note": "Reverse charge: the recipient accounts for Norwegian VAT on services bought from abroad (merverdiavgiftsloven § 11-3). Customer VAT ID: NO 912262510 MVA.",
+     "cohort": "today",
+     "archived_at": null,
+     "published_today": null
+    },
+    {
+     "key": "no-vipps-mobilepay",
+     "country": "NO",
+     "company": "Vipps MobilePay",
+     "page": "https://vippsmobilepay.com/en-NO/about",
+     "as_printed": "918 713 867 VAT",
+     "label": "Org. no.",
+     "normalized": "NO918713867MVA",
+     "legal_name": "Vipps MobilePay AS",
+     "registry_name": "VIPPS MOBILEPAY AS",
+     "name_check": "matches",
+     "checksum_ok": true,
+     "format_status": "Valid",
+     "authority": "Brreg",
+     "authority_status": "VALID",
+     "checked_at": "2026-12-08T15:50:02+00:00",
+     "proof": "2026-12-08T15:50:02+00:00",
+     "user_error": null,
+     "desk_status": "Verified",
+     "reverse_charge": true,
+     "format_reverse_charge": true,
+     "tax_changes": false,
+     "action": "Auto",
+     "reasons": [],
+     "invoice_note": "Reverse charge: the recipient accounts for Norwegian VAT on services bought from abroad (merverdiavgiftsloven § 11-3). Customer VAT ID: NO 918713867 MVA.",
      "cohort": "today",
      "archived_at": null,
      "published_today": null
@@ -1473,8 +1502,8 @@
      "format_status": "Valid",
      "authority": "Brreg",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:39:59+00:00",
-     "proof": "2026-12-08T10:39:59+00:00",
+     "checked_at": "2026-12-08T15:50:04+00:00",
+     "proof": "2026-12-08T15:50:04+00:00",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -1502,8 +1531,8 @@
      "format_status": "Valid",
      "authority": "Brreg",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:40:01+00:00",
-     "proof": "2026-12-08T10:40:01+00:00",
+     "checked_at": "2026-12-08T15:50:05+00:00",
+     "proof": "2026-12-08T15:50:05+00:00",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -1531,8 +1560,8 @@
      "format_status": "Valid",
      "authority": "Brreg",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:40:03+00:00",
-     "proof": "2026-12-08T10:40:03+00:00",
+     "checked_at": "2026-12-08T15:50:07+00:00",
+     "proof": "2026-12-08T15:50:07+00:00",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -1560,8 +1589,8 @@
      "format_status": "Valid",
      "authority": "Brreg",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:40:05+00:00",
-     "proof": "2026-12-08T10:40:05+00:00",
+     "checked_at": "2026-12-08T15:50:09+00:00",
+     "proof": "2026-12-08T15:50:09+00:00",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -1589,8 +1618,8 @@
      "format_status": "Valid",
      "authority": "Brreg",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:40:07+00:00",
-     "proof": "2026-12-08T10:40:07+00:00",
+     "checked_at": "2026-12-08T15:50:10+00:00",
+     "proof": "2026-12-08T15:50:10+00:00",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -1618,8 +1647,8 @@
      "format_status": "Valid",
      "authority": "Brreg",
      "authority_status": "VALID",
-     "checked_at": "2026-12-08T10:40:09+00:00",
-     "proof": "2026-12-08T10:40:09+00:00",
+     "checked_at": "2026-12-08T15:50:12+00:00",
+     "proof": "2026-12-08T15:50:12+00:00",
      "user_error": null,
      "desk_status": "Verified",
      "reverse_charge": true,
@@ -1785,12 +1814,6 @@
      "page": null
     },
     {
-     "company": "Vipps MobilePay",
-     "country": "NO",
-     "outcome": "reads disagree",
-     "page": "https://vippsmobilepay.com/en-NO/about"
-    },
-    {
      "company": "Xeneta",
      "country": "NO",
      "outcome": "no id on page",
@@ -1841,7 +1864,7 @@
     {
      "company": "Sanity",
      "country": "NO",
-     "outcome": "reads disagree",
+     "outcome": "no id on page",
      "page": "https://www.sanity.io/contact/sales?ref=navbar"
     },
     {
@@ -1859,6 +1882,486 @@
     {
      "company": "Kolonial Tise",
      "country": "NO",
+     "outcome": "no id on page",
+     "page": null
+    }
+   ]
+  },
+  "2019": {
+   "model_meta": {
+    "cohort": "2019",
+    "model": "claude-opus-5-5",
+    "runs": 3,
+    "batch_id": "msgbatch_016BNQw8HDHYZqjpSzr7hvBg",
+    "requests": 12,
+    "input_tokens": 15636,
+    "output_tokens": 1158,
+    "cost_usd": 0.0429
+   },
+   "funnel": {
+    "companies": 53,
+    "page_with_id": 4,
+    "extracted": 4,
+    "reads_disagree": 0,
+    "format_valid": 4,
+    "checksum_ok": 4,
+    "authority_valid": 4
+   },
+   "by_country": {
+    "DE": {
+     "companies": 44,
+     "checked": 3,
+     "statuses": {
+      "VALID": 3
+     },
+     "actions": {
+      "Review": 2,
+      "Auto": 1
+     },
+     "name_check": {
+      "not returned": 3
+     }
+    },
+    "AT": {
+     "companies": 9,
+     "checked": 1,
+     "statuses": {
+      "VALID": 1
+     },
+     "actions": {
+      "Auto": 1
+     },
+     "name_check": {
+      "matches": 1
+     }
+    },
+    "NO": {
+     "companies": 0,
+     "checked": 0,
+     "statuses": {},
+     "actions": {},
+     "name_check": {}
+    }
+   },
+   "actions": {
+    "Review": 2,
+    "Auto": 2
+   },
+   "tax_changes": 0,
+   "records": [
+    {
+     "key": "de-forto",
+     "country": "DE",
+     "company": "Forto",
+     "page": "https://forto.com/de/impressum/#archived-20200930093400",
+     "as_printed": "DE306034628",
+     "label": "Umsatzsteuer-Identifikationsnummer gemäß §27a Umsatzsteuergesetz:",
+     "normalized": "DE306034628",
+     "legal_name": "Forto GmbH",
+     "registry_name": null,
+     "name_check": "not returned",
+     "checksum_ok": true,
+     "format_status": "Valid",
+     "authority": "VIES",
+     "authority_status": "VALID",
+     "checked_at": "2026-12-08T15:48:37+00:00",
+     "proof": "2026-12-08T15:48:37.784Z",
+     "user_error": null,
+     "desk_status": "Verified",
+     "reverse_charge": true,
+     "format_reverse_charge": true,
+     "tax_changes": false,
+     "action": "Review",
+     "reasons": [
+      "The company publishes a different ID today: DE348812473."
+     ],
+     "invoice_note": "Reverse charge: the recipient is liable for the VAT (Article 196, Council Directive 2006/112/EC). Steuerschuldnerschaft des Leistungsempfängers. Customer VAT ID: DE306034628.",
+     "cohort": "2019",
+     "archived_at": "20200930",
+     "published_today": "DE348812473"
+    },
+    {
+     "key": "de-billie",
+     "country": "DE",
+     "company": "Billie",
+     "page": "https://www.billie.io/impressum/#archived-20190507234854",
+     "as_printed": "DE310295470",
+     "label": "Ust.-ID:",
+     "normalized": "DE310295470",
+     "legal_name": "Billie GmbH",
+     "registry_name": null,
+     "name_check": "not returned",
+     "checksum_ok": true,
+     "format_status": "Valid",
+     "authority": "VIES",
+     "authority_status": "VALID",
+     "checked_at": "2026-12-08T15:48:39+00:00",
+     "proof": "2026-12-08T15:48:39.366Z",
+     "user_error": null,
+     "desk_status": "Verified",
+     "reverse_charge": true,
+     "format_reverse_charge": true,
+     "tax_changes": false,
+     "action": "Auto",
+     "reasons": [],
+     "invoice_note": "Reverse charge: the recipient is liable for the VAT (Article 196, Council Directive 2006/112/EC). Steuerschuldnerschaft des Leistungsempfängers. Customer VAT ID: DE310295470.",
+     "cohort": "2019",
+     "archived_at": "20190507",
+     "published_today": "DE310295470"
+    },
+    {
+     "key": "de-auto1-group",
+     "country": "DE",
+     "company": "AUTO1 Group",
+     "page": "https://www.auto1-group.com/imprint/#archived-20180906022921",
+     "as_printed": "DE286118911",
+     "label": "VAT registration number:",
+     "normalized": "DE286118911",
+     "legal_name": "AUTO1 Group GmbH",
+     "registry_name": null,
+     "name_check": "not returned",
+     "checksum_ok": true,
+     "format_status": "Valid",
+     "authority": "VIES",
+     "authority_status": "VALID",
+     "checked_at": "2026-12-08T15:48:41+00:00",
+     "proof": "2026-12-08T15:48:41.042Z",
+     "user_error": null,
+     "desk_status": "Verified",
+     "reverse_charge": true,
+     "format_reverse_charge": true,
+     "tax_changes": false,
+     "action": "Review",
+     "reasons": [
+      "The company publishes a different ID today: DE320618428."
+     ],
+     "invoice_note": "Reverse charge: the recipient is liable for the VAT (Article 196, Council Directive 2006/112/EC). Steuerschuldnerschaft des Leistungsempfängers. Customer VAT ID: DE286118911.",
+     "cohort": "2019",
+     "archived_at": "20180906",
+     "published_today": "DE320618428"
+    },
+    {
+     "key": "at-gostudent",
+     "country": "AT",
+     "company": "GoStudent",
+     "page": "https://www.gostudent.org/impressum#archived-20190722062454",
+     "as_printed": "ATU70362118",
+     "label": "UID-Nr.:",
+     "normalized": "ATU70362118",
+     "legal_name": "GoStudent GmbH",
+     "registry_name": "GoStudent GmbH",
+     "name_check": "matches",
+     "checksum_ok": true,
+     "format_status": "Valid",
+     "authority": "VIES",
+     "authority_status": "VALID",
+     "checked_at": "2026-12-08T15:48:42+00:00",
+     "proof": "2026-12-08T15:48:42.700Z",
+     "user_error": null,
+     "desk_status": "Verified",
+     "reverse_charge": true,
+     "format_reverse_charge": true,
+     "tax_changes": false,
+     "action": "Auto",
+     "reasons": [],
+     "invoice_note": "Reverse charge: the recipient is liable for the VAT (Article 196, Council Directive 2006/112/EC). Übergang der Steuerschuld auf den Leistungsempfänger. Customer VAT ID: ATU70362118.",
+     "cohort": "2019",
+     "archived_at": "20190722",
+     "published_today": "ATU70362118"
+    }
+   ],
+   "not_extracted": [
+    {
+     "company": "Personio",
+     "country": "DE",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "Contentful",
+     "country": "DE",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "Staffbase",
+     "country": "DE",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "commercetools",
+     "country": "DE",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "sennder",
+     "country": "DE",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "Pitch",
+     "country": "DE",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "N26",
+     "country": "DE",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "Trade Republic",
+     "country": "DE",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "Scalable Capital",
+     "country": "DE",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "Babbel",
+     "country": "DE",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "Ecosia",
+     "country": "DE",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "DeepL",
+     "country": "DE",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "Raisin",
+     "country": "DE",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "tado",
+     "country": "DE",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "Moss",
+     "country": "DE",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "Candis",
+     "country": "DE",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "Mondu",
+     "country": "DE",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "FINN",
+     "country": "DE",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "Enpal",
+     "country": "DE",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "1KOMMA5",
+     "country": "DE",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "idealo",
+     "country": "DE",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "TeamViewer",
+     "country": "DE",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "Shopware",
+     "country": "DE",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "Spryker",
+     "country": "DE",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "DATEV",
+     "country": "DE",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "sevDesk",
+     "country": "DE",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "lexoffice",
+     "country": "DE",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "Blinkist",
+     "country": "DE",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "GetYourGuide Deutschland",
+     "country": "DE",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "HelloFresh",
+     "country": "DE",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "Zalando",
+     "country": "DE",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "Delivery Hero",
+     "country": "DE",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "FlixBus",
+     "country": "DE",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "Mytheresa",
+     "country": "DE",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "Westwing",
+     "country": "DE",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "Solaris",
+     "country": "DE",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "Taxfix",
+     "country": "DE",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "Doctolib Deutschland",
+     "country": "DE",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "Usercentrics",
+     "country": "DE",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "Leapsome",
+     "country": "DE",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "Factorial Deutschland",
+     "country": "DE",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "Bitpanda",
+     "country": "AT",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "refurbed",
+     "country": "AT",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "TourRadar",
+     "country": "AT",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "Storyblok",
+     "country": "AT",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "Anyline",
+     "country": "AT",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "Prewave",
+     "country": "AT",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "byrd",
+     "country": "AT",
+     "outcome": "no id on page",
+     "page": null
+    },
+    {
+     "company": "Tricentis",
+     "country": "AT",
      "outcome": "no id on page",
      "page": null
     }

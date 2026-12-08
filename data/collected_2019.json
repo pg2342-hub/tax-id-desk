@@ -1,0 +1,747 @@
+[
+ {
+  "country": "DE",
+  "company": "Personio",
+  "site": "https://www.personio.de",
+  "fetched_at": "2026-12-08T13:14:43+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://www.personio.de",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "Contentful",
+  "site": "https://www.contentful.com",
+  "fetched_at": "2026-12-08T13:18:43+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://www.contentful.com",
+    "status": 0
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "Staffbase",
+  "site": "https://staffbase.com",
+  "fetched_at": "2026-12-08T13:21:10+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://staffbase.com",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "commercetools",
+  "site": "https://commercetools.com",
+  "fetched_at": "2026-12-08T13:25:09+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://commercetools.com",
+    "status": 0
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "sennder",
+  "site": "https://www.sennder.com",
+  "fetched_at": "2026-12-08T13:27:34+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://www.sennder.com",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "Forto",
+  "site": "https://forto.com",
+  "fetched_at": "2026-12-08T13:27:57+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20200930093400id_/https://forto.com/de/impressum/",
+    "status": 200
+   }
+  ],
+  "found": {
+   "page": "https://forto.com/de/impressum/#archived-20200930093400",
+   "windows": [
+    " Room 616, The Desk, 6/F, Strand 50 50 Bonham Strand Sheung Wan Hong Kong Shanghai Forto Logistics (Shanghai) Co., Ltd. Room 2605, Landmark Center NO.328 Tiantong Road Hongkou District Shanghai 200085 VAT-ID: 91310000MA1G5Q175Y Ningbo Forto Logistics (Shanghai) Co.,Ltd. Room 1827&1829, 18F, China Life Building No. 777, Lingqiao Road Haishu District Ningbo 315010 VAT-ID: 91330203MA2GUARX8G Shenzhen Forto Logistics (Shanghai) Co., Ltd. Room 126, 10th Floor, Tower B, TCL Building 6 Gao Xin Nan Yi Street Nanshan Shenzhen 518057 VAT-ID: 91440300MA5FUQ0F7T Kontakt Telefon: +49(0)30-31196044 E-Mail: [email protected] Umsatzsteuer-ID Umsatzsteuer-Identifikationsnummer gemäß §27a Umsatzsteuergesetz: DE306034628 Verantwortlich für den Inhalt nach § 55 Abs. 2 RStV Erik Muttersbach c/o Forto GmbH Saarbrücker Str. 37a 10405 Berlin EU-Streitschlichtung Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit: https://ec.europa.eu/consumers/odr . Unsere E-Mail-Adresse finden Sie oben im Impressum. Lösungen Plattform Seefracht Luftfracht Bahnfracht Multimodaler Transport Spedition FortoX Integrationen Zusätzliche Services Menü Plattform Seefracht Luftfracht Bahnfracht Multimodaler Transport Spedition FortoX Integrationen Zusätzliche Services Unternehmen Über uns Karriere Newsletter Presse Kontakt Klimaschutz FAQ Menü Über uns Karriere Newsletter Presse Kontakt Klimaschutz"
+   ],
+   "candidates": [
+    "DE306034628"
+   ]
+  }
+ },
+ {
+  "country": "DE",
+  "company": "Pitch",
+  "site": "https://pitch.com",
+  "fetched_at": "2026-12-08T13:31:52+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://pitch.com",
+    "status": 0
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "N26",
+  "site": "https://n26.com",
+  "fetched_at": "2026-12-08T13:33:18+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://n26.com",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "Trade Republic",
+  "site": "https://traderepublic.com",
+  "fetched_at": "2026-12-08T13:36:13+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://traderepublic.com",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "Scalable Capital",
+  "site": "https://de.scalable.capital",
+  "fetched_at": "2026-12-08T13:40:18+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://de.scalable.capital",
+    "status": 0
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "Babbel",
+  "site": "https://www.babbel.com",
+  "fetched_at": "2026-12-08T13:42:45+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://www.babbel.com",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "Ecosia",
+  "site": "https://www.ecosia.org",
+  "fetched_at": "2026-12-08T13:45:10+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://www.ecosia.org",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "DeepL",
+  "site": "https://www.deepl.com",
+  "fetched_at": "2026-12-08T13:48:21+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://www.deepl.com",
+    "status": 0
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "Raisin",
+  "site": "https://www.raisin.com",
+  "fetched_at": "2026-12-08T13:50:47+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://www.raisin.com",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "tado",
+  "site": "https://www.tado.com",
+  "fetched_at": "2026-12-08T13:53:15+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://www.tado.com",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "Moss",
+  "site": "https://www.getmoss.com",
+  "fetched_at": "2026-12-08T13:56:26+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://www.getmoss.com",
+    "status": 0
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "Candis",
+  "site": "https://www.candis.io",
+  "fetched_at": "2026-12-08T13:57:59+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://www.candis.io",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "Billie",
+  "site": "https://www.billie.io",
+  "fetched_at": "2026-12-08T13:58:51+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20190507234854id_/https://www.billie.io/impressum/",
+    "status": 200
+   }
+  ],
+  "found": {
+   "page": "https://www.billie.io/impressum/#archived-20190507234854",
+   "windows": [
+    "Billie | Impressum 030 311 99 251 Ãber Uns Login Registrieren Ãber Uns Login Registrieren Impressum Billie GmbH CharlottenstraÃe 4, 10969 Berlin, eingetragen im Handelsregister Berlin Charlottenburg unter HRB 182428 B Ust.-ID: DE310295470 Telefonnummer: 030 31199251 E-Mail: info@billie.io Vertretungsberechtigt: Dr. Matthias Knecht, Dr. Christian Grobe ZustÃ¤ndige AufsichtsbehÃ¶rde: Bundesanstalt fÃ¼r Finanzdienstleistungsaufsicht (BaFin), Graurheindorfer StraÃe 108, 53117 Bonn Pflichtangaben nach der InstitutsVergV zum VergÃ¼tungssystem Die Billie GmbH hat als Institut im Sinne des Â§ 1 Abs. 1b KWG gemÃ¤Ã Â§ 1 Abs. 1 InstitutsVergV die Vorschriften der Verordnung Ã¼ber die aufsichtsrechtlichen Anforderungen an VergÃ¼tungssysteme von Instituten (InstitutsvergÃ¼tungsverordnung - InstitutsVergV) einzuhalten, erfÃ¼llt jedoch nicht die Tatbestandsvoraussetzungen des Â§ 17 InstitutsVergV fÃ¼r bedeutende Institute, so dass fÃ¼r s"
+   ],
+   "candidates": [
+    "DE310295470"
+   ]
+  }
+ },
+ {
+  "country": "DE",
+  "company": "Mondu",
+  "site": "https://www.mondu.ai",
+  "fetched_at": "2026-12-08T14:02:50+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://www.mondu.ai",
+    "status": 0
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "FINN",
+  "site": "https://www.finn.com",
+  "fetched_at": "2026-12-08T14:05:05+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20190822132637id_/http://dr.finn.com/about",
+    "status": 200
+   },
+   {
+    "url": "https://web.archive.org/web/20190724040345id_/http://rich.finn.com/about",
+    "status": 200
+   },
+   {
+    "url": "https://web.archive.org/web/20190308014349id_/http://www.maureen.finn.com:80/about",
+    "status": 0
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "Enpal",
+  "site": "https://www.enpal.de",
+  "fetched_at": "2026-12-08T14:08:47+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20190820071831id_/https://www.enpal.de/impressum/",
+    "status": 0
+   },
+   {
+    "url": "https://web.archive.org/web/20190715222829id_/https://www.enpal.de/kontakt",
+    "status": 200
+   },
+   {
+    "url": "https://web.archive.org/web/20200922212603id_/https://www.enpal.de/presse/global-legal-chronicle-paolo-bossi-enpals-eu39-million-project-financing",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "1KOMMA5",
+  "site": "https://1komma5.com",
+  "fetched_at": "2026-12-08T14:10:53+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://1komma5.com",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "idealo",
+  "site": "https://www.idealo.de",
+  "fetched_at": "2026-12-08T14:13:59+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://www.idealo.de",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "AUTO1 Group",
+  "site": "https://www.auto1-group.com",
+  "fetched_at": "2026-12-08T14:15:42+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20180906022921id_/https://www.auto1-group.com/imprint/",
+    "status": 200
+   }
+  ],
+  "found": {
+   "page": "https://www.auto1-group.com/imprint/#archived-20180906022921",
+   "windows": [
+    "AUTO1 Group - Imprint Home Company About us History Portfolio Team Jobs Press Press Releases Media Coverage Press Downloads Blog English Deutsch English Español Deutsch English Español Legal Notice AUTO1 Group GmbH Bergmannstraße 72 10961 Berlin Phone: +49 (0)30 201 638 360 Fax: +49 (0)30 2016 3408 E-mail: info@auto1-group.com Managing Directors: Christian Bertermann, Hakan Koç Person responsible for providing the contents of AUTO1 Group GmbH acc. to Art. 55 RStV (Interstate Broadcasting Agreement): Christian Bertermann Registered at Local Court Berlin-Charlottenburg, HRB 143662 B VAT registration number: DE286118911 Tax ID: 37/037/46019 Contact info@auto1-group.com Navigation Home About us Portfolio Jobs Our History Imprint Privacy Company links AUTO1.com Autohero.de wirkaufendeinauto.de © AUTO1 Group 2018"
+   ],
+   "candidates": [
+    "DE286118911"
+   ]
+  }
+ },
+ {
+  "country": "DE",
+  "company": "TeamViewer",
+  "site": "https://www.teamviewer.com",
+  "fetched_at": "2026-12-08T14:19:59+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://www.teamviewer.com",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "Shopware",
+  "site": "https://www.shopware.com",
+  "fetched_at": "2026-12-08T14:22:38+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://www.shopware.com",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "Spryker",
+  "site": "https://spryker.com",
+  "fetched_at": "2026-12-08T14:25:54+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://spryker.com",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "DATEV",
+  "site": "https://www.datev.de",
+  "fetched_at": "2026-12-08T14:27:44+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://www.datev.de",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "sevDesk",
+  "site": "https://sevdesk.de",
+  "fetched_at": "2026-12-08T14:30:58+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://sevdesk.de",
+    "status": 0
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "lexoffice",
+  "site": "https://www.lexoffice.de",
+  "fetched_at": "2026-12-08T14:35:04+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://www.lexoffice.de",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "Blinkist",
+  "site": "https://www.blinkist.com",
+  "fetched_at": "2026-12-08T14:39:03+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://www.blinkist.com",
+    "status": 0
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "GetYourGuide Deutschland",
+  "site": "https://www.getyourguide.de",
+  "fetched_at": "2026-12-08T14:41:38+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://www.getyourguide.de",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "HelloFresh",
+  "site": "https://www.hellofresh.de",
+  "fetched_at": "2026-12-08T14:45:36+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://www.hellofresh.de",
+    "status": 0
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "Zalando",
+  "site": "https://www.zalando.de",
+  "fetched_at": "2026-12-08T14:48:08+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://www.zalando.de",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "Delivery Hero",
+  "site": "https://www.deliveryhero.com",
+  "fetched_at": "2026-12-08T14:52:07+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://www.deliveryhero.com",
+    "status": 0
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "FlixBus",
+  "site": "https://www.flixbus.de",
+  "fetched_at": "2026-12-08T14:54:40+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://www.flixbus.de",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "Mytheresa",
+  "site": "https://www.mytheresa.com",
+  "fetched_at": "2026-12-08T14:58:44+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://www.mytheresa.com",
+    "status": 0
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "Westwing",
+  "site": "https://www.westwing.de",
+  "fetched_at": "2026-12-08T15:00:25+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://www.westwing.de",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "Solaris",
+  "site": "https://www.solarisgroup.com",
+  "fetched_at": "2026-12-08T15:01:27+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://www.solarisgroup.com",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "Taxfix",
+  "site": "https://taxfix.de",
+  "fetched_at": "2026-12-08T15:04:00+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://taxfix.de",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "Doctolib Deutschland",
+  "site": "https://www.doctolib.de",
+  "fetched_at": "2026-12-08T15:07:58+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://www.doctolib.de",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "Usercentrics",
+  "site": "https://usercentrics.com",
+  "fetched_at": "2026-12-08T15:10:47+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://usercentrics.com",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "Leapsome",
+  "site": "https://www.leapsome.com",
+  "fetched_at": "2026-12-08T15:14:03+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://www.leapsome.com",
+    "status": 0
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "Factorial Deutschland",
+  "site": "https://factorialhr.de",
+  "fetched_at": "2026-12-08T15:16:29+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20190824043752id_/https://factorialhr.de/legal",
+    "status": 200
+   },
+   {
+    "url": "https://web.archive.org/web/20190824051607id_/https://factorialhr.de/kontakt",
+    "status": 200
+   },
+   {
+    "url": "https://web.archive.org/web/20200623182358id_/https://factorialhr.de/contact-sales",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "AT",
+  "company": "Bitpanda",
+  "site": "https://www.bitpanda.com",
+  "fetched_at": "2026-12-08T15:20:24+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://www.bitpanda.com",
+    "status": 0
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "AT",
+  "company": "GoStudent",
+  "site": "https://www.gostudent.org",
+  "fetched_at": "2026-12-08T15:21:23+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20190722062454id_/https://www.gostudent.org/impressum",
+    "status": 200
+   }
+  ],
+  "found": {
+   "page": "https://www.gostudent.org/impressum#archived-20190722062454",
+   "windows": [
+    "Impressum | GoStudent +43 1 9974233 So geht's Lehrer werden Mehr Unsere Lehrer Für Eltern Antwort Datenbank Mathe Deutsch Englisch Französisch Latein Geschichte Geografie Physik Chemie Biologie Informatik Preise Häufige Fragen Kontakt Insights (Blog) +43 1 9974233 Login Impressum GoStudent GmbH An der Oberen Alten Donau 193 1220 Wien, AUT Vertretungsberechtigt: Gregor Müller Firmenbuchnummer: FN 447118 b Firmenbuchgericht: Handelsgericht Wien Behörde gem. ECG: Magistratisches Bezirksamt des IX. Bezirkes WKO Wien, IT Dienstleistung Tätigkeitsbeschreibung: Betrieb von Onlineplattformen, Dienstleistungen in der automatischenDatenverarbeitung und Informationstechnik UID-Nr.: ATU70362118 Kontakt: info (at) gostudent.at App im Detail Kontakt & Presse AGBs Häufige Fragen Datenschutz Impressum Copyright - GoStudent - Alle Rechte vorbehalten Habe Interesse an deiner Nachhilfe, hast du mehr Infos für mich? Willkommen! Bei Fragen helfe ich gerne weiter :)"
+   ],
+   "candidates": [
+    "ATU70362118"
+   ]
+  }
+ },
+ {
+  "country": "AT",
+  "company": "refurbed",
+  "site": "https://www.refurbed.at",
+  "fetched_at": "2026-12-08T15:25:58+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://www.refurbed.at",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "AT",
+  "company": "TourRadar",
+  "site": "https://www.tourradar.com",
+  "fetched_at": "2026-12-08T15:30:42+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://www.tourradar.com",
+    "status": 0
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "AT",
+  "company": "Storyblok",
+  "site": "https://www.storyblok.com",
+  "fetched_at": "2026-12-08T15:33:19+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://www.storyblok.com",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "AT",
+  "company": "Anyline",
+  "site": "https://anyline.com",
+  "fetched_at": "2026-12-08T15:36:35+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://anyline.com",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "AT",
+  "company": "Prewave",
+  "site": "https://www.prewave.com",
+  "fetched_at": "2026-12-08T15:40:38+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://www.prewave.com",
+    "status": 0
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "AT",
+  "company": "byrd",
+  "site": "https://getbyrd.com",
+  "fetched_at": "2026-12-08T15:43:13+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://getbyrd.com",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "AT",
+  "company": "Tricentis",
+  "site": "https://www.tricentis.com",
+  "fetched_at": "2026-12-08T15:46:53+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://www.tricentis.com",
+    "status": 0
+   }
+  ],
+  "found": null
+ }
+]

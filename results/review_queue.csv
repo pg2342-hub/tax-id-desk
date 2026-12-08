@@ -1,1 +1,3 @@
 cohort,company,country,id_as_printed,authority_status,registry_name,reasons,invoice_note_if_approved,approved_by
+2019,Forto,DE,DE306034628,VALID,,The company publishes a different ID today: DE348812473.,"Reverse charge: the recipient is liable for the VAT (Article 196, Council Directive 2006/112/EC). Steuerschuldnerschaft des Leistungsempfängers. Customer VAT ID: DE306034628.",
+2019,AUTO1 Group,DE,DE286118911,VALID,,The company publishes a different ID today: DE320618428.,"Reverse charge: the recipient is liable for the VAT (Article 196, Council Directive 2006/112/EC). Steuerschuldnerschaft des Leistungsempfängers. Customer VAT ID: DE286118911.",

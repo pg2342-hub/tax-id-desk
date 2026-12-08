@@ -68,13 +68,13 @@
    "authority": {
     "source": "VIES",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:37:53+00:00",
+    "checked_at": "2026-12-08T15:48:44+00:00",
     "name": null,
     "address": null,
-    "request_date": "2026-12-08T10:37:53.602Z",
+    "request_date": "2026-12-08T15:48:44.419Z",
     "raw": {
      "valid": true,
-     "requestDate": "2026-12-08T10:37:53.602Z",
+     "requestDate": "2026-12-08T15:48:44.419Z",
      "name": "---",
      "address": "---"
     }
@@ -129,13 +129,13 @@
    "authority": {
     "source": "VIES",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:37:57+00:00",
+    "checked_at": "2026-12-08T15:48:46+00:00",
     "name": null,
     "address": null,
-    "request_date": "2026-12-08T10:37:57.347Z",
+    "request_date": "2026-12-08T15:48:46.001Z",
     "raw": {
      "valid": true,
-     "requestDate": "2026-12-08T10:37:57.347Z",
+     "requestDate": "2026-12-08T15:48:46.001Z",
      "name": "---",
      "address": "---"
     }
@@ -190,13 +190,13 @@
    "authority": {
     "source": "VIES",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:38:00+00:00",
+    "checked_at": "2026-12-08T15:48:47+00:00",
     "name": null,
     "address": null,
-    "request_date": "2026-12-08T10:38:00.801Z",
+    "request_date": "2026-12-08T15:48:47.638Z",
     "raw": {
      "valid": true,
-     "requestDate": "2026-12-08T10:38:00.801Z",
+     "requestDate": "2026-12-08T15:48:47.638Z",
      "name": "---",
      "address": "---"
     }
@@ -252,13 +252,13 @@
    "authority": {
     "source": "VIES",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:38:03+00:00",
+    "checked_at": "2026-12-08T15:48:49+00:00",
     "name": null,
     "address": null,
-    "request_date": "2026-12-08T10:38:03.578Z",
+    "request_date": "2026-12-08T15:48:49.225Z",
     "raw": {
      "valid": true,
-     "requestDate": "2026-12-08T10:38:03.578Z",
+     "requestDate": "2026-12-08T15:48:49.225Z",
      "name": "---",
      "address": "---"
     }
@@ -313,13 +313,13 @@
    "authority": {
     "source": "VIES",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:38:06+00:00",
+    "checked_at": "2026-12-08T15:48:50+00:00",
     "name": null,
     "address": null,
-    "request_date": "2026-12-08T10:38:06.245Z",
+    "request_date": "2026-12-08T15:48:50.809Z",
     "raw": {
      "valid": true,
-     "requestDate": "2026-12-08T10:38:06.245Z",
+     "requestDate": "2026-12-08T15:48:50.809Z",
      "name": "---",
      "address": "---"
     }
@@ -375,13 +375,13 @@
    "authority": {
     "source": "VIES",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:38:08+00:00",
+    "checked_at": "2026-12-08T15:48:52+00:00",
     "name": null,
     "address": null,
-    "request_date": "2026-12-08T10:38:08.795Z",
+    "request_date": "2026-12-08T15:48:52.415Z",
     "raw": {
      "valid": true,
-     "requestDate": "2026-12-08T10:38:08.795Z",
+     "requestDate": "2026-12-08T15:48:52.415Z",
      "name": "---",
      "address": "---"
     }
@@ -446,13 +446,13 @@
    "authority": {
     "source": "VIES",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:38:11+00:00",
+    "checked_at": "2026-12-08T15:48:54+00:00",
     "name": null,
     "address": null,
-    "request_date": "2026-12-08T10:38:11.744Z",
+    "request_date": "2026-12-08T15:48:54.047Z",
     "raw": {
      "valid": true,
-     "requestDate": "2026-12-08T10:38:11.744Z",
+     "requestDate": "2026-12-08T15:48:54.047Z",
      "name": "---",
      "address": "---"
     }
@@ -507,13 +507,13 @@
    "authority": {
     "source": "VIES",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:38:14+00:00",
+    "checked_at": "2026-12-08T15:48:55+00:00",
     "name": null,
     "address": null,
-    "request_date": "2026-12-08T10:38:14.410Z",
+    "request_date": "2026-12-08T15:48:55.631Z",
     "raw": {
      "valid": true,
-     "requestDate": "2026-12-08T10:38:14.410Z",
+     "requestDate": "2026-12-08T15:48:55.631Z",
      "name": "---",
      "address": "---"
     }
@@ -589,13 +589,13 @@
    "authority": {
     "source": "VIES",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:38:17+00:00",
+    "checked_at": "2026-12-08T15:48:57+00:00",
     "name": null,
     "address": null,
-    "request_date": "2026-12-08T10:38:17.158Z",
+    "request_date": "2026-12-08T15:48:57.309Z",
     "raw": {
      "valid": true,
-     "requestDate": "2026-12-08T10:38:17.158Z",
+     "requestDate": "2026-12-08T15:48:57.309Z",
      "name": "---",
      "address": "---"
     }
@@ -650,13 +650,13 @@
    "authority": {
     "source": "VIES",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:38:19+00:00",
+    "checked_at": "2026-12-08T15:48:58+00:00",
     "name": null,
     "address": null,
-    "request_date": "2026-12-08T10:38:19.472Z",
+    "request_date": "2026-12-08T15:48:58.943Z",
     "raw": {
      "valid": true,
-     "requestDate": "2026-12-08T10:38:19.472Z",
+     "requestDate": "2026-12-08T15:48:58.943Z",
      "name": "---",
      "address": "---"
     }
@@ -712,13 +712,13 @@
    "authority": {
     "source": "VIES",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:38:21+00:00",
+    "checked_at": "2026-12-08T15:49:00+00:00",
     "name": null,
     "address": null,
-    "request_date": "2026-12-08T10:38:21.811Z",
+    "request_date": "2026-12-08T15:49:00.611Z",
     "raw": {
      "valid": true,
-     "requestDate": "2026-12-08T10:38:21.811Z",
+     "requestDate": "2026-12-08T15:49:00.611Z",
      "name": "---",
      "address": "---"
     }
@@ -773,13 +773,13 @@
    "authority": {
     "source": "VIES",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:38:24+00:00",
+    "checked_at": "2026-12-08T15:49:02+00:00",
     "name": null,
     "address": null,
-    "request_date": "2026-12-08T10:38:24.264Z",
+    "request_date": "2026-12-08T15:49:02.207Z",
     "raw": {
      "valid": true,
-     "requestDate": "2026-12-08T10:38:24.264Z",
+     "requestDate": "2026-12-08T15:49:02.207Z",
      "name": "---",
      "address": "---"
     }
@@ -834,13 +834,13 @@
    "authority": {
     "source": "VIES",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:38:26+00:00",
+    "checked_at": "2026-12-08T15:49:03+00:00",
     "name": null,
     "address": null,
-    "request_date": "2026-12-08T10:38:26.797Z",
+    "request_date": "2026-12-08T15:49:03.788Z",
     "raw": {
      "valid": true,
-     "requestDate": "2026-12-08T10:38:26.797Z",
+     "requestDate": "2026-12-08T15:49:03.788Z",
      "name": "---",
      "address": "---"
     }
@@ -905,13 +905,13 @@
    "authority": {
     "source": "VIES",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:38:29+00:00",
+    "checked_at": "2026-12-08T15:49:05+00:00",
     "name": null,
     "address": null,
-    "request_date": "2026-12-08T10:38:29.618Z",
+    "request_date": "2026-12-08T15:49:05.383Z",
     "raw": {
      "valid": true,
-     "requestDate": "2026-12-08T10:38:29.618Z",
+     "requestDate": "2026-12-08T15:49:05.383Z",
      "name": "---",
      "address": "---"
     }
@@ -966,13 +966,13 @@
    "authority": {
     "source": "VIES",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:38:32+00:00",
+    "checked_at": "2026-12-08T15:49:07+00:00",
     "name": null,
     "address": null,
-    "request_date": "2026-12-08T10:38:32.276Z",
+    "request_date": "2026-12-08T15:49:07.011Z",
     "raw": {
      "valid": true,
-     "requestDate": "2026-12-08T10:38:32.276Z",
+     "requestDate": "2026-12-08T15:49:07.011Z",
      "name": "---",
      "address": "---"
     }
@@ -1027,13 +1027,13 @@
    "authority": {
     "source": "VIES",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:38:35+00:00",
+    "checked_at": "2026-12-08T15:49:08+00:00",
     "name": null,
     "address": null,
-    "request_date": "2026-12-08T10:38:35.430Z",
+    "request_date": "2026-12-08T15:49:08.740Z",
     "raw": {
      "valid": true,
-     "requestDate": "2026-12-08T10:38:35.430Z",
+     "requestDate": "2026-12-08T15:49:08.740Z",
      "name": "---",
      "address": "---"
     }
@@ -1098,13 +1098,13 @@
    "authority": {
     "source": "VIES",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:38:38+00:00",
+    "checked_at": "2026-12-08T15:49:10+00:00",
     "name": null,
     "address": null,
-    "request_date": "2026-12-08T10:38:38.312Z",
+    "request_date": "2026-12-08T15:49:10.322Z",
     "raw": {
      "valid": true,
-     "requestDate": "2026-12-08T10:38:38.312Z",
+     "requestDate": "2026-12-08T15:49:10.322Z",
      "name": "---",
      "address": "---"
     }
@@ -1160,13 +1160,13 @@
    "authority": {
     "source": "VIES",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:38:41+00:00",
+    "checked_at": "2026-12-08T15:49:11+00:00",
     "name": null,
     "address": null,
-    "request_date": "2026-12-08T10:38:41.586Z",
+    "request_date": "2026-12-08T15:49:11.896Z",
     "raw": {
      "valid": true,
-     "requestDate": "2026-12-08T10:38:41.586Z",
+     "requestDate": "2026-12-08T15:49:11.896Z",
      "name": "---",
      "address": "---"
     }
@@ -1221,13 +1221,13 @@
    "authority": {
     "source": "VIES",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:38:45+00:00",
+    "checked_at": "2026-12-08T15:49:13+00:00",
     "name": null,
     "address": null,
-    "request_date": "2026-12-08T10:38:45.586Z",
+    "request_date": "2026-12-08T15:49:13.472Z",
     "raw": {
      "valid": true,
-     "requestDate": "2026-12-08T10:38:45.586Z",
+     "requestDate": "2026-12-08T15:49:13.472Z",
      "name": "---",
      "address": "---"
     }
@@ -1282,13 +1282,13 @@
    "authority": {
     "source": "VIES",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:38:49+00:00",
+    "checked_at": "2026-12-08T15:49:15+00:00",
     "name": null,
     "address": null,
-    "request_date": "2026-12-08T10:38:49.152Z",
+    "request_date": "2026-12-08T15:49:15.061Z",
     "raw": {
      "valid": true,
-     "requestDate": "2026-12-08T10:38:49.152Z",
+     "requestDate": "2026-12-08T15:49:15.061Z",
      "name": "---",
      "address": "---"
     }
@@ -1343,13 +1343,13 @@
    "authority": {
     "source": "VIES",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:38:52+00:00",
+    "checked_at": "2026-12-08T15:49:16+00:00",
     "name": null,
     "address": null,
-    "request_date": "2026-12-08T10:38:52.586Z",
+    "request_date": "2026-12-08T15:49:16.696Z",
     "raw": {
      "valid": true,
-     "requestDate": "2026-12-08T10:38:52.586Z",
+     "requestDate": "2026-12-08T15:49:16.696Z",
      "name": "---",
      "address": "---"
     }
@@ -1404,13 +1404,13 @@
    "authority": {
     "source": "VIES",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:38:56+00:00",
+    "checked_at": "2026-12-08T15:49:18+00:00",
     "name": null,
     "address": null,
-    "request_date": "2026-12-08T10:38:56.078Z",
+    "request_date": "2026-12-08T15:49:18.353Z",
     "raw": {
      "valid": true,
-     "requestDate": "2026-12-08T10:38:56.078Z",
+     "requestDate": "2026-12-08T15:49:18.353Z",
      "name": "---",
      "address": "---"
     }
@@ -1465,13 +1465,13 @@
    "authority": {
     "source": "VIES",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:39:00+00:00",
+    "checked_at": "2026-12-08T15:49:19+00:00",
     "name": null,
     "address": null,
-    "request_date": "2026-12-08T10:39:00.395Z",
+    "request_date": "2026-12-08T15:49:19.947Z",
     "raw": {
      "valid": true,
-     "requestDate": "2026-12-08T10:39:00.395Z",
+     "requestDate": "2026-12-08T15:49:19.947Z",
      "name": "---",
      "address": "---"
     }
@@ -1546,13 +1546,13 @@
    "authority": {
     "source": "VIES",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:39:04+00:00",
+    "checked_at": "2026-12-08T15:49:21+00:00",
     "name": null,
     "address": null,
-    "request_date": "2026-12-08T10:39:04.502Z",
+    "request_date": "2026-12-08T15:49:21.542Z",
     "raw": {
      "valid": true,
-     "requestDate": "2026-12-08T10:39:04.502Z",
+     "requestDate": "2026-12-08T15:49:21.542Z",
      "name": "---",
      "address": "---"
     }
@@ -1627,13 +1627,13 @@
    "authority": {
     "source": "VIES",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:39:08+00:00",
+    "checked_at": "2026-12-08T15:49:23+00:00",
     "name": null,
     "address": null,
-    "request_date": "2026-12-08T10:39:08.111Z",
+    "request_date": "2026-12-08T15:49:23.106Z",
     "raw": {
      "valid": true,
-     "requestDate": "2026-12-08T10:39:08.111Z",
+     "requestDate": "2026-12-08T15:49:23.106Z",
      "name": "---",
      "address": "---"
     }
@@ -1698,13 +1698,13 @@
    "authority": {
     "source": "VIES",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:39:11+00:00",
+    "checked_at": "2026-12-08T15:49:24+00:00",
     "name": null,
     "address": null,
-    "request_date": "2026-12-08T10:39:11.321Z",
+    "request_date": "2026-12-08T15:49:24.736Z",
     "raw": {
      "valid": true,
-     "requestDate": "2026-12-08T10:39:11.321Z",
+     "requestDate": "2026-12-08T15:49:24.736Z",
      "name": "---",
      "address": "---"
     }
@@ -1759,13 +1759,13 @@
    "authority": {
     "source": "VIES",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:39:14+00:00",
+    "checked_at": "2026-12-08T15:49:26+00:00",
     "name": null,
     "address": null,
-    "request_date": "2026-12-08T10:39:14.373Z",
+    "request_date": "2026-12-08T15:49:26.334Z",
     "raw": {
      "valid": true,
-     "requestDate": "2026-12-08T10:39:14.373Z",
+     "requestDate": "2026-12-08T15:49:26.334Z",
      "name": "---",
      "address": "---"
     }
@@ -1820,13 +1820,13 @@
    "authority": {
     "source": "VIES",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:39:17+00:00",
+    "checked_at": "2026-12-08T15:49:27+00:00",
     "name": null,
     "address": null,
-    "request_date": "2026-12-08T10:39:17.202Z",
+    "request_date": "2026-12-08T15:49:27.931Z",
     "raw": {
      "valid": true,
-     "requestDate": "2026-12-08T10:39:17.202Z",
+     "requestDate": "2026-12-08T15:49:27.931Z",
      "name": "---",
      "address": "---"
     }
@@ -1891,13 +1891,13 @@
    "authority": {
     "source": "VIES",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:39:20+00:00",
+    "checked_at": "2026-12-08T15:49:29+00:00",
     "name": null,
     "address": null,
-    "request_date": "2026-12-08T10:39:20.083Z",
+    "request_date": "2026-12-08T15:49:29.532Z",
     "raw": {
      "valid": true,
-     "requestDate": "2026-12-08T10:39:20.083Z",
+     "requestDate": "2026-12-08T15:49:29.532Z",
      "name": "---",
      "address": "---"
     }
@@ -1952,13 +1952,13 @@
    "authority": {
     "source": "VIES",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:39:23+00:00",
+    "checked_at": "2026-12-08T15:49:31+00:00",
     "name": null,
     "address": null,
-    "request_date": "2026-12-08T10:39:23.140Z",
+    "request_date": "2026-12-08T15:49:31.168Z",
     "raw": {
      "valid": true,
-     "requestDate": "2026-12-08T10:39:23.140Z",
+     "requestDate": "2026-12-08T15:49:31.168Z",
      "name": "---",
      "address": "---"
     }
@@ -2013,13 +2013,13 @@
    "authority": {
     "source": "VIES",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:39:26+00:00",
+    "checked_at": "2026-12-08T15:49:32+00:00",
     "name": null,
     "address": null,
-    "request_date": "2026-12-08T10:39:26.243Z",
+    "request_date": "2026-12-08T15:49:32.933Z",
     "raw": {
      "valid": true,
-     "requestDate": "2026-12-08T10:39:26.243Z",
+     "requestDate": "2026-12-08T15:49:32.933Z",
      "name": "---",
      "address": "---"
     }
@@ -2077,13 +2077,13 @@
    "authority": {
     "source": "VIES",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:39:28+00:00",
+    "checked_at": "2026-12-08T15:49:34+00:00",
     "name": "Bitpanda GmbH",
     "address": "Stella-Klein-Löw-Weg 17 AT-1020 Wien",
-    "request_date": "2026-12-08T10:39:28.006Z",
+    "request_date": "2026-12-08T15:49:34.532Z",
     "raw": {
      "valid": true,
-     "requestDate": "2026-12-08T10:39:28.006Z",
+     "requestDate": "2026-12-08T15:49:34.532Z",
      "name": "Bitpanda GmbH",
      "address": "Stella-Klein-Löw-Weg 17\nAT-1020 Wien"
     }
@@ -2138,13 +2138,13 @@
    "authority": {
     "source": "VIES",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:39:29+00:00",
+    "checked_at": "2026-12-08T15:49:36+00:00",
     "name": "GoStudent GmbH",
     "address": "Ernst-Melchior-Gasse 22/EG AT-1020 Wien",
-    "request_date": "2026-12-08T10:39:29.819Z",
+    "request_date": "2026-12-08T15:49:36.146Z",
     "raw": {
      "valid": true,
-     "requestDate": "2026-12-08T10:39:29.819Z",
+     "requestDate": "2026-12-08T15:49:36.146Z",
      "name": "GoStudent GmbH",
      "address": "Ernst-Melchior-Gasse 22/EG\nAT-1020 Wien"
     }
@@ -2199,13 +2199,13 @@
    "authority": {
     "source": "VIES",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:39:31+00:00",
+    "checked_at": "2026-12-08T15:49:37+00:00",
     "name": "Refurbed Marketplace GmbH",
     "address": "Jakov-Lind-Straße 7 AT-1020 Wien",
-    "request_date": "2026-12-08T10:39:31.575Z",
+    "request_date": "2026-12-08T15:49:37.808Z",
     "raw": {
      "valid": true,
-     "requestDate": "2026-12-08T10:39:31.575Z",
+     "requestDate": "2026-12-08T15:49:37.808Z",
      "name": "Refurbed Marketplace GmbH",
      "address": "Jakov-Lind-Straße 7\nAT-1020 Wien"
     }
@@ -2260,13 +2260,13 @@
    "authority": {
     "source": "VIES",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:39:33+00:00",
+    "checked_at": "2026-12-08T15:49:39+00:00",
     "name": "TourRadar GmbH",
     "address": "Kärntner Ring 5-7/304-306 AT-1010 Wien",
-    "request_date": "2026-12-08T10:39:33.358Z",
+    "request_date": "2026-12-08T15:49:39.393Z",
     "raw": {
      "valid": true,
-     "requestDate": "2026-12-08T10:39:33.358Z",
+     "requestDate": "2026-12-08T15:49:39.393Z",
      "name": "TourRadar GmbH",
      "address": "Kärntner Ring 5-7/304-306\nAT-1010 Wien"
     }
@@ -2321,13 +2321,13 @@
    "authority": {
     "source": "VIES",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:39:35+00:00",
+    "checked_at": "2026-12-08T15:49:41+00:00",
     "name": "Storyblok GmbH",
     "address": "Peter-Behrens-Platz 2 AT-4020 Linz",
-    "request_date": "2026-12-08T10:39:35.130Z",
+    "request_date": "2026-12-08T15:49:41.002Z",
     "raw": {
      "valid": true,
-     "requestDate": "2026-12-08T10:39:35.130Z",
+     "requestDate": "2026-12-08T15:49:41.002Z",
      "name": "Storyblok GmbH",
      "address": "Peter-Behrens-Platz 2\nAT-4020 Linz"
     }
@@ -2382,13 +2382,13 @@
    "authority": {
     "source": "VIES",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:39:36+00:00",
+    "checked_at": "2026-12-08T15:49:42+00:00",
     "name": "Anyline GmbH",
     "address": "Zirkusgasse 13/1 AT-1020 Wien",
-    "request_date": "2026-12-08T10:39:36.889Z",
+    "request_date": "2026-12-08T15:49:42.603Z",
     "raw": {
      "valid": true,
-     "requestDate": "2026-12-08T10:39:36.889Z",
+     "requestDate": "2026-12-08T15:49:42.603Z",
      "name": "Anyline GmbH",
      "address": "Zirkusgasse 13/1\nAT-1020 Wien"
     }
@@ -2453,13 +2453,13 @@
    "authority": {
     "source": "VIES",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:39:38+00:00",
+    "checked_at": "2026-12-08T15:49:44+00:00",
     "name": "byrd technologies GmbH",
     "address": "Wiedner Hauptstraße 24/12a AT-1040 Wien",
-    "request_date": "2026-12-08T10:39:38.645Z",
+    "request_date": "2026-12-08T15:49:44.202Z",
     "raw": {
      "valid": true,
-     "requestDate": "2026-12-08T10:39:38.645Z",
+     "requestDate": "2026-12-08T15:49:44.202Z",
      "name": "byrd technologies GmbH",
      "address": "Wiedner Hauptstraße 24/12a\nAT-1040 Wien"
     }
@@ -2524,13 +2524,13 @@
    "authority": {
     "source": "VIES",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:39:40+00:00",
+    "checked_at": "2026-12-08T15:49:45+00:00",
     "name": "Adverity GmbH",
     "address": "Rathausstraße 1/2. OG AT-1010 Wien",
-    "request_date": "2026-12-08T10:39:40.502Z",
+    "request_date": "2026-12-08T15:49:45.826Z",
     "raw": {
      "valid": true,
-     "requestDate": "2026-12-08T10:39:40.502Z",
+     "requestDate": "2026-12-08T15:49:45.826Z",
      "name": "Adverity GmbH",
      "address": "Rathausstraße 1/2. OG\nAT-1010 Wien"
     }
@@ -2585,13 +2585,13 @@
    "authority": {
     "source": "VIES",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:39:42+00:00",
+    "checked_at": "2026-12-08T15:49:47+00:00",
     "name": "FREQUENTIS AG",
     "address": "Innovationsstraße 1 AT-1100 Wien",
-    "request_date": "2026-12-08T10:39:42.334Z",
+    "request_date": "2026-12-08T15:49:47.434Z",
     "raw": {
      "valid": true,
-     "requestDate": "2026-12-08T10:39:42.334Z",
+     "requestDate": "2026-12-08T15:49:47.434Z",
      "name": "FREQUENTIS AG",
      "address": "Innovationsstraße 1\nAT-1100 Wien"
     }
@@ -2647,13 +2647,13 @@
    "authority": {
     "source": "VIES",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:39:44+00:00",
+    "checked_at": "2026-12-08T15:49:49+00:00",
     "name": "Kapsch TrafficCom AG",
     "address": "Am Europlatz 2 AT-1120 Wien",
-    "request_date": "2026-12-08T10:39:44.177Z",
+    "request_date": "2026-12-08T15:49:49.017Z",
     "raw": {
      "valid": true,
-     "requestDate": "2026-12-08T10:39:44.177Z",
+     "requestDate": "2026-12-08T15:49:49.017Z",
      "name": "Kapsch TrafficCom AG",
      "address": "Am Europlatz 2\nAT-1120 Wien"
     }
@@ -2708,13 +2708,13 @@
    "authority": {
     "source": "VIES",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:39:46+00:00",
+    "checked_at": "2026-12-08T15:49:50+00:00",
     "name": "Fabasoft International Services GmbH",
     "address": "Honauerstraße 4 AT-4020 Linz",
-    "request_date": "2026-12-08T10:39:45.940Z",
+    "request_date": "2026-12-08T15:49:50.612Z",
     "raw": {
      "valid": true,
-     "requestDate": "2026-12-08T10:39:45.940Z",
+     "requestDate": "2026-12-08T15:49:50.612Z",
      "name": "Fabasoft International Services GmbH",
      "address": "Honauerstraße 4\nAT-4020 Linz"
     }
@@ -2809,13 +2809,13 @@
    "authority": {
     "source": "VIES",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:39:47+00:00",
+    "checked_at": "2026-12-08T15:49:52+00:00",
     "name": "willhaben internet service GmbH",
     "address": "Landstraßer Hauptstraße 97-101/B6 AT-1030 Wien",
-    "request_date": "2026-12-08T10:39:47.699Z",
+    "request_date": "2026-12-08T15:49:52.228Z",
     "raw": {
      "valid": true,
-     "requestDate": "2026-12-08T10:39:47.699Z",
+     "requestDate": "2026-12-08T15:49:52.228Z",
      "name": "willhaben internet service GmbH",
      "address": "Landstraßer Hauptstraße 97-101/B6\nAT-1030 Wien"
     }
@@ -2870,13 +2870,13 @@
    "authority": {
     "source": "VIES",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:39:49+00:00",
+    "checked_at": "2026-12-08T15:49:53+00:00",
     "name": "finderly GmbH & Co KG",
     "address": "Gertrude-Fröhlich-Sandner-Straße 2/Turm/9 AT-1100 Wien",
-    "request_date": "2026-12-08T10:39:49.484Z",
+    "request_date": "2026-12-08T15:49:53.833Z",
     "raw": {
      "valid": true,
-     "requestDate": "2026-12-08T10:39:49.484Z",
+     "requestDate": "2026-12-08T15:49:53.833Z",
      "name": "finderly GmbH & Co KG",
      "address": "Gertrude-Fröhlich-Sandner-Straße 2/Turm/9\nAT-1100 Wien"
     }
@@ -2941,13 +2941,13 @@
    "authority": {
     "source": "VIES",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:39:51+00:00",
+    "checked_at": "2026-12-08T15:49:55+00:00",
     "name": "Kickscale FlexCo",
     "address": "Stella-Klein-Löw-Weg 8 AT-1020 Wien",
-    "request_date": "2026-12-08T10:39:51.240Z",
+    "request_date": "2026-12-08T15:49:55.428Z",
     "raw": {
      "valid": true,
-     "requestDate": "2026-12-08T10:39:51.240Z",
+     "requestDate": "2026-12-08T15:49:55.428Z",
      "name": "Kickscale FlexCo",
      "address": "Stella-Klein-Löw-Weg 8\nAT-1020 Wien"
     }
@@ -3022,13 +3022,13 @@
    "authority": {
     "source": "VIES",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:39:53+00:00",
+    "checked_at": "2026-12-08T15:49:57+00:00",
     "name": "PlanRadar GmbH",
     "address": "Schottenring 16/DG 1 AT-1010 Wien",
-    "request_date": "2026-12-08T10:39:53.118Z",
+    "request_date": "2026-12-08T15:49:57.033Z",
     "raw": {
      "valid": true,
-     "requestDate": "2026-12-08T10:39:53.118Z",
+     "requestDate": "2026-12-08T15:49:57.033Z",
      "name": "PlanRadar GmbH",
      "address": "Schottenring 16/DG 1\nAT-1010 Wien"
     }
@@ -3113,7 +3113,7 @@
    "authority": {
     "source": "Brreg",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:39:55+00:00",
+    "checked_at": "2026-12-08T15:49:58+00:00",
     "name": "TIBBER NORGE AS",
     "address": "Hafstadvegen 38, 6800, FØRDE",
     "flags": [],
@@ -3174,7 +3174,7 @@
    "authority": {
     "source": "Brreg",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:39:57+00:00",
+    "checked_at": "2026-12-08T15:50:00+00:00",
     "name": "ODA NORWAY AS",
     "address": "Kjølberggata 31, 0653, OSLO",
     "flags": [],
@@ -3201,30 +3201,50 @@
      "tax_id_as_printed": "918 713 867 VAT",
      "label_as_printed": "Org. no.",
      "other_entities": false,
-     "problems": [
-      "id has the wrong shape for the country"
-     ]
+     "problems": []
     },
     {
      "legal_name": "Vipps MobilePay AS",
      "tax_id_as_printed": "918 713 867 VAT",
      "label_as_printed": "Org. no.",
      "other_entities": false,
-     "problems": [
-      "id has the wrong shape for the country"
-     ]
+     "problems": []
     },
     {
      "legal_name": "Vipps MobilePay AS",
      "tax_id_as_printed": "918 713 867 VAT",
      "label_as_printed": "Org. no.",
      "other_entities": false,
-     "problems": [
-      "id has the wrong shape for the country"
-     ]
+     "problems": []
     }
    ],
-   "outcome": "reads disagree"
+   "outcome": "extracted",
+   "tax_id_as_printed": "918 713 867 VAT",
+   "legal_name": "Vipps MobilePay AS",
+   "label_as_printed": "Org. no.",
+   "other_entities": false,
+   "parsed": {
+    "country": "NO",
+    "raw": "918 713 867 VAT",
+    "compact": "918713867VAT",
+    "number": "918713867",
+    "format_ok": true,
+    "checksum_ok": true
+   },
+   "authority": {
+    "source": "Brreg",
+    "status": "VALID",
+    "checked_at": "2026-12-08T15:50:02+00:00",
+    "name": "VIPPS MOBILEPAY AS",
+    "address": "Dronning Eufemias gate 11, 0150, OSLO",
+    "flags": [],
+    "raw": {
+     "navn": "VIPPS MOBILEPAY AS",
+     "registrertIMvaregisteret": true,
+     "organisasjonsform": "AS"
+    }
+   },
+   "history": []
   },
   {
    "key": "no-xeneta",
@@ -3314,7 +3334,7 @@
    "authority": {
     "source": "Brreg",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:39:59+00:00",
+    "checked_at": "2026-12-08T15:50:04+00:00",
     "name": "FIKEN AS",
     "address": "Karl Johans gate 41A, 0162, OSLO",
     "flags": [],
@@ -3374,7 +3394,7 @@
    "authority": {
     "source": "Brreg",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:40:01+00:00",
+    "checked_at": "2026-12-08T15:50:05+00:00",
     "name": "POWEROFFICE AS",
     "address": "Torvgata 2, 8006, BODØ",
     "flags": [],
@@ -3434,7 +3454,7 @@
    "authority": {
     "source": "Brreg",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:40:03+00:00",
+    "checked_at": "2026-12-08T15:50:07+00:00",
     "name": "SCHIBSTED MEDIA AS",
     "address": "Akersgata 55, 0180, OSLO",
     "flags": [],
@@ -3514,7 +3534,7 @@
    "authority": {
     "source": "Brreg",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:40:05+00:00",
+    "checked_at": "2026-12-08T15:50:09+00:00",
     "name": "DNB BANK ASA",
     "address": "Dronning Eufemias gate 30, 0191, OSLO",
     "flags": [],
@@ -3575,7 +3595,7 @@
    "authority": {
     "source": "Brreg",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:40:07+00:00",
+    "checked_at": "2026-12-08T15:50:10+00:00",
     "name": "BOUVET ASA",
     "address": "Sørkedalsveien 8, 0369, OSLO",
     "flags": [],
@@ -3636,7 +3656,7 @@
    "authority": {
     "source": "Brreg",
     "status": "VALID",
-    "checked_at": "2026-12-08T10:40:09+00:00",
+    "checked_at": "2026-12-08T15:50:12+00:00",
     "name": "VISMA SOFTWARE INTERNATIONAL AS",
     "address": "Karenslyst allé 56, 0277, OSLO",
     "flags": [],
@@ -3707,7 +3727,7 @@
      ]
     }
    ],
-   "outcome": "reads disagree"
+   "outcome": "no id on page"
   },
   {
    "key": "no-remarkable",
