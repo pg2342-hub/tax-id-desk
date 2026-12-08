@@ -39,7 +39,7 @@ jobs:
         shell: bash
       - name: Collect pages
         if: steps.mode.outputs.mode == 'full'
-        run: for c in $(cat .run/cohorts); do python -m tid.collect --cohort "$c"; done
+        run: for c in $(cat .run/cohorts); do python -m tid.collect --cohort "$c" --budget-min 150; done
       - name: Extract IDs with Claude
         if: steps.mode.outputs.mode == 'full'
         env:

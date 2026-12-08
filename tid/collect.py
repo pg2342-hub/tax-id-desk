@@ -123,7 +123,70 @@ def legal_links(base: str, html: str) -> list[str]:
     return out[:6]
 
 
+CDX = "https://web.archive.org/cdx/search/cdx"
+LEGAL_KEY = r".*(impressum|imprint|legal|om-oss|omoss|kontakt|contact|about|selskap).*"
+
+
+def archived_legal_pages(site: str) -> list[str]:
+    """Ask the archive's index once for the company's legal pages captured 2018-2020.
+
+    One index query replaces guessing paths one archive fetch at a time, which the archive
+    throttles. Returns archive URLs, the legal notice first, the capture nearest 2019 first.
+    """
+    host = urlparse(site).netloc.split(":")[0].removeprefix("www.")
+    params = [("url", host), ("matchType", "domain"), ("from", "2018"), ("to", str(SNAPSHOT_MAX_YEAR)),
+              ("filter", "statuscode:200"), ("filter", "mimetype:text/html"), ("filter", "urlkey:" + LEGAL_KEY),
+              ("collapse", "urlkey"), ("fl", "timestamp,original"), ("output", "json"), ("limit", "300")]
+    for wait in (4, 60):
+        time.sleep(wait)
+        try:
+            r = requests.get(CDX, params=params, headers={"User-Agent": UA}, timeout=60)
+            if r.status_code == 200:
+                rows = r.json()[1:] if r.text.strip() else []
+                break
+        except (requests.RequestException, ValueError):
+            pass
+    else:
+        return []
+    def rank(row):
+        ts, u = row
+        path = urlparse(u).path.lower()
+        first = 0 if re.search(r"impressum|imprint|legal[-_]?notice|om-oss", path) else 1 if re.search(r"legal|kontakt|contact", path) else 2
+        return (first, path.count("/"), abs(int(ts[:4]) - 2019), len(u))
+    rows.sort(key=rank)
+    return [f"https://web.archive.org/web/{ts}id_/{u}" for ts, u in rows[:3]]
+
+
+def collect_archived(row: dict) -> dict:
+    country, site = row["country"], row["site"].rstrip("/")
+    tried, best = [], None
+    urls = archived_legal_pages(site) or [f"https://web.archive.org/web/{COHORT}id_/{site}"]
+    for u in urls:
+        status, final, html = _get_archive(u)
+        tried.append({"url": u, "status": status})
+        if html:
+            w = windows(text_of(html), country)
+            if w:
+                best = {"page": final, "windows": w, "candidates": candidates(" ".join(w), country)}
+                break
+    return {**row, "fetched_at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "tried": tried, "found": best}
+
+
+def _get_archive(url: str) -> tuple[int, str, str]:
+    for wait in (4, 60):
+        time.sleep(wait)
+        status, final, html = _get(url)
+        if status not in (0, 429, 503):
+            break
+    m = WAYBACK.match(final)
+    if not m or int(m.group(1)[:4]) > SNAPSHOT_MAX_YEAR:
+        return status, url, ""
+    return status, f"{m.group(2)}#archived-{m.group(1)}", html
+
+
 def collect_one(row: dict) -> dict:
+    if COHORT != "today":
+        return collect_archived(row)
     country, site = row["country"], row["site"].rstrip("/")
     tried = []
     status, final, html = get(site)
@@ -161,17 +224,21 @@ def collect_one(row: dict) -> dict:
     }
 
 
-def main(cohort: str) -> None:
+def main(cohort: str, budget_min: float = 1e9) -> None:
     global COHORT
     COHORT = cohort
     rows = list(csv.DictReader(open(ROOT / "data/companies.csv", encoding="utf-8")))
-    out = []
+    path = ROOT / f"data/collected_{cohort}.json"
+    out, start = [], time.monotonic()
     for i, row in enumerate(rows, 1):
+        if time.monotonic() - start > budget_min * 60:
+            print(f"time budget of {budget_min} min reached; stopping after {len(out)} companies", flush=True)
+            break
         rec = collect_one(row)
         out.append(rec)
         f = rec["found"]
         print(f"[{i}/{len(rows)}] {row['country']} {row['company']}: {len(f['candidates']) if f else 0} candidate(s)", flush=True)
-    (ROOT / f"data/collected_{cohort}.json").write_text(json.dumps(out, indent=1, ensure_ascii=False), encoding="utf-8")
+        path.write_text(json.dumps(out, indent=1, ensure_ascii=False), encoding="utf-8")  # keep progress
     found = sum(1 for r in out if r["found"])
     print(f"pages with a tax ID: {found} of {len(out)}")
 
@@ -179,4 +246,6 @@ def main(cohort: str) -> None:
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--cohort", default="today", help="today, or a year such as 2019 for archived pages")
-    main(ap.parse_args().cohort)
+    ap.add_argument("--budget-min", type=float, default=1e9, help="stop after this many minutes and keep what was collected")
+    a = ap.parse_args()
+    main(a.cohort, a.budget_min)
