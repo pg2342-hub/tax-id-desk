@@ -1,13 +1,13 @@
 {
  "meta": {
+  "cohort": "today",
   "model": "claude-opus-5-5",
   "runs": 3,
   "batch_id": "msgbatch_01TZJCHPco81TnrHMHtojwpW",
   "requests": 168,
   "input_tokens": 243969,
   "output_tokens": 16301,
-  "cost_usd": 0.6509,
-  "cohort": "today"
+  "cost_usd": 0.6509
  },
  "records": [
   {
@@ -2493,30 +2493,36 @@
      "tax_id_as_printed": "918 713 867 VAT",
      "label_as_printed": "Org. no.",
      "other_entities": false,
-     "problems": [
-      "id has the wrong shape for the country"
-     ]
+     "problems": []
     },
     {
      "legal_name": "Vipps MobilePay AS",
      "tax_id_as_printed": "918 713 867 VAT",
      "label_as_printed": "Org. no.",
      "other_entities": false,
-     "problems": [
-      "id has the wrong shape for the country"
-     ]
+     "problems": []
     },
     {
      "legal_name": "Vipps MobilePay AS",
      "tax_id_as_printed": "918 713 867 VAT",
      "label_as_printed": "Org. no.",
      "other_entities": false,
-     "problems": [
-      "id has the wrong shape for the country"
-     ]
+     "problems": []
     }
    ],
-   "outcome": "reads disagree"
+   "outcome": "extracted",
+   "tax_id_as_printed": "918 713 867 VAT",
+   "legal_name": "Vipps MobilePay AS",
+   "label_as_printed": "Org. no.",
+   "other_entities": false,
+   "parsed": {
+    "country": "NO",
+    "raw": "918 713 867 VAT",
+    "compact": "918713867VAT",
+    "number": "918713867",
+    "format_ok": true,
+    "checksum_ok": true
+   }
   },
   {
    "key": "no-xeneta",
@@ -2915,7 +2921,7 @@
      ]
     }
    ],
-   "outcome": "reads disagree"
+   "outcome": "no id on page"
   },
   {
    "key": "no-remarkable",

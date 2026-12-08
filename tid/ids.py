@@ -13,14 +13,14 @@ from dataclasses import dataclass
 FORMAT = {
     "DE": re.compile(r"^DE\d{9}$"),
     "AT": re.compile(r"^ATU\d{8}$"),
-    "NO": re.compile(r"^(NO)?\d{9}(MVA)?$"),
+    "NO": re.compile(r"^(NO)?\d{9}(MVA|VAT)?$"),
 }
 
 # Patterns used to find candidates in page text (tolerant of spaces and dots).
 FIND = {
     "DE": re.compile(r"\bDE[\s.\-]?(\d[\s.\-]?){8}\d\b"),
     "AT": re.compile(r"\bATU[\s.\-]?(\d[\s.\-]?){7}\d\b"),
-    "NO": re.compile(r"\b(?:NO[\s.\-]?)?(\d[\s.\-]?){8}\d(?:[\s.\-]?MVA)?\b"),
+    "NO": re.compile(r"\b(?:NO[\s.\-]?)?(\d[\s.\-]?){8}\d(?:[\s.\-]?(?:MVA|VAT))?\b"),
 }
 
 
@@ -92,7 +92,7 @@ def parse(country: str, raw: str) -> Parsed:
         number = c[3:] if c.startswith("ATU") else c
         ok = at_check(number)
     else:
-        number = re.sub(r"^NO|MVA$", "", c)
+        number = re.sub(r"^NO|(MVA|VAT)$", "", c)
         ok = no_check(number)
     return Parsed(country, raw, c, number, fmt, ok and fmt)
 

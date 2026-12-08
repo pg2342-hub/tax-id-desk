@@ -116,6 +116,11 @@ def run(runs: int, cohort: str) -> None:
         text = next((b.text for b in msg.content if b.type == "text"), "{}")
         reads.setdefault(key, []).append(json.loads(text))
 
+    meta_usage = usage
+    score_and_write(recs, reads, runs, cohort, {"batch_id": batch.id, "requests": len(reqs)}, meta_usage)
+
+
+def score_and_write(recs: list[dict], reads: dict, runs: int, cohort: str, info: dict, usage: Counter) -> None:
     out = []
     for r in recs:
         entry = {k: r[k] for k in ("key", "country", "company", "site")}
@@ -135,20 +140,35 @@ def run(runs: int, cohort: str) -> None:
             entry["label_as_printed"] = pick["label_as_printed"]
             entry["other_entities"] = any(x["other_entities"] for x in good)
             entry["parsed"] = parse(r["country"], pick["tax_id_as_printed"]).__dict__
+        elif len(good) == 0 and rs and all(x.get("tax_id_as_printed") is None and "error" not in x for x in rs):
+            entry["outcome"] = "no id on page"  # every read agreed there is no operator ID in the text
         else:
             entry["outcome"] = "reads disagree"
         out.append(entry)
     # Batches price: half of $4 input / $20 output per million tokens.
     cost = usage["input"] * 2 / 1e6 + usage["output"] * 10 / 1e6
-    meta = {"cohort": cohort, "model": MODEL, "runs": runs, "batch_id": batch.id, "requests": len(reqs),
+    meta = {"cohort": cohort, "model": MODEL, "runs": runs, **info,
             "input_tokens": usage["input"], "output_tokens": usage["output"], "cost_usd": round(cost, 4)}
     (ROOT / f"data/extracted_{cohort}.json").write_text(json.dumps({"meta": meta, "records": out}, indent=1, ensure_ascii=False), encoding="utf-8")
     print(json.dumps(meta), Counter(e["outcome"] for e in out))
+
+
+def rescore(cohort: str) -> None:
+    """Re-apply the code checks to stored reads (no model calls), e.g. after a format rule changes."""
+    prev = json.loads((ROOT / f"data/extracted_{cohort}.json").read_text(encoding="utf-8"))
+    recs = json.loads((ROOT / f"data/collected_{cohort}.json").read_text(encoding="utf-8"))
+    for r in recs:
+        r["key"] = re.sub(r"[^a-z0-9]+", "-", f"{r['country']}-{r['company']}".lower()).strip("-")
+    reads = {e["key"]: [{k: v for k, v in x.items() if k != "problems"} for x in e["reads"]] for e in prev["records"]}
+    m = prev["meta"]
+    usage = Counter({"input": m["input_tokens"], "output": m["output_tokens"]})
+    score_and_write(recs, reads, m["runs"], cohort, {"batch_id": m.get("batch_id"), "requests": m.get("requests")}, usage)
 
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--runs", type=int, default=3)
     ap.add_argument("--cohort", default="today")
+    ap.add_argument("--rescore", action="store_true", help="re-check stored reads without calling the model")
     a = ap.parse_args()
-    run(a.runs, a.cohort)
+    rescore(a.cohort) if a.rescore else run(a.runs, a.cohort)

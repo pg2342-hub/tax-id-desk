@@ -1,6 +1,6 @@
 name: run
 # Full run: fetch legal-notice pages, Claude reads them (Batches API, 3 reads each),
-# then live checks with VIES and Brønnøysund. Recheck: only the live checks, no model calls.
+# then live checks with VIES and Brønnøysund. Recheck: only the live checks on the stored IDs, no model calls.
 # .run/cohorts lists the cohorts to run: "today" and/or an archive year such as "2019".
 on:
   workflow_dispatch:
@@ -47,7 +47,7 @@ jobs:
       - name: Live checks
         run: |
           for c in $(cat .run/cohorts); do
-            if [ "${{ steps.mode.outputs.mode }}" = "recheck" ]; then python -m tid.verify --recheck --cohort "$c"; else python -m tid.verify --cohort "$c"; fi
+            python -m tid.verify --cohort "$c"
           done
       - run: python -m tid.decide
       - run: |
