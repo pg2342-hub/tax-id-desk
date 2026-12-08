@@ -117,7 +117,7 @@ page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name
 .vhead h2{{all:unset;font:300 22px/1.2 var(--serif)}}
 .segs{{display:flex;flex-wrap:wrap;gap:8px}}.cnote{{margin:0;padding:12px 24px 0;color:var(--ink-2);font-size:14px;max-width:60em}}
 .seg{{display:flex;width:fit-content;max-width:100%;flex-wrap:wrap;gap:2px;padding:3px;border:1px solid var(--rule);border-radius:999px;background:var(--paper)}}
-.seg button{{min-height:34px;padding:0 14px;border:0;border-radius:999px;background:transparent;color:var(--ink-2);font:500 14px/1 var(--sans);cursor:pointer}}
+.seg button{{white-space:nowrap;min-height:34px;padding:0 14px;border:0;border-radius:999px;background:transparent;color:var(--ink-2);font:500 14px/1 var(--sans);cursor:pointer}}
 .seg button span{{font-weight:400;opacity:.8}}
 .seg button[aria-checked=true]{{background:var(--ink);color:var(--paper)}}
 .sumbar{{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:1px solid var(--rule)}}
@@ -168,8 +168,9 @@ page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name
 .chart{{max-width:640px}}
 .scroll{{overflow-x:auto}}
 #rows tr[hidden]{{display:none}}
+details.all summary{{cursor:pointer;font:500 14px/1 var(--sans);padding:12px 0}}
 @media (max-width:1000px){{.layout{{grid-template-columns:minmax(0,1fr);gap:0}}.side{{position:static;margin-top:48px}}.rule2{{grid-template-columns:1fr}}}}
-@media (max-width:640px){{.sumbar{{grid-template-columns:1fr 1fr}}.sumbar div:nth-child(3){{border-left:0}}.sumbar div:nth-child(n+3){{border-top:1px solid var(--rule-soft)}}
+@media (max-width:640px){{.seg button{{padding:0 10px;font-size:13px}}.sumbar{{grid-template-columns:1fr 1fr}}.sumbar div:nth-child(3){{border-left:0}}.sumbar div:nth-child(n+3){{border-top:1px solid var(--rule-soft)}}
 .board{{padding:14px 16px;grid-template-columns:repeat(2,minmax(0,1fr))}}.vhead,.legend{{padding:14px 16px}}.detail{{margin:0 16px 14px}}.detail dl{{grid-template-columns:1fr}}.detail dt{{margin-top:6px}}}}
 </style></head><body><main>
 <div class="head">
@@ -181,8 +182,8 @@ page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name
  <div class="vhead"><h2 id="v-h">Published IDs, checked two ways</h2>
  <div class="segs"><div class="seg" role="radiogroup" aria-label="Which list" id="cseg">{''.join(f'<button type="button" role="radio" aria-checked="{str(i == len(ORDER) - 1).lower()}" data-c="{e(c)}">{e(LABEL[c])}&nbsp; <span>{len(S[c]["records"])}</span></button>' for i, c in enumerate(ORDER))}</div>
  <div class="seg" role="radiogroup" aria-label="How IDs are checked" id="mseg">
-  <button type="button" role="radio" aria-checked="false" data-m="fmt">Format check only</button>
-  <button type="button" role="radio" aria-checked="true" data-m="desk">Checked with the authority</button>
+  <button type="button" role="radio" aria-checked="false" data-m="fmt">Format only</button>
+  <button type="button" role="radio" aria-checked="true" data-m="desk">Authority check</button>
  </div></div></div>
  <p class="cnote" id="cnote"></p>
  <div class="sumbar" id="sum"></div>
@@ -217,7 +218,8 @@ page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name
  <button type="button" role="radio" aria-checked="false" data-t="Retry">Retry&nbsp; <span>{len(retry)}</span></button>
  <button type="button" role="radio" aria-checked="false" data-t="Auto">Auto&nbsp; <span>{len(auto)}</span></button>
 </div>
-<div class="scroll"><table class="t" id="rows"><thead><tr><th>Company</th><th>As printed</th><th>Format check</th><th>Authority check</th><th>Action</th></tr></thead><tbody>{''.join(rows)}</tbody></table></div>
+<details class="all"><summary>Show the table of all {len(ALL)} IDs</summary>
+<div class="scroll"><table class="t" id="rows"><thead><tr><th>Company</th><th>As printed</th><th>Format check</th><th>Authority check</th><th>Action</th></tr></thead><tbody>{''.join(rows)}</tbody></table></div></details>
 </div>
 
 <aside class="side" aria-label="About this build">
