@@ -2,14 +2,14 @@
  "cohorts": {
   "today": {
    "model_meta": {
+    "cohort": "today",
     "model": "claude-opus-5-5",
     "runs": 3,
     "batch_id": "msgbatch_01TZJCHPco81TnrHMHtojwpW",
     "requests": 168,
     "input_tokens": 243969,
     "output_tokens": 16301,
-    "cost_usd": 0.6509,
-    "cohort": "today"
+    "cost_usd": 0.6509
    },
    "funnel": {
     "companies": 92,

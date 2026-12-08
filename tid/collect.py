@@ -51,11 +51,15 @@ SNAPSHOT_MAX_YEAR = 2020
 def get(url: str) -> tuple[int, str, str]:
     """Fetch a page. In the 2019 cohort, fetch the Internet Archive copy nearest to 2019."""
     if COHORT != "today":
-        status, final, html = _get(f"https://web.archive.org/web/{COHORT}id_/{url}")
+        # The Internet Archive blocks bursts, so go slowly and back off once when refused.
+        for wait in (4, 90):
+            time.sleep(wait)
+            status, final, html = _get(f"https://web.archive.org/web/{COHORT}id_/{url}")
+            if status not in (0, 429, 503):
+                break
         m = WAYBACK.match(final)
         if not m or int(m.group(1)[:4]) > SNAPSHOT_MAX_YEAR:
-            return 0, url, ""
-        time.sleep(1.0)
+            return status if status in (0, 429, 503) else 404, url, ""
         return status, f"{m.group(2)}#archived-{m.group(1)}", html
     return _get(url)
 
@@ -126,7 +130,10 @@ def collect_one(row: dict) -> dict:
     tried.append({"url": site, "status": status})
     pages = [(final, html)] if html else []
     urls = legal_links(final, html) if html else []
-    urls += [site + p for p in FALLBACK[country] if site + p not in urls]
+    if COHORT != "today":
+        urls = urls[:3]  # fewer archive requests per company
+    fallback = FALLBACK[country] if COHORT == "today" else FALLBACK[country][:2]
+    urls += [site + p for p in fallback if site + p not in urls]
     for u in urls:
         if any(t["url"] == u for t in tried):
             continue

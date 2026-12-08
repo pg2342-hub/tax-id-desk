@@ -8,10 +8,10 @@ from datetime import datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-S = json.loads((ROOT / "results/summary.json").read_text(encoding="utf-8"))
-F = S["funnel"]
-R = S["records"]
+S = json.loads((ROOT / "results/summary.json").read_text(encoding="utf-8"))["cohorts"]
 COUNTRY = {"DE": "Germany", "AT": "Austria", "NO": "Norway"}
+ORDER = [c for c in ("today", "2019") if c in S] + [c for c in S if c not in ("today", "2019")]
+LABEL = {c: ("Published today" if c == "today" else f"Published around {c}") for c in ORDER}
 
 
 def e(x) -> str:
@@ -27,50 +27,57 @@ def day(ts: str | None) -> str:
         return ts[:10]
 
 
-checked_day = day(max((r["checked_at"] or "") for r in R)) if R else ""
-review = [r for r in R if r["action"] == "Review"]
-retry = [r for r in R if r["action"] == "Retry"]
-auto = [r for r in R if r["action"] == "Auto"]
-changes = [r for r in R if r["tax_changes"]]
-fmt_rc = sum(1 for r in R if r["format_reverse_charge"])
-desk_rc = sum(1 for r in R if r["reverse_charge"])
-cost = S["model_meta"].get("cost_usd")
-runs = S["model_meta"].get("runs")
+ALL = [r for c in ORDER for r in S[c]["records"]]
+checked_day = day(max((r["checked_at"] or "") for r in ALL)) if ALL else ""
+review = [r for r in ALL if r["action"] == "Review"]
+retry = [r for r in ALL if r["action"] == "Retry"]
+auto = [r for r in ALL if r["action"] == "Auto"]
+changes = [r for r in ALL if r["tax_changes"]]
+cost = round(sum(S[c]["model_meta"].get("cost_usd") or 0 for c in ORDER), 2)
+runs = S[ORDER[0]]["model_meta"].get("runs")
+old = [c for c in ORDER if c != "today"]
+OLD = S[old[0]] if old else None
 
-# Funnel: companies -> page with an ID -> 3 reads agree -> right shape -> confirmed today.
+# Signature visual: the same funnel for each cohort, bars side by side, to scale.
 steps = [
-    ("Companies in the list", F["companies"]),
-    ("Legal notice shows an ID", F["page_with_id"]),
-    (f"Claude's {runs} reads agree", F["extracted"]),
-    ("Right shape (format check)", F["format_valid"]),
-    ("Confirmed by the tax authority", F["authority_valid"]),
+    ("Companies in the list", "companies"),
+    ("Legal notice shows an ID", "page_with_id"),
+    (f"Claude's {runs} reads agree", "extracted"),
+    ("Right shape (format check)", "format_valid"),
+    ("Confirmed by the authority today", "authority_valid"),
 ]
-W, BAR, GAP = 640, 30, 14
-top = max(v for _, v in steps) or 1
-svg = [f'<svg viewBox="0 0 {W} {len(steps) * (BAR + GAP) + 6}" role="img" aria-label="Funnel from {steps[0][1]} companies to {steps[-1][1]} IDs confirmed by the tax authority">']
-for i, (label, v) in enumerate(steps):
-    y = i * (BAR + GAP)
-    w = max(2, round(380 * v / top))
-    fill = "var(--green)" if i == len(steps) - 1 else "var(--ink)"
-    svg.append(f'<text x="0" y="{y + 20}" class="fl">{e(label)}</text>')
-    svg.append(f'<rect x="240" y="{y + 2}" width="{w}" height="{BAR - 6}" rx="4" fill="{fill}"/>')
-    svg.append(f'<text x="{240 + w + 8}" y="{y + 20}" class="fn">{v}</text>')
+W, ROW = 640, 46
+top = max(S[c]["funnel"]["companies"] for c in ORDER) or 1
+svg = [f'<svg viewBox="0 0 {W} {len(steps) * ROW + 30}" role="img" aria-label="Funnel for each list, from companies to IDs confirmed by the tax authority">']
+for j, c in enumerate(ORDER):
+    x = 240 + j * 150
+    svg.append(f'<rect x="{x}" y="4" width="10" height="10" rx="2" fill="{"var(--ink)" if j == 0 else "var(--ink-2)"}"/><text x="{x + 16}" y="13" class="fl">{e(LABEL[c])}</text>')
+for i, (label, k) in enumerate(steps):
+    y = 26 + i * ROW
+    svg.append(f'<text x="0" y="{y + 18}" class="fl">{e(label)}</text>')
+    for j, c in enumerate(ORDER):
+        v = S[c]["funnel"][k]
+        w = max(2, round(330 * v / top))
+        last = i == len(steps) - 1
+        fill = "var(--green)" if last and j == 0 else ("var(--green-deep)" if last else ("var(--ink)" if j == 0 else "var(--ink-2)"))
+        svg.append(f'<rect x="240" y="{y + 2 + j * 18}" width="{w}" height="14" rx="3" fill="{fill}"/>')
+        svg.append(f'<text x="{240 + w + 6}" y="{y + 13 + j * 18}" class="fn">{v}</text>')
 svg.append("</svg>")
 funnel_svg = "".join(svg)
 
 
 def tile_data(r: dict) -> dict:
-    return {k: r.get(k) for k in ("key", "country", "company", "page", "as_printed", "label", "normalized", "legal_name", "registry_name",
+    return {k: r.get(k) for k in ("key", "cohort", "archived_at", "published_today", "country", "company", "page", "as_printed", "label", "normalized", "legal_name", "registry_name",
                                    "name_check", "checksum_ok", "format_status", "authority", "authority_status", "proof",
                                    "desk_status", "reverse_charge", "format_reverse_charge", "tax_changes", "action", "reasons",
                                    "invoice_note", "user_error")}
 
 
 rows = []
-for r in sorted(R, key=lambda r: ({"Review": 0, "Retry": 1, "Auto": 2}[r["action"]], r["country"], r["company"].lower())):
+for r in sorted(ALL, key=lambda r: ({"Review": 0, "Retry": 1, "Auto": 2}[r["action"]], ORDER.index(r["cohort"]), r["country"], r["company"].lower())):
     reasons = " ".join(r["reasons"]) or ("Confirmed; nothing about the tax changes." if r["action"] == "Auto" else "Authority did not answer; keeps its status and is checked again.")
     rows.append(
-        f'<tr data-a="{e(r["action"])}"><td>{e(r["company"])}<div class="ch">{e(COUNTRY[r["country"]])}</div></td>'
+        f'<tr data-a="{e(r["action"])}"><td>{e(r["company"])}<div class="ch">{e(COUNTRY[r["country"]])}, {e(LABEL[r["cohort"]].lower())}</div></td>'
         f'<td class="n">{e(r["as_printed"])}</td><td>{e(r["format_status"])}</td>'
         f'<td>{e(r["desk_status"])}<div class="ch">{e(r["authority"])}: {e(r["authority_status"])}</div></td>'
         f'<td><span class="act act-{e(r["action"].lower())}">{e(r["action"])}</span><div class="why">{e(reasons)}</div></td></tr>'
@@ -78,26 +85,27 @@ for r in sorted(R, key=lambda r: ({"Review": 0, "Retry": 1, "Auto": 2}[r["action
 
 queue = []
 for r in review:
+    src = f' <a href="https://web.archive.org/web/{r["archived_at"]}/{r["page"].split("#")[0]}">archived page</a>' if r.get("archived_at") else ""
     queue.append(
         f'<div class="qi"><div class="qh"><b>{e(r["company"])}</b><span class="n">{e(r["normalized"])}</span></div>'
         f'<p>{e(" ".join(r["reasons"]))}</p>'
-        f'<p class="ch">Registry name: {e(r["registry_name"] or "not returned")}. Page names: {e(r["legal_name"] or "not found")}.</p>'
+        f'<p class="ch">{e(LABEL[r["cohort"]])}.{src} Registry name: {e(r["registry_name"] or "not returned")}. Name on the page: {e(r["legal_name"] or "not found")}.</p>'
         f'<p class="ch">If approved, invoices say: {e(r["invoice_note"])}</p></div>'
     )
 queue_html = "".join(queue) or '<p class="note">Nothing needs a person this run.</p>'
 
 per_country = []
-for c, d in S["by_country"].items():
-    st = d["statuses"]
-    per_country.append(
-        f'<tr><td>{COUNTRY[c]}</td><td class="n">{d["companies"]}</td><td class="n">{d["checked"]}</td>'
-        f'<td class="n">{st.get("VALID", 0)}</td><td class="n">{d["checked"] - st.get("VALID", 0)}</td>'
-        f'<td class="n">{d["actions"].get("Review", 0)}</td></tr>'
-    )
+for c in ORDER:
+    for cc, d in S[c]["by_country"].items():
+        st = d["statuses"]
+        per_country.append(
+            f'<tr><td>{COUNTRY[cc]}<div class="ch">{e(LABEL[c])}</div></td><td class="n">{d["companies"]}</td><td class="n">{d["checked"]}</td>'
+            f'<td class="n">{st.get("VALID", 0)}</td><td class="n">{d["checked"] - st.get("VALID", 0)}</td>'
+            f'<td class="n">{d["actions"].get("Review", 0)}</td></tr>'
+        )
 
-lead_num = f"{F['authority_valid']} of {F['format_valid']}"
-desc = (f"Checked {F['format_valid']} published VAT and tax IDs live with VIES and the Brønnøysund register: "
-        f"{F['authority_valid']} confirmed, {len(changes)} would change the tax on an invoice.")
+desc = (f"Checked {len(ALL)} published VAT and tax IDs live with VIES and the Brønnøysund register: "
+        f"{sum(1 for r in ALL if r['authority_status'] == 'VALID')} confirmed, {len(changes)} would change the tax on an invoice.")
 
 page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Tax ID desk</title>
@@ -107,6 +115,7 @@ page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name
 .verdict{{margin:36px 0 0;border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;overflow:hidden}}
 .vhead{{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding:18px 24px;border-bottom:1px solid var(--rule)}}
 .vhead h2{{all:unset;font:300 22px/1.2 var(--serif)}}
+.segs{{display:flex;flex-wrap:wrap;gap:8px}}.cnote{{margin:0;padding:12px 24px 0;color:var(--ink-2);font-size:14px;max-width:60em}}
 .seg{{display:flex;width:fit-content;max-width:100%;flex-wrap:wrap;gap:2px;padding:3px;border:1px solid var(--rule);border-radius:999px;background:var(--paper)}}
 .seg button{{min-height:34px;padding:0 14px;border:0;border-radius:999px;background:transparent;color:var(--ink-2);font:500 14px/1 var(--sans);cursor:pointer}}
 .seg button span{{font-weight:400;opacity:.8}}
@@ -169,11 +178,13 @@ page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name
 </div>
 
 <section class="verdict" aria-labelledby="v-h">
- <div class="vhead"><h2 id="v-h">{F['format_valid']} published IDs, two ways of checking</h2>
- <div class="seg" role="radiogroup" aria-label="How IDs are checked">
+ <div class="vhead"><h2 id="v-h">Published IDs, checked two ways</h2>
+ <div class="segs"><div class="seg" role="radiogroup" aria-label="Which list" id="cseg">{''.join(f'<button type="button" role="radio" aria-checked="{str(i == len(ORDER) - 1).lower()}" data-c="{e(c)}">{e(LABEL[c])}&nbsp; <span>{len(S[c]["records"])}</span></button>' for i, c in enumerate(ORDER))}</div>
+ <div class="seg" role="radiogroup" aria-label="How IDs are checked" id="mseg">
   <button type="button" role="radio" aria-checked="false" data-m="fmt">Format check only</button>
   <button type="button" role="radio" aria-checked="true" data-m="desk">Checked with the authority</button>
- </div></div>
+ </div></div></div>
+ <p class="cnote" id="cnote"></p>
  <div class="sumbar" id="sum"></div>
  <div class="board" id="board" role="list"></div>
  <div class="detail" id="detail" aria-live="polite"></div>
@@ -185,12 +196,12 @@ page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name
 <p class="point">A format check only says an ID has the right number of digits. Reverse charge is a claim that the buyer is a VAT-registered business today, and if that is wrong the seller owes the VAT it never charged. This desk asks the authority, keeps the dated answer as proof, and only acts on its own when nothing about the tax changes.</p>
 
 <h2 id="queue">Review queue</h2>
-<p class="note">{len(review)} of {len(R)} need a person: each would change the tax on invoices already sent or points at a different entity. Approving one applies the status and the invoice wording shown.</p>
+<p class="note">{len(review)} of {len(ALL)} need a person: each would change the tax on invoices already sent or points at a different entity. Approving one applies the status and the invoice wording shown.</p>
 {queue_html}
 
 <h2 id="funnel">From a list of companies to confirmed IDs</h2>
 <div class="chart">{funnel_svg}</div>
-<p class="note">Claude read each legal-notice page {runs} times through the Message Batches API (${cost} for all reads) and a page counted only when all {runs} reads named the same ID and code found that ID, character for character, on the page.</p>
+<p class="note">Claude read each legal-notice page {runs} times through the Message Batches API (${cost} for every read in both lists) and a page counted only when all {runs} reads named the same ID and code found that ID, character for character, on the page.</p>
 
 <h2 id="rules">What it does on its own</h2>
 <div class="rule2"><div><h3>Acts on its own</h3><ul><li>The authority confirms and the tax result stays the same: set Verified, store the dated answer.</li><li>The authority is down: keep the current status, check again later.</li></ul></div>
@@ -201,7 +212,7 @@ page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name
 
 <h2 id="all">Every ID</h2>
 <div class="seg" role="radiogroup" aria-label="Filter by action" id="flt">
- <button type="button" role="radio" aria-checked="true" data-t="all">All&nbsp; <span>{len(R)}</span></button>
+ <button type="button" role="radio" aria-checked="true" data-t="all">All&nbsp; <span>{len(ALL)}</span></button>
  <button type="button" role="radio" aria-checked="false" data-t="Review">Review&nbsp; <span>{len(review)}</span></button>
  <button type="button" role="radio" aria-checked="false" data-t="Retry">Retry&nbsp; <span>{len(retry)}</span></button>
  <button type="button" role="radio" aria-checked="false" data-t="Auto">Auto&nbsp; <span>{len(auto)}</span></button>
@@ -221,13 +232,16 @@ python -m tid.decide</pre></div>
 </aside></div>
 </main>
 <script>
-const R={json.dumps([tile_data(r) for r in R], ensure_ascii=False)};
+const ALL={json.dumps([tile_data(r) for r in ALL], ensure_ascii=False)};
+const NOTE={json.dumps({c: (f"IDs printed on {S[c]['funnel']['page_with_id']} of {S[c]['funnel']['companies']} companies' legal notices today." if c == "today" else f"IDs printed on {S[c]['funnel']['page_with_id']} of {S[c]['funnel']['companies']} companies' legal notices as the Internet Archive saved them between 2017 and 2020, the way a customer list holds IDs collected at signup years ago. Every one is checked against the authority today.") for c in ORDER}, ensure_ascii=False)};
+let cohort={json.dumps(ORDER[-1])},R=[];
 const C={{DE:"Germany",AT:"Austria",NO:"Norway"}};
 let mode="desk",sel=null;
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}}[c]));
 function cls(r){{if(mode==="fmt")return r.format_reverse_charge?"ok":"bad";
  if(r.authority_status==="UNAVAILABLE")return "wait";return r.reverse_charge?"ok":"bad";}}
 function render(){{
+ R=ALL.filter(r=>r.cohort===cohort);document.getElementById("cnote").textContent=NOTE[cohort];
  const n=k=>R.filter(r=>cls(r)===k).length;
  const chg=R.filter(r=>r.tax_changes).length, rev=R.filter(r=>r.action==="Review").length;
  document.getElementById("sum").innerHTML = mode==="fmt"
@@ -239,7 +253,8 @@ function render(){{
  if(!r){{document.getElementById("detail").innerHTML="";return;}}
  const row=(k,v)=>`<dt>${{k}}</dt><dd>${{v}}</dd>`;
  document.getElementById("detail").innerHTML=`<h3>${{esc(r.company)}} <span class="n">${{C[r.country]}}</span></h3><dl>`+
-  row("As printed",`<span class="n">${{esc(r.label||"")}} ${{esc(r.as_printed)}}</span>`)+
+  row("As printed",`<span class="n">${{esc(r.label||"")}} ${{esc(r.as_printed)}}</span>`+(r.archived_at?` <span class="ch">(archived ${{r.archived_at.slice(0,4)}}-${{r.archived_at.slice(4,6)}}-${{r.archived_at.slice(6,8)}})</span>`:""))+
+  (r.cohort!=="today"?row("Published today",esc(r.published_today||"not found on today's page")):"")+
   row("Format check",`${{esc(r.format_status)}}${{r.checksum_ok?"":" (check digit fails)"}}`)+
   row("Authority",`${{esc(r.authority)}}: ${{esc(r.authority_status)}}${{r.user_error?" ("+esc(r.user_error)+")":""}}, ${{esc(r.proof)}}`)+
   row("Name on page",esc(r.legal_name||"not found"))+row("Name in registry",esc(r.registry_name||"not returned")+` (${{esc(r.name_check)}})`)+
@@ -247,8 +262,10 @@ function render(){{
   (r.reasons&&r.reasons.length?row("Why",esc(r.reasons.join(" "))):"")+
   row("Invoice says",esc(r.invoice_note))+`</dl>`;
 }}
-document.querySelectorAll(".verdict .seg button").forEach(b=>b.addEventListener("click",()=>{{
- document.querySelectorAll(".verdict .seg button").forEach(x=>x.setAttribute("aria-checked",String(x===b)));mode=b.dataset.m;render();}}));
+document.querySelectorAll("#mseg button").forEach(b=>b.addEventListener("click",()=>{{
+ document.querySelectorAll("#mseg button").forEach(x=>x.setAttribute("aria-checked",String(x===b)));mode=b.dataset.m;render();}}));
+document.querySelectorAll("#cseg button").forEach(b=>b.addEventListener("click",()=>{{
+ document.querySelectorAll("#cseg button").forEach(x=>x.setAttribute("aria-checked",String(x===b)));cohort=b.dataset.c;sel=null;render();}}));
 document.querySelectorAll("#flt button").forEach(b=>b.addEventListener("click",()=>{{
  document.querySelectorAll("#flt button").forEach(x=>x.setAttribute("aria-checked",String(x===b)));
  const t=b.dataset.t;document.querySelectorAll("#rows tbody tr").forEach(r=>r.hidden=!(t==="all"||r.dataset.a===t));}}));
@@ -258,4 +275,4 @@ render();
 (ROOT / "docs").mkdir(exist_ok=True)
 (ROOT / "docs/index.html").write_text(page, encoding="utf-8")
 (ROOT / "docs/.nojekyll").write_text("", encoding="utf-8")
-print("wrote docs/index.html", len(R), "records")
+print("wrote docs/index.html", len(ALL), "records")

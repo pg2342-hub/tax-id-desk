@@ -1,7 +1,8 @@
 name: run
 # Full run: fetch legal-notice pages, Claude reads them (Batches API, 3 reads each),
 # then live checks with VIES and Brønnøysund. Recheck: only the live checks on the stored IDs, no model calls.
-# .run/cohorts lists the cohorts to run: "today" and/or an archive year such as "2019".
+# .run/cohorts lists the cohorts to collect and read: "today" and/or an archive year such as "2019".
+# Live checks always run for every cohort already read.
 on:
   workflow_dispatch:
     inputs:
@@ -46,14 +47,18 @@ jobs:
         run: for c in $(cat .run/cohorts); do python -m tid.extract --cohort "$c" --runs "${{ steps.mode.outputs.runs }}"; done
       - name: Live checks
         run: |
-          for c in $(cat .run/cohorts); do
+          for f in data/extracted_*.json; do
+            c=$(basename "$f" .json); c=${c#extracted_}
             python -m tid.verify --cohort "$c"
           done
       - run: python -m tid.decide
-      - run: |
+      - name: Build demo page
+        continue-on-error: true
+        run: |
           python scripts/build_demo.py
           python scripts/demo_chrome.py docs/index.html --repo tax-id-desk
       - name: Commit results
+        if: always()
         run: |
           git config user.name "Pranav Gudise"
           git config user.email "273664482+pg2342-hub@users.noreply.github.com"
