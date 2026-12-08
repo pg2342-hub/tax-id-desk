@@ -19,20 +19,23 @@ Every ID from both lists is checked against the authority today: the EU's VIES s
 
 | | Published today | Published around 2019 |
 |---|---|---|
-| Companies | 92 | 53 of 116 (archive throttling stopped the rest) |
-| Legal notice with an ID found | 55 | 4 |
-| IDs read and agreed on by 3 reads | 55 | 4 |
-| Right shape and check digit | 55 | 4 |
-| Confirmed by the authority today | 55 | 4 |
-| Tax would change on invoices already sent | 0 | 0 |
-| Sent to a person | 0 | 2 |
+| Companies | 92 | 116 |
+| Legal notice with an ID found | 55 | 36 |
+| IDs read and agreed on by 3 reads | 55 | 36 |
+| Right shape and check digit | 55 | 36 |
+| Confirmed by the authority today | 55 | 32 |
+| Tax would change on invoices already sent | 0 | 2 |
+| Sent to a person | 0 | 8 |
 
 What the numbers say:
 
-- **All 55 IDs read from today's pages are live.** A format check and the authority agree on every one, so on this list nothing about the tax would change, and the format-only risk does not show up in fresh IDs. What the desk adds here is a dated authority answer per ID. VIES only issues a consultation number when the seller's own VAT ID is sent with the request, which this public demo does not do, so a real deployment would send it to get proof that holds up with a tax office.
-- **Old IDs drift even when they still validate.** In 2 of the 4 IDs recovered from 2019 (Forto, AUTO1 Group), the ID is not the one the company publishes today. VIES still says both are valid but, for Germany, cannot say for whom, so a recheck alone would pass them. The desk compares against the current ID and sends both to a person to confirm which entity the customer is billed as. Four IDs is a small sample: the archive throttled most requests.
-- **Germany returns no names.** VIES answers "valid" for German IDs without the registered name or address, so a name check is impossible there. 31 of 31 German checks came back without a name. Austria and Norway returned names, and all of them matched the name on the page.
-- **Pages are the hard part, not the check.** 37 of 92 companies gave no usable ID: bot blocks (403/429), pages built in JavaScript, and links the crawler did not find. In a real onboarding the list comes from the customer's billing system, so this gap does not apply, but it is why a first week should start from the billing export.
+- **Fresh IDs are fine; old ones are not.** All 55 IDs read from today's pages are live, so a format check and the authority agree on every one. Of the 36 IDs recovered from 2019 copies of the same pages, a format check still marks all 36 valid, but the authority confirms only 32.
+- **Two would change the tax.** VIES no longer recognises two Austrian IDs: the one Bitpanda printed in 2018, when its legal entity was still Coinimal GmbH, and the one on Tricentis's 2018 legal notice. A setup that trusts the stored ID would keep applying reverse charge to both. The desk sends them to a person with the 20% Austrian VAT that invoices already sent left out.
+- **Two Norwegian numbers left the VAT register but are still businesses.** DNB's 2018 page printed DNB ASA, the holding company, which is not VAT-registered; the bank today publishes DNB Bank ASA. Sbanken ASA, since merged into DNB, is also outside the VAT register. Neither means charging VOEC VAT, because both are still businesses, so the desk asks a person to confirm which entity is billed.
+- **Some old IDs still pass but are no longer the one in use.** Forto and AUTO1 Group publish a different ID today than in 2019, and the 2019 Kapsch page printed the parent company's ID rather than Kapsch TrafficCom's, yet VIES still says the old ones are valid, so a recheck alone passes them. Hokify's 2018 ID is valid but registered to hokify GmbH, while the page then named JobSwipr GmbH, its earlier name. Wirecard's ID still validates, more than six years after its insolvency. All of these go to a person except Wirecard, where the authority still answers valid and nothing on file changed, which is a case only a human with the news would catch.
+- **Germany returns no names.** VIES answers "valid" for German IDs without the registered name, so a name check is impossible there: 48 of 48 German answers across both lists had no name. Austria and Norway returned names, which is how the Hokify rename surfaced.
+- **What the desk adds even when nothing changes** is a dated authority answer per ID. VIES only issues a consultation number when the seller's own VAT ID is sent with the request, which this public demo does not do; a real deployment would send it to get proof that holds up with a tax office.
+- **Pages are the hard part, not the check.** 37 of 92 companies gave no usable ID today (bot blocks, pages built in JavaScript, links the crawler did not find), and the Internet Archive throttled many 2019 requests. In a real onboarding the list comes from the customer's billing system, so this gap does not apply.
 
 ## How it decides
 
@@ -46,7 +49,7 @@ For each ID:
 
 Claude (claude-opus-5-5, Message Batches API) reads each legal-notice snippet three times. A read counts only if all three agree and code confirms that the ID and the company name appear verbatim on the page. The model never decides tax status; the authority does.
 
-Cost of both runs: $0.65 for today's list and $0.04 for the 2019 list.
+Cost of the model reads: $0.65 for today's list and $0.37 for the 2019 list.
 
 ## Run it yourself
 
