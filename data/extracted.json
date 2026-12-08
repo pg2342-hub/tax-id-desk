@@ -1,0 +1,2950 @@
+{
+ "meta": {
+  "model": "claude-opus-5-5",
+  "runs": 3,
+  "batch_id": "msgbatch_01TZJCHPco81TnrHMHtojwpW",
+  "requests": 168,
+  "input_tokens": 243969,
+  "output_tokens": 16301,
+  "cost_usd": 0.6509
+ },
+ "records": [
+  {
+   "key": "de-personio",
+   "country": "DE",
+   "company": "Personio",
+   "site": "https://www.personio.de",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-contentful",
+   "country": "DE",
+   "company": "Contentful",
+   "site": "https://www.contentful.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-staffbase",
+   "country": "DE",
+   "company": "Staffbase",
+   "site": "https://staffbase.com",
+   "page": "https://staffbase.com/legal/site-notice",
+   "candidates": [
+    "DE297548466"
+   ],
+   "reads": [
+    {
+     "legal_name": "Staffbase SE",
+     "tax_id_as_printed": "DE297548466",
+     "label_as_printed": "Tax-ID.:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Staffbase SE",
+     "tax_id_as_printed": "DE297548466",
+     "label_as_printed": "Tax-ID.:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Staffbase SE",
+     "tax_id_as_printed": "DE297548466",
+     "label_as_printed": "Tax-ID.:",
+     "other_entities": false,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "DE297548466",
+   "legal_name": "Staffbase SE",
+   "label_as_printed": "Tax-ID.:",
+   "other_entities": false,
+   "parsed": {
+    "country": "DE",
+    "raw": "DE297548466",
+    "compact": "DE297548466",
+    "number": "297548466",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "de-commercetools",
+   "country": "DE",
+   "company": "commercetools",
+   "site": "https://commercetools.com",
+   "page": "https://commercetools.com/imprint",
+   "candidates": [
+    "DE 249425664"
+   ],
+   "reads": [
+    {
+     "legal_name": "commercetools GmbH",
+     "tax_id_as_printed": "DE 249425664",
+     "label_as_printed": "VAT Identification Number",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "commercetools GmbH",
+     "tax_id_as_printed": "DE 249425664",
+     "label_as_printed": "VAT Identification Number",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "commercetools GmbH",
+     "tax_id_as_printed": "DE 249425664",
+     "label_as_printed": "VAT Identification Number",
+     "other_entities": false,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "DE 249425664",
+   "legal_name": "commercetools GmbH",
+   "label_as_printed": "VAT Identification Number",
+   "other_entities": false,
+   "parsed": {
+    "country": "DE",
+    "raw": "DE 249425664",
+    "compact": "DE249425664",
+    "number": "249425664",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "de-sennder",
+   "country": "DE",
+   "company": "sennder",
+   "site": "https://www.sennder.com",
+   "page": "https://www.sennder.com/contact",
+   "candidates": [
+    "DE348190767"
+   ],
+   "reads": [
+    {
+     "legal_name": "sennder Deutschland GmbH",
+     "tax_id_as_printed": "DE348190767",
+     "label_as_printed": "VAT:",
+     "other_entities": true,
+     "problems": []
+    },
+    {
+     "legal_name": "sennder Deutschland GmbH",
+     "tax_id_as_printed": "DE348190767",
+     "label_as_printed": "VAT:",
+     "other_entities": true,
+     "problems": []
+    },
+    {
+     "legal_name": "sennder Deutschland GmbH",
+     "tax_id_as_printed": "DE348190767",
+     "label_as_printed": "VAT:",
+     "other_entities": true,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "DE348190767",
+   "legal_name": "sennder Deutschland GmbH",
+   "label_as_printed": "VAT:",
+   "other_entities": true,
+   "parsed": {
+    "country": "DE",
+    "raw": "DE348190767",
+    "compact": "DE348190767",
+    "number": "348190767",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "de-forto",
+   "country": "DE",
+   "company": "Forto",
+   "site": "https://forto.com",
+   "page": "https://forto.com/en/imprint/",
+   "candidates": [
+    "DE 348812473",
+    "DE 306034628"
+   ],
+   "reads": [
+    {
+     "legal_name": "Forto Logistics SE & Co. KG",
+     "tax_id_as_printed": "DE 348812473",
+     "label_as_printed": "VAT ID:",
+     "other_entities": true,
+     "problems": []
+    },
+    {
+     "legal_name": "Forto Logistics SE & Co. KG",
+     "tax_id_as_printed": "DE 348812473",
+     "label_as_printed": "VAT ID:",
+     "other_entities": true,
+     "problems": []
+    },
+    {
+     "legal_name": "Forto Logistics SE & Co. KG",
+     "tax_id_as_printed": "DE 348812473",
+     "label_as_printed": "VAT ID:",
+     "other_entities": true,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "DE 348812473",
+   "legal_name": "Forto Logistics SE & Co. KG",
+   "label_as_printed": "VAT ID:",
+   "other_entities": true,
+   "parsed": {
+    "country": "DE",
+    "raw": "DE 348812473",
+    "compact": "DE348812473",
+    "number": "348812473",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "de-pitch",
+   "country": "DE",
+   "company": "Pitch",
+   "site": "https://pitch.com",
+   "page": "https://pitch.com/legal-notice",
+   "candidates": [
+    "DE316292236"
+   ],
+   "reads": [
+    {
+     "legal_name": "Pitch Software GmbH",
+     "tax_id_as_printed": "DE316292236",
+     "label_as_printed": "VAT-ID (Umsatzsteueridentifikationsnummer)",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Pitch Software GmbH",
+     "tax_id_as_printed": "DE316292236",
+     "label_as_printed": "VAT-ID (Umsatzsteueridentifikationsnummer)",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Pitch Software GmbH",
+     "tax_id_as_printed": "DE316292236",
+     "label_as_printed": "VAT-ID (Umsatzsteueridentifikationsnummer)",
+     "other_entities": false,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "DE316292236",
+   "legal_name": "Pitch Software GmbH",
+   "label_as_printed": "VAT-ID (Umsatzsteueridentifikationsnummer)",
+   "other_entities": false,
+   "parsed": {
+    "country": "DE",
+    "raw": "DE316292236",
+    "compact": "DE316292236",
+    "number": "316292236",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "de-n26",
+   "country": "DE",
+   "company": "N26",
+   "site": "https://n26.com",
+   "page": "https://n26.com/en-eu/imprint",
+   "candidates": [
+    "DE290735643",
+    "DE305957096"
+   ],
+   "reads": [
+    {
+     "legal_name": "N26 SE",
+     "tax_id_as_printed": "DE290735643",
+     "label_as_printed": "VAT-ID:",
+     "other_entities": true,
+     "problems": []
+    },
+    {
+     "legal_name": "N26 SE",
+     "tax_id_as_printed": "DE290735643",
+     "label_as_printed": "VAT-ID:",
+     "other_entities": true,
+     "problems": []
+    },
+    {
+     "legal_name": "N26 SE",
+     "tax_id_as_printed": "DE290735643",
+     "label_as_printed": "VAT-ID:",
+     "other_entities": true,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "DE290735643",
+   "legal_name": "N26 SE",
+   "label_as_printed": "VAT-ID:",
+   "other_entities": true,
+   "parsed": {
+    "country": "DE",
+    "raw": "DE290735643",
+    "compact": "DE290735643",
+    "number": "290735643",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "de-trade-republic",
+   "country": "DE",
+   "company": "Trade Republic",
+   "site": "https://traderepublic.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-scalable-capital",
+   "country": "DE",
+   "company": "Scalable Capital",
+   "site": "https://de.scalable.capital",
+   "page": "https://de.scalable.capital/impressum",
+   "candidates": [
+    "DE300434774"
+   ],
+   "reads": [
+    {
+     "legal_name": "Scalable Capital Bank GmbH",
+     "tax_id_as_printed": "DE300434774",
+     "label_as_printed": "Umsatzsteuer-Identifikationsnummer",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Scalable Capital Bank GmbH",
+     "tax_id_as_printed": "DE300434774",
+     "label_as_printed": "Umsatzsteuer-Identifikationsnummer",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Scalable Capital Bank GmbH",
+     "tax_id_as_printed": "DE300434774",
+     "label_as_printed": "Umsatzsteuer-Identifikationsnummer",
+     "other_entities": false,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "DE300434774",
+   "legal_name": "Scalable Capital Bank GmbH",
+   "label_as_printed": "Umsatzsteuer-Identifikationsnummer",
+   "other_entities": false,
+   "parsed": {
+    "country": "DE",
+    "raw": "DE300434774",
+    "compact": "DE300434774",
+    "number": "300434774",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "de-babbel",
+   "country": "DE",
+   "company": "Babbel",
+   "site": "https://www.babbel.com",
+   "page": "https://de.babbel.com/legal/imprint",
+   "candidates": [
+    "DE 257994711"
+   ],
+   "reads": [
+    {
+     "legal_name": "Babbel GmbH",
+     "tax_id_as_printed": "DE 257994711",
+     "label_as_printed": "USt-IdNr.:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Babbel GmbH",
+     "tax_id_as_printed": "DE 257994711",
+     "label_as_printed": "USt-IdNr.:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Babbel GmbH",
+     "tax_id_as_printed": "DE 257994711",
+     "label_as_printed": "USt-IdNr.:",
+     "other_entities": false,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "DE 257994711",
+   "legal_name": "Babbel GmbH",
+   "label_as_printed": "USt-IdNr.:",
+   "other_entities": false,
+   "parsed": {
+    "country": "DE",
+    "raw": "DE 257994711",
+    "compact": "DE257994711",
+    "number": "257994711",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "de-ecosia",
+   "country": "DE",
+   "company": "Ecosia",
+   "site": "https://www.ecosia.org",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-deepl",
+   "country": "DE",
+   "company": "DeepL",
+   "site": "https://www.deepl.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-raisin",
+   "country": "DE",
+   "company": "Raisin",
+   "site": "https://www.raisin.com",
+   "page": "https://www.raisin.com/de-de/impressum/",
+   "candidates": [
+    "DE287376984",
+    "DE 114104343"
+   ],
+   "reads": [
+    {
+     "legal_name": "Raisin SE",
+     "tax_id_as_printed": "DE287376984",
+     "label_as_printed": "USt-ID:",
+     "other_entities": true,
+     "problems": []
+    },
+    {
+     "legal_name": "Raisin SE",
+     "tax_id_as_printed": "DE287376984",
+     "label_as_printed": "USt-ID:",
+     "other_entities": true,
+     "problems": []
+    },
+    {
+     "legal_name": "Raisin SE",
+     "tax_id_as_printed": "DE287376984",
+     "label_as_printed": "USt-ID:",
+     "other_entities": true,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "DE287376984",
+   "legal_name": "Raisin SE",
+   "label_as_printed": "USt-ID:",
+   "other_entities": true,
+   "parsed": {
+    "country": "DE",
+    "raw": "DE287376984",
+    "compact": "DE287376984",
+    "number": "287376984",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "de-tado",
+   "country": "DE",
+   "company": "tado",
+   "site": "https://www.tado.com",
+   "page": "https://www.tado.com/de/legal/terms-and-conditions",
+   "candidates": [
+    "DE280012558"
+   ],
+   "reads": [
+    {
+     "legal_name": "tado GmbH",
+     "tax_id_as_printed": "DE280012558",
+     "label_as_printed": "USt-ID:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "tado GmbH",
+     "tax_id_as_printed": "DE280012558",
+     "label_as_printed": "USt-ID:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "tado GmbH",
+     "tax_id_as_printed": "DE280012558",
+     "label_as_printed": "USt-ID:",
+     "other_entities": false,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "DE280012558",
+   "legal_name": "tado GmbH",
+   "label_as_printed": "USt-ID:",
+   "other_entities": false,
+   "parsed": {
+    "country": "DE",
+    "raw": "DE280012558",
+    "compact": "DE280012558",
+    "number": "280012558",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "de-moss",
+   "country": "DE",
+   "company": "Moss",
+   "site": "https://www.getmoss.com",
+   "page": "https://www.getmoss.com/de-de/impressum",
+   "candidates": [
+    "DE326179053",
+    "DE335123823"
+   ],
+   "reads": [
+    {
+     "legal_name": "Nufin GmbH",
+     "tax_id_as_printed": "DE326179053",
+     "label_as_printed": "Umsatzsteuer-ID",
+     "other_entities": true,
+     "problems": []
+    },
+    {
+     "legal_name": "Nufin GmbH",
+     "tax_id_as_printed": "DE326179053",
+     "label_as_printed": "Umsatzsteuer-ID",
+     "other_entities": true,
+     "problems": []
+    },
+    {
+     "legal_name": "Nufin GmbH",
+     "tax_id_as_printed": "DE326179053",
+     "label_as_printed": "Umsatzsteuer-ID",
+     "other_entities": true,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "DE326179053",
+   "legal_name": "Nufin GmbH",
+   "label_as_printed": "Umsatzsteuer-ID",
+   "other_entities": true,
+   "parsed": {
+    "country": "DE",
+    "raw": "DE326179053",
+    "compact": "DE326179053",
+    "number": "326179053",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "de-candis",
+   "country": "DE",
+   "company": "Candis",
+   "site": "https://www.candis.io",
+   "page": "https://www.candis.io/impressum",
+   "candidates": [
+    "DE300859729"
+   ],
+   "reads": [
+    {
+     "legal_name": "Candis GmbH",
+     "tax_id_as_printed": "DE300859729",
+     "label_as_printed": "Umsatzsteuer-Identifikationsnummer gemäß §27 a Umsatzsteuergesetz:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Candis GmbH",
+     "tax_id_as_printed": "DE300859729",
+     "label_as_printed": "Umsatzsteuer-Identifikationsnummer gemäß §27 a Umsatzsteuergesetz:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Candis GmbH",
+     "tax_id_as_printed": "DE300859729",
+     "label_as_printed": "Umsatzsteuer-Identifikationsnummer gemäß §27 a Umsatzsteuergesetz:",
+     "other_entities": false,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "DE300859729",
+   "legal_name": "Candis GmbH",
+   "label_as_printed": "Umsatzsteuer-Identifikationsnummer gemäß §27 a Umsatzsteuergesetz:",
+   "other_entities": false,
+   "parsed": {
+    "country": "DE",
+    "raw": "DE300859729",
+    "compact": "DE300859729",
+    "number": "300859729",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "de-billie",
+   "country": "DE",
+   "company": "Billie",
+   "site": "https://www.billie.io",
+   "page": "https://www.billie.io/impressum",
+   "candidates": [
+    "DE310295470"
+   ],
+   "reads": [
+    {
+     "legal_name": "Billie GmbH",
+     "tax_id_as_printed": "DE310295470",
+     "label_as_printed": "Ust.-ID:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Billie GmbH",
+     "tax_id_as_printed": "DE310295470",
+     "label_as_printed": "Ust.-ID:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Billie GmbH",
+     "tax_id_as_printed": "DE310295470",
+     "label_as_printed": "Ust.-ID:",
+     "other_entities": false,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "DE310295470",
+   "legal_name": "Billie GmbH",
+   "label_as_printed": "Ust.-ID:",
+   "other_entities": false,
+   "parsed": {
+    "country": "DE",
+    "raw": "DE310295470",
+    "compact": "DE310295470",
+    "number": "310295470",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "de-mondu",
+   "country": "DE",
+   "company": "Mondu",
+   "site": "https://www.mondu.ai",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-finn",
+   "country": "DE",
+   "company": "FINN",
+   "site": "https://www.finn.com",
+   "page": "https://www.finn.com/de-DE/imprint",
+   "candidates": [
+    "DE 324875002"
+   ],
+   "reads": [
+    {
+     "legal_name": "FINN GmbH",
+     "tax_id_as_printed": "DE 324875002",
+     "label_as_printed": "Umsatzsteuer-Identifikationsnummer gemäß §27 a Umsatzsteuergesetz:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "FINN GmbH",
+     "tax_id_as_printed": "DE 324875002",
+     "label_as_printed": "Umsatzsteuer-Identifikationsnummer gemäß §27 a Umsatzsteuergesetz:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "FINN GmbH",
+     "tax_id_as_printed": "DE 324875002",
+     "label_as_printed": "Umsatzsteuer-Identifikationsnummer gemäß §27 a Umsatzsteuergesetz:",
+     "other_entities": false,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "DE 324875002",
+   "legal_name": "FINN GmbH",
+   "label_as_printed": "Umsatzsteuer-Identifikationsnummer gemäß §27 a Umsatzsteuergesetz:",
+   "other_entities": false,
+   "parsed": {
+    "country": "DE",
+    "raw": "DE 324875002",
+    "compact": "DE324875002",
+    "number": "324875002",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "de-enpal",
+   "country": "DE",
+   "company": "Enpal",
+   "site": "https://www.enpal.de",
+   "page": "https://www.enpal.de/impressum",
+   "candidates": [
+    "DE311761178"
+   ],
+   "reads": [
+    {
+     "legal_name": "Enpal B.V.",
+     "tax_id_as_printed": "DE311761178",
+     "label_as_printed": "USt-ID.:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Enpal B.V.",
+     "tax_id_as_printed": "DE311761178",
+     "label_as_printed": "USt-ID.:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Enpal B.V.",
+     "tax_id_as_printed": "DE311761178",
+     "label_as_printed": "USt-ID.:",
+     "other_entities": false,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "DE311761178",
+   "legal_name": "Enpal B.V.",
+   "label_as_printed": "USt-ID.:",
+   "other_entities": false,
+   "parsed": {
+    "country": "DE",
+    "raw": "DE311761178",
+    "compact": "DE311761178",
+    "number": "311761178",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "de-1komma5",
+   "country": "DE",
+   "company": "1KOMMA5",
+   "site": "https://1komma5.com",
+   "page": "https://1komma5.com/de/legal/impressum/",
+   "candidates": [
+    "DE 342997337"
+   ],
+   "reads": [
+    {
+     "legal_name": "1KOMMA5° GmbH",
+     "tax_id_as_printed": "DE 342997337",
+     "label_as_printed": "USt-IdNr.",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "1KOMMA5° GmbH",
+     "tax_id_as_printed": "DE 342997337",
+     "label_as_printed": "USt-IdNr.",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "1KOMMA5° GmbH",
+     "tax_id_as_printed": "DE 342997337",
+     "label_as_printed": "USt-IdNr.",
+     "other_entities": false,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "DE 342997337",
+   "legal_name": "1KOMMA5° GmbH",
+   "label_as_printed": "USt-IdNr.",
+   "other_entities": false,
+   "parsed": {
+    "country": "DE",
+    "raw": "DE 342997337",
+    "compact": "DE342997337",
+    "number": "342997337",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "de-idealo",
+   "country": "DE",
+   "company": "idealo",
+   "site": "https://www.idealo.de",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-auto1-group",
+   "country": "DE",
+   "company": "AUTO1 Group",
+   "site": "https://www.auto1-group.com",
+   "page": "https://www.auto1-group.com/de/imprint/",
+   "candidates": [
+    "DE320618428"
+   ],
+   "reads": [
+    {
+     "legal_name": "AUTO1 Group SE",
+     "tax_id_as_printed": "DE320618428",
+     "label_as_printed": "USt-IDNr.:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "AUTO1 Group SE",
+     "tax_id_as_printed": "DE320618428",
+     "label_as_printed": "USt-IDNr.:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "AUTO1 Group SE",
+     "tax_id_as_printed": "DE320618428",
+     "label_as_printed": "USt-IDNr.:",
+     "other_entities": false,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "DE320618428",
+   "legal_name": "AUTO1 Group SE",
+   "label_as_printed": "USt-IDNr.:",
+   "other_entities": false,
+   "parsed": {
+    "country": "DE",
+    "raw": "DE320618428",
+    "compact": "DE320618428",
+    "number": "320618428",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "de-teamviewer",
+   "country": "DE",
+   "company": "TeamViewer",
+   "site": "https://www.teamviewer.com",
+   "page": "https://www.teamviewer.com/en-us/legal/imprint/",
+   "candidates": [
+    "DE245838579",
+    "DE325349124"
+   ],
+   "reads": [
+    {
+     "legal_name": "TeamViewer Germany GmbH",
+     "tax_id_as_printed": "DE245838579",
+     "label_as_printed": "VAT:",
+     "other_entities": true,
+     "problems": []
+    },
+    {
+     "legal_name": "TeamViewer Germany GmbH",
+     "tax_id_as_printed": "DE245838579",
+     "label_as_printed": "VAT:",
+     "other_entities": true,
+     "problems": []
+    },
+    {
+     "legal_name": "TeamViewer Germany GmbH",
+     "tax_id_as_printed": "DE245838579",
+     "label_as_printed": "VAT:",
+     "other_entities": true,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "DE245838579",
+   "legal_name": "TeamViewer Germany GmbH",
+   "label_as_printed": "VAT:",
+   "other_entities": true,
+   "parsed": {
+    "country": "DE",
+    "raw": "DE245838579",
+    "compact": "DE245838579",
+    "number": "245838579",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "de-shopware",
+   "country": "DE",
+   "company": "Shopware",
+   "site": "https://www.shopware.com",
+   "page": "https://www.shopware.com/de/impressum/",
+   "candidates": [
+    "DE261679493"
+   ],
+   "reads": [
+    {
+     "legal_name": "shopware AG",
+     "tax_id_as_printed": "DE261679493",
+     "label_as_printed": "Umsatzsteuer-Identifikationsnummer:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "shopware AG",
+     "tax_id_as_printed": "DE261679493",
+     "label_as_printed": "Umsatzsteuer-Identifikationsnummer:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "shopware AG",
+     "tax_id_as_printed": "DE261679493",
+     "label_as_printed": "Umsatzsteuer-Identifikationsnummer:",
+     "other_entities": false,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "DE261679493",
+   "legal_name": "shopware AG",
+   "label_as_printed": "Umsatzsteuer-Identifikationsnummer:",
+   "other_entities": false,
+   "parsed": {
+    "country": "DE",
+    "raw": "DE261679493",
+    "compact": "DE261679493",
+    "number": "261679493",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "de-spryker",
+   "country": "DE",
+   "company": "Spryker",
+   "site": "https://spryker.com",
+   "page": "https://spryker.com/imprint",
+   "candidates": [
+    "DE298024761"
+   ],
+   "reads": [
+    {
+     "legal_name": "Spryker Systems GmbH",
+     "tax_id_as_printed": "DE298024761",
+     "label_as_printed": "VAT ID No.",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Spryker Systems GmbH",
+     "tax_id_as_printed": "DE298024761",
+     "label_as_printed": "VAT ID No.",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Spryker Systems GmbH",
+     "tax_id_as_printed": "DE298024761",
+     "label_as_printed": "VAT ID No.",
+     "other_entities": false,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "DE298024761",
+   "legal_name": "Spryker Systems GmbH",
+   "label_as_printed": "VAT ID No.",
+   "other_entities": false,
+   "parsed": {
+    "country": "DE",
+    "raw": "DE298024761",
+    "compact": "DE298024761",
+    "number": "298024761",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "de-datev",
+   "country": "DE",
+   "company": "DATEV",
+   "site": "https://www.datev.de",
+   "page": "https://www.datev.de/web/de/berufsgruppenuebergreifend/ueber-datev/impressum?utm_campaignid=datev-de&utm_medium=footer&utm_content=impressum&utm_target=neutral&utm_author=intern",
+   "candidates": [
+    "DE 133546770"
+   ],
+   "reads": [
+    {
+     "legal_name": "DATEV eG",
+     "tax_id_as_printed": "DE 133546770",
+     "label_as_printed": "Umsatzsteuer-Identifikationsnummer (USt-IdNr.)",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "DATEV eG",
+     "tax_id_as_printed": "DE 133546770",
+     "label_as_printed": "Umsatzsteuer-Identifikationsnummer (USt-IdNr.)",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "DATEV eG",
+     "tax_id_as_printed": "DE 133546770",
+     "label_as_printed": "Umsatzsteuer-Identifikationsnummer (USt-IdNr.)",
+     "other_entities": false,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "DE 133546770",
+   "legal_name": "DATEV eG",
+   "label_as_printed": "Umsatzsteuer-Identifikationsnummer (USt-IdNr.)",
+   "other_entities": false,
+   "parsed": {
+    "country": "DE",
+    "raw": "DE 133546770",
+    "compact": "DE133546770",
+    "number": "133546770",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "de-sevdesk",
+   "country": "DE",
+   "company": "sevDesk",
+   "site": "https://sevdesk.de",
+   "page": "https://sevdesk.de/impressum/",
+   "candidates": [
+    "DE291779897"
+   ],
+   "reads": [
+    {
+     "legal_name": "sevDesk GmbH",
+     "tax_id_as_printed": "DE291779897",
+     "label_as_printed": "Umsatzsteuer-Identifikationsnummer:",
+     "other_entities": true,
+     "problems": []
+    },
+    {
+     "legal_name": "sevDesk GmbH",
+     "tax_id_as_printed": "DE291779897",
+     "label_as_printed": "Umsatzsteuer-Identifikationsnummer:",
+     "other_entities": true,
+     "problems": []
+    },
+    {
+     "legal_name": "sevDesk GmbH",
+     "tax_id_as_printed": "DE291779897",
+     "label_as_printed": "Umsatzsteuer-Identifikationsnummer:",
+     "other_entities": true,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "DE291779897",
+   "legal_name": "sevDesk GmbH",
+   "label_as_printed": "Umsatzsteuer-Identifikationsnummer:",
+   "other_entities": true,
+   "parsed": {
+    "country": "DE",
+    "raw": "DE291779897",
+    "compact": "DE291779897",
+    "number": "291779897",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "de-lexoffice",
+   "country": "DE",
+   "company": "lexoffice",
+   "site": "https://www.lexoffice.de",
+   "page": "https://impressum.lexware.de/lexware-office",
+   "candidates": [
+    "DE812398835"
+   ],
+   "reads": [
+    {
+     "legal_name": "Haufe-Lexware GmbH & Co. KG",
+     "tax_id_as_printed": "DE812398835",
+     "label_as_printed": "Umsatzsteuer-Identifikationsnummer:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Haufe-Lexware GmbH & Co. KG",
+     "tax_id_as_printed": "DE812398835",
+     "label_as_printed": "Umsatzsteuer-Identifikationsnummer:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Haufe-Lexware GmbH & Co. KG",
+     "tax_id_as_printed": "DE812398835",
+     "label_as_printed": "Umsatzsteuer-Identifikationsnummer:",
+     "other_entities": false,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "DE812398835",
+   "legal_name": "Haufe-Lexware GmbH & Co. KG",
+   "label_as_printed": "Umsatzsteuer-Identifikationsnummer:",
+   "other_entities": false,
+   "parsed": {
+    "country": "DE",
+    "raw": "DE812398835",
+    "compact": "DE812398835",
+    "number": "812398835",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "de-blinkist",
+   "country": "DE",
+   "company": "Blinkist",
+   "site": "https://www.blinkist.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-getyourguide-deutschland",
+   "country": "DE",
+   "company": "GetYourGuide Deutschland",
+   "site": "https://www.getyourguide.de",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-hellofresh",
+   "country": "DE",
+   "company": "HelloFresh",
+   "site": "https://www.hellofresh.de",
+   "page": "https://www.hellofresh.de/about/impressum",
+   "candidates": [
+    "DE 301496358"
+   ],
+   "reads": [
+    {
+     "legal_name": "HelloFresh Deutschland SE & Co. KG",
+     "tax_id_as_printed": "DE 301496358",
+     "label_as_printed": "Ust-ID Nr.:",
+     "other_entities": true,
+     "problems": []
+    },
+    {
+     "legal_name": "HelloFresh Deutschland SE & Co. KG",
+     "tax_id_as_printed": "DE 301496358",
+     "label_as_printed": "Ust-ID Nr.:",
+     "other_entities": true,
+     "problems": []
+    },
+    {
+     "legal_name": "HelloFresh Deutschland SE & Co. KG",
+     "tax_id_as_printed": "DE 301496358",
+     "label_as_printed": "Ust-ID Nr.:",
+     "other_entities": false,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "DE 301496358",
+   "legal_name": "HelloFresh Deutschland SE & Co. KG",
+   "label_as_printed": "Ust-ID Nr.:",
+   "other_entities": true,
+   "parsed": {
+    "country": "DE",
+    "raw": "DE 301496358",
+    "compact": "DE301496358",
+    "number": "301496358",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "de-zalando",
+   "country": "DE",
+   "company": "Zalando",
+   "site": "https://www.zalando.de",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-delivery-hero",
+   "country": "DE",
+   "company": "Delivery Hero",
+   "site": "https://www.deliveryhero.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-flixbus",
+   "country": "DE",
+   "company": "FlixBus",
+   "site": "https://www.flixbus.de",
+   "page": "https://www.flixbus.de/impressum",
+   "candidates": [
+    "DE 283764680"
+   ],
+   "reads": [
+    {
+     "legal_name": "Flix SE",
+     "tax_id_as_printed": "DE 283764680",
+     "label_as_printed": "USt-ID",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Flix SE",
+     "tax_id_as_printed": "DE 283764680",
+     "label_as_printed": "USt-ID",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Flix SE",
+     "tax_id_as_printed": "DE 283764680",
+     "label_as_printed": "USt-ID",
+     "other_entities": false,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "DE 283764680",
+   "legal_name": "Flix SE",
+   "label_as_printed": "USt-ID",
+   "other_entities": false,
+   "parsed": {
+    "country": "DE",
+    "raw": "DE 283764680",
+    "compact": "DE283764680",
+    "number": "283764680",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "de-mytheresa",
+   "country": "DE",
+   "company": "Mytheresa",
+   "site": "https://www.mytheresa.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-westwing",
+   "country": "DE",
+   "company": "Westwing",
+   "site": "https://www.westwing.de",
+   "page": "https://www.westwing.de/i/imprint/",
+   "candidates": [
+    "DE815289147"
+   ],
+   "reads": [
+    {
+     "legal_name": "Westwing GmbH",
+     "tax_id_as_printed": "DE815289147",
+     "label_as_printed": "Umsatzsteueridentifikationsnummer:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Westwing GmbH",
+     "tax_id_as_printed": "DE815289147",
+     "label_as_printed": "Umsatzsteueridentifikationsnummer:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Westwing GmbH",
+     "tax_id_as_printed": "DE815289147",
+     "label_as_printed": "Umsatzsteueridentifikationsnummer:",
+     "other_entities": false,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "DE815289147",
+   "legal_name": "Westwing GmbH",
+   "label_as_printed": "Umsatzsteueridentifikationsnummer:",
+   "other_entities": false,
+   "parsed": {
+    "country": "DE",
+    "raw": "DE815289147",
+    "compact": "DE815289147",
+    "number": "815289147",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "de-solaris",
+   "country": "DE",
+   "company": "Solaris",
+   "site": "https://www.solarisgroup.com",
+   "page": "https://www.solarisgroup.com/en/imprint/",
+   "candidates": [
+    "DE301501229"
+   ],
+   "reads": [
+    {
+     "legal_name": "Solaris SE",
+     "tax_id_as_printed": "DE301501229",
+     "label_as_printed": "VAT registration number:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Solaris SE",
+     "tax_id_as_printed": "DE301501229",
+     "label_as_printed": "VAT registration number:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Solaris SE",
+     "tax_id_as_printed": "DE301501229",
+     "label_as_printed": "VAT registration number:",
+     "other_entities": false,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "DE301501229",
+   "legal_name": "Solaris SE",
+   "label_as_printed": "VAT registration number:",
+   "other_entities": false,
+   "parsed": {
+    "country": "DE",
+    "raw": "DE301501229",
+    "compact": "DE301501229",
+    "number": "301501229",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "de-taxfix",
+   "country": "DE",
+   "company": "Taxfix",
+   "site": "https://taxfix.de",
+   "page": "https://taxfix.de/impressum/",
+   "candidates": [
+    "DE308802046"
+   ],
+   "reads": [
+    {
+     "legal_name": "Taxfix SE",
+     "tax_id_as_printed": "DE308802046",
+     "label_as_printed": "Umsatzsteuer-Identifikationsnummer gemäß §27 a Umsatzsteuergesetz:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Taxfix SE",
+     "tax_id_as_printed": "DE308802046",
+     "label_as_printed": "Umsatzsteuer-Identifikationsnummer gemäß §27 a Umsatzsteuergesetz:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Taxfix SE",
+     "tax_id_as_printed": "DE308802046",
+     "label_as_printed": "Umsatzsteuer-Identifikationsnummer gemäß §27 a Umsatzsteuergesetz:",
+     "other_entities": false,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "DE308802046",
+   "legal_name": "Taxfix SE",
+   "label_as_printed": "Umsatzsteuer-Identifikationsnummer gemäß §27 a Umsatzsteuergesetz:",
+   "other_entities": false,
+   "parsed": {
+    "country": "DE",
+    "raw": "DE308802046",
+    "compact": "DE308802046",
+    "number": "308802046",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "de-doctolib-deutschland",
+   "country": "DE",
+   "company": "Doctolib Deutschland",
+   "site": "https://www.doctolib.de",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "de-usercentrics",
+   "country": "DE",
+   "company": "Usercentrics",
+   "site": "https://usercentrics.com",
+   "page": "https://usercentrics.com/legal-notice/",
+   "candidates": [
+    "DE318857096"
+   ],
+   "reads": [
+    {
+     "legal_name": "Usercentrics GmbH",
+     "tax_id_as_printed": "DE318857096",
+     "label_as_printed": "USt.-IdNr.:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Usercentrics GmbH",
+     "tax_id_as_printed": "DE318857096",
+     "label_as_printed": "USt.-IdNr.:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Usercentrics GmbH",
+     "tax_id_as_printed": "DE318857096",
+     "label_as_printed": "USt.-IdNr.:",
+     "other_entities": false,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "DE318857096",
+   "legal_name": "Usercentrics GmbH",
+   "label_as_printed": "USt.-IdNr.:",
+   "other_entities": false,
+   "parsed": {
+    "country": "DE",
+    "raw": "DE318857096",
+    "compact": "DE318857096",
+    "number": "318857096",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "de-leapsome",
+   "country": "DE",
+   "company": "Leapsome",
+   "site": "https://www.leapsome.com",
+   "page": "https://www.leapsome.com/legal/impressum",
+   "candidates": [
+    "DE312659491"
+   ],
+   "reads": [
+    {
+     "legal_name": "Leapsome GmbH",
+     "tax_id_as_printed": "DE312659491",
+     "label_as_printed": "Umsatzsteuer-Identifikationsnummer gemäß § 27 a Umsatzsteuergesetz:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Leapsome GmbH",
+     "tax_id_as_printed": "DE312659491",
+     "label_as_printed": "Umsatzsteuer-Identifikationsnummer gemäß § 27 a Umsatzsteuergesetz:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Leapsome GmbH",
+     "tax_id_as_printed": "DE312659491",
+     "label_as_printed": "Umsatzsteuer-Identifikationsnummer gemäß § 27 a Umsatzsteuergesetz:",
+     "other_entities": false,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "DE312659491",
+   "legal_name": "Leapsome GmbH",
+   "label_as_printed": "Umsatzsteuer-Identifikationsnummer gemäß § 27 a Umsatzsteuergesetz:",
+   "other_entities": false,
+   "parsed": {
+    "country": "DE",
+    "raw": "DE312659491",
+    "compact": "DE312659491",
+    "number": "312659491",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "de-factorial-deutschland",
+   "country": "DE",
+   "company": "Factorial Deutschland",
+   "site": "https://factorialhr.de",
+   "page": "https://factorialhr.de/legal",
+   "candidates": [
+    "DE453484164"
+   ],
+   "reads": [
+    {
+     "legal_name": "FACTORIAL GmbH",
+     "tax_id_as_printed": "DE453484164",
+     "label_as_printed": "Umsatzsteuer-Identifikationsnummer (Art. 5 Abs. 1 Buchst. g ECRL):",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "FACTORIAL GmbH",
+     "tax_id_as_printed": "DE453484164",
+     "label_as_printed": "Umsatzsteuer-Identifikationsnummer (Art. 5 Abs. 1 Buchst. g ECRL):",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "FACTORIAL GmbH",
+     "tax_id_as_printed": "DE453484164",
+     "label_as_printed": "Umsatzsteuer-Identifikationsnummer (Art. 5 Abs. 1 Buchst. g ECRL):",
+     "other_entities": false,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "DE453484164",
+   "legal_name": "FACTORIAL GmbH",
+   "label_as_printed": "Umsatzsteuer-Identifikationsnummer (Art. 5 Abs. 1 Buchst. g ECRL):",
+   "other_entities": false,
+   "parsed": {
+    "country": "DE",
+    "raw": "DE453484164",
+    "compact": "DE453484164",
+    "number": "453484164",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "at-bitpanda",
+   "country": "AT",
+   "company": "Bitpanda",
+   "site": "https://www.bitpanda.com",
+   "page": "https://www.bitpanda.com/en/legal/legal-notice",
+   "candidates": [
+    "ATU78580117",
+    "ATU74324536",
+    "ATU76536535",
+    "ATU74413958"
+   ],
+   "reads": [
+    {
+     "legal_name": "Bitpanda GmbH",
+     "tax_id_as_printed": "ATU78580117",
+     "label_as_printed": "VAT Identification Number:",
+     "other_entities": true,
+     "problems": []
+    },
+    {
+     "legal_name": "Bitpanda GmbH",
+     "tax_id_as_printed": "ATU78580117",
+     "label_as_printed": "VAT Identification Number:",
+     "other_entities": true,
+     "problems": []
+    },
+    {
+     "legal_name": "Bitpanda GmbH",
+     "tax_id_as_printed": "ATU78580117",
+     "label_as_printed": "VAT Identification Number:",
+     "other_entities": true,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "ATU78580117",
+   "legal_name": "Bitpanda GmbH",
+   "label_as_printed": "VAT Identification Number:",
+   "other_entities": true,
+   "parsed": {
+    "country": "AT",
+    "raw": "ATU78580117",
+    "compact": "ATU78580117",
+    "number": "78580117",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "at-gostudent",
+   "country": "AT",
+   "company": "GoStudent",
+   "site": "https://www.gostudent.org",
+   "page": "https://www.gostudent.org/de-de/impressum/",
+   "candidates": [
+    "ATU70362118"
+   ],
+   "reads": [
+    {
+     "legal_name": "GoStudent Online Tutoring GmbH",
+     "tax_id_as_printed": "ATU70362118",
+     "label_as_printed": "UID:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "GoStudent Online Tutoring GmbH",
+     "tax_id_as_printed": "ATU70362118",
+     "label_as_printed": "UID:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "GoStudent Online Tutoring GmbH",
+     "tax_id_as_printed": "ATU70362118",
+     "label_as_printed": "UID:",
+     "other_entities": false,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "ATU70362118",
+   "legal_name": "GoStudent Online Tutoring GmbH",
+   "label_as_printed": "UID:",
+   "other_entities": false,
+   "parsed": {
+    "country": "AT",
+    "raw": "ATU70362118",
+    "compact": "ATU70362118",
+    "number": "70362118",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "at-refurbed",
+   "country": "AT",
+   "company": "refurbed",
+   "site": "https://www.refurbed.at",
+   "page": "https://www.refurbed.at/imprint/",
+   "candidates": [
+    "ATU79334819"
+   ],
+   "reads": [
+    {
+     "legal_name": "Refurbed Marketplace GmbH",
+     "tax_id_as_printed": "ATU79334819",
+     "label_as_printed": "Umsatzsteuer-ID:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Refurbed Marketplace GmbH",
+     "tax_id_as_printed": "ATU79334819",
+     "label_as_printed": "Umsatzsteuer-ID:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Refurbed Marketplace GmbH",
+     "tax_id_as_printed": "ATU79334819",
+     "label_as_printed": "Umsatzsteuer-ID:",
+     "other_entities": false,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "ATU79334819",
+   "legal_name": "Refurbed Marketplace GmbH",
+   "label_as_printed": "Umsatzsteuer-ID:",
+   "other_entities": false,
+   "parsed": {
+    "country": "AT",
+    "raw": "ATU79334819",
+    "compact": "ATU79334819",
+    "number": "79334819",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "at-tourradar",
+   "country": "AT",
+   "company": "TourRadar",
+   "site": "https://www.tourradar.com",
+   "page": "https://www.tourradar.com/legal-notice",
+   "candidates": [
+    "ATU 67932437"
+   ],
+   "reads": [
+    {
+     "legal_name": "TourRadar GmbH",
+     "tax_id_as_printed": "ATU 67932437",
+     "label_as_printed": "UID (VAT No):",
+     "other_entities": true,
+     "problems": []
+    },
+    {
+     "legal_name": "TourRadar GmbH",
+     "tax_id_as_printed": "ATU 67932437",
+     "label_as_printed": "UID (VAT No):",
+     "other_entities": true,
+     "problems": []
+    },
+    {
+     "legal_name": "TourRadar GmbH",
+     "tax_id_as_printed": "ATU 67932437",
+     "label_as_printed": "UID (VAT No):",
+     "other_entities": true,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "ATU 67932437",
+   "legal_name": "TourRadar GmbH",
+   "label_as_printed": "UID (VAT No):",
+   "other_entities": true,
+   "parsed": {
+    "country": "AT",
+    "raw": "ATU 67932437",
+    "compact": "ATU67932437",
+    "number": "67932437",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "at-storyblok",
+   "country": "AT",
+   "company": "Storyblok",
+   "site": "https://www.storyblok.com",
+   "page": "https://www.storyblok.com/legal/legal-notice",
+   "candidates": [
+    "ATU72706128"
+   ],
+   "reads": [
+    {
+     "legal_name": "Storyblok GmbH",
+     "tax_id_as_printed": "ATU72706128",
+     "label_as_printed": "VAT-No",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Storyblok GmbH",
+     "tax_id_as_printed": "ATU72706128",
+     "label_as_printed": "VAT-No",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Storyblok GmbH",
+     "tax_id_as_printed": "ATU72706128",
+     "label_as_printed": "VAT-No",
+     "other_entities": false,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "ATU72706128",
+   "legal_name": "Storyblok GmbH",
+   "label_as_printed": "VAT-No",
+   "other_entities": false,
+   "parsed": {
+    "country": "AT",
+    "raw": "ATU72706128",
+    "compact": "ATU72706128",
+    "number": "72706128",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "at-anyline",
+   "country": "AT",
+   "company": "Anyline",
+   "site": "https://anyline.com",
+   "page": "https://anyline.com/imprint-and-legal",
+   "candidates": [
+    "ATU67760915"
+   ],
+   "reads": [
+    {
+     "legal_name": "Anyline GmbH",
+     "tax_id_as_printed": "ATU67760915",
+     "label_as_printed": "UID",
+     "other_entities": true,
+     "problems": []
+    },
+    {
+     "legal_name": "Anyline GmbH",
+     "tax_id_as_printed": "ATU67760915",
+     "label_as_printed": "UID",
+     "other_entities": true,
+     "problems": []
+    },
+    {
+     "legal_name": "Anyline GmbH",
+     "tax_id_as_printed": "ATU67760915",
+     "label_as_printed": "UID",
+     "other_entities": true,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "ATU67760915",
+   "legal_name": "Anyline GmbH",
+   "label_as_printed": "UID",
+   "other_entities": true,
+   "parsed": {
+    "country": "AT",
+    "raw": "ATU67760915",
+    "compact": "ATU67760915",
+    "number": "67760915",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "at-prewave",
+   "country": "AT",
+   "company": "Prewave",
+   "site": "https://www.prewave.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "at-byrd",
+   "country": "AT",
+   "company": "byrd",
+   "site": "https://getbyrd.com",
+   "page": "https://www.getbyrd.com/impressum",
+   "candidates": [
+    "ATU71250246"
+   ],
+   "reads": [
+    {
+     "legal_name": "byrd technologies GmbH",
+     "tax_id_as_printed": "ATU71250246",
+     "label_as_printed": "UID:",
+     "other_entities": true,
+     "problems": []
+    },
+    {
+     "legal_name": "byrd technologies GmbH",
+     "tax_id_as_printed": "ATU71250246",
+     "label_as_printed": "UID:",
+     "other_entities": true,
+     "problems": []
+    },
+    {
+     "legal_name": "byrd technologies GmbH",
+     "tax_id_as_printed": "ATU71250246",
+     "label_as_printed": "UID:",
+     "other_entities": true,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "ATU71250246",
+   "legal_name": "byrd technologies GmbH",
+   "label_as_printed": "UID:",
+   "other_entities": true,
+   "parsed": {
+    "country": "AT",
+    "raw": "ATU71250246",
+    "compact": "ATU71250246",
+    "number": "71250246",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "at-tricentis",
+   "country": "AT",
+   "company": "Tricentis",
+   "site": "https://www.tricentis.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "at-adverity",
+   "country": "AT",
+   "company": "Adverity",
+   "site": "https://www.adverity.com",
+   "page": "https://www.adverity.com/impressum",
+   "candidates": [
+    "ATU70409426"
+   ],
+   "reads": [
+    {
+     "legal_name": "Adverity GmbH",
+     "tax_id_as_printed": "ATU70409426",
+     "label_as_printed": "VAT number:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Adverity GmbH",
+     "tax_id_as_printed": "ATU70409426",
+     "label_as_printed": "VAT number:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Adverity GmbH",
+     "tax_id_as_printed": "ATU70409426",
+     "label_as_printed": "VAT number:",
+     "other_entities": false,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "ATU70409426",
+   "legal_name": "Adverity GmbH",
+   "label_as_printed": "VAT number:",
+   "other_entities": false,
+   "parsed": {
+    "country": "AT",
+    "raw": "ATU70409426",
+    "compact": "ATU70409426",
+    "number": "70409426",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "at-frequentis",
+   "country": "AT",
+   "company": "Frequentis",
+   "site": "https://www.frequentis.com",
+   "page": "https://www.frequentis.com/en/imprint",
+   "candidates": [
+    "ATU14715600"
+   ],
+   "reads": [
+    {
+     "legal_name": "Frequentis AG",
+     "tax_id_as_printed": "ATU14715600",
+     "label_as_printed": "VAT ID:",
+     "other_entities": true,
+     "problems": []
+    },
+    {
+     "legal_name": "Frequentis AG",
+     "tax_id_as_printed": "ATU14715600",
+     "label_as_printed": "VAT ID:",
+     "other_entities": true,
+     "problems": []
+    },
+    {
+     "legal_name": "Frequentis AG",
+     "tax_id_as_printed": "ATU14715600",
+     "label_as_printed": "VAT ID:",
+     "other_entities": true,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "ATU14715600",
+   "legal_name": "Frequentis AG",
+   "label_as_printed": "VAT ID:",
+   "other_entities": true,
+   "parsed": {
+    "country": "AT",
+    "raw": "ATU14715600",
+    "compact": "ATU14715600",
+    "number": "14715600",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "at-kapsch-trafficcom",
+   "country": "AT",
+   "company": "Kapsch TrafficCom",
+   "site": "https://www.kapsch.net",
+   "page": "https://www.kapsch.net/de/impressum",
+   "candidates": [
+    "ATU54300000",
+    "ATU40698107"
+   ],
+   "reads": [
+    {
+     "legal_name": "Kapsch TrafficCom AG",
+     "tax_id_as_printed": "ATU54300000",
+     "label_as_printed": "VAT:",
+     "other_entities": true,
+     "problems": []
+    },
+    {
+     "legal_name": "Kapsch TrafficCom AG",
+     "tax_id_as_printed": "ATU54300000",
+     "label_as_printed": "VAT:",
+     "other_entities": true,
+     "problems": []
+    },
+    {
+     "legal_name": "Kapsch TrafficCom AG",
+     "tax_id_as_printed": "ATU54300000",
+     "label_as_printed": "VAT:",
+     "other_entities": true,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "ATU54300000",
+   "legal_name": "Kapsch TrafficCom AG",
+   "label_as_printed": "VAT:",
+   "other_entities": true,
+   "parsed": {
+    "country": "AT",
+    "raw": "ATU54300000",
+    "compact": "ATU54300000",
+    "number": "54300000",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "at-fabasoft",
+   "country": "AT",
+   "company": "Fabasoft",
+   "site": "https://www.fabasoft.com",
+   "page": "https://www.fabasoft.com/de/impressum",
+   "candidates": [
+    "ATU62253206"
+   ],
+   "reads": [
+    {
+     "legal_name": "Fabasoft International Services GmbH",
+     "tax_id_as_printed": "ATU62253206",
+     "label_as_printed": "UID-Nummer:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Fabasoft International Services GmbH",
+     "tax_id_as_printed": "ATU62253206",
+     "label_as_printed": "UID-Nummer:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Fabasoft International Services GmbH",
+     "tax_id_as_printed": "ATU62253206",
+     "label_as_printed": "UID-Nummer:",
+     "other_entities": false,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "ATU62253206",
+   "legal_name": "Fabasoft International Services GmbH",
+   "label_as_printed": "UID-Nummer:",
+   "other_entities": false,
+   "parsed": {
+    "country": "AT",
+    "raw": "ATU62253206",
+    "compact": "ATU62253206",
+    "number": "62253206",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "at-runtastic",
+   "country": "AT",
+   "company": "Runtastic",
+   "site": "https://www.runtastic.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "at-red-bull",
+   "country": "AT",
+   "company": "Red Bull",
+   "site": "https://www.redbull.com/at-de",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "at-austrian-airlines",
+   "country": "AT",
+   "company": "Austrian Airlines",
+   "site": "https://www.austrian.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "at-a1-telekom-austria",
+   "country": "AT",
+   "company": "A1 Telekom Austria",
+   "site": "https://www.a1.net",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "at-willhaben",
+   "country": "AT",
+   "company": "willhaben",
+   "site": "https://www.willhaben.at",
+   "page": "https://www.willhaben.at/iad/impressum",
+   "candidates": [
+    "ATU62224319"
+   ],
+   "reads": [
+    {
+     "legal_name": "willhaben internet service GmbH",
+     "tax_id_as_printed": "ATU62224319",
+     "label_as_printed": "UID-Nummer:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "willhaben internet service GmbH",
+     "tax_id_as_printed": "ATU62224319",
+     "label_as_printed": "UID-Nummer:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "willhaben internet service GmbH",
+     "tax_id_as_printed": "ATU62224319",
+     "label_as_printed": "UID-Nummer:",
+     "other_entities": false,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "ATU62224319",
+   "legal_name": "willhaben internet service GmbH",
+   "label_as_printed": "UID-Nummer:",
+   "other_entities": false,
+   "parsed": {
+    "country": "AT",
+    "raw": "ATU62224319",
+    "compact": "ATU62224319",
+    "number": "62224319",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "at-shpock",
+   "country": "AT",
+   "company": "shpock",
+   "site": "https://www.shpock.com",
+   "page": "https://www.shpock.com/en-gb/contact",
+   "candidates": [
+    "ATU 77635846"
+   ],
+   "reads": [
+    {
+     "legal_name": "finderly GmbH & Co. KG",
+     "tax_id_as_printed": "ATU 77635846",
+     "label_as_printed": "VAT-Number:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "finderly GmbH & Co. KG",
+     "tax_id_as_printed": "ATU 77635846",
+     "label_as_printed": "VAT-Number:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "finderly GmbH & Co. KG",
+     "tax_id_as_printed": "ATU 77635846",
+     "label_as_printed": "VAT-Number:",
+     "other_entities": false,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "ATU 77635846",
+   "legal_name": "finderly GmbH & Co. KG",
+   "label_as_printed": "VAT-Number:",
+   "other_entities": false,
+   "parsed": {
+    "country": "AT",
+    "raw": "ATU 77635846",
+    "compact": "ATU77635846",
+    "number": "77635846",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "at-hokify",
+   "country": "AT",
+   "company": "Hokify",
+   "site": "https://hokify.at",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "at-kickscale",
+   "country": "AT",
+   "company": "Kickscale",
+   "site": "https://www.kickscale.com",
+   "page": "https://www.kickscale.com/impressum",
+   "candidates": [
+    "ATU75728802"
+   ],
+   "reads": [
+    {
+     "legal_name": "Kickscale FlexCo",
+     "tax_id_as_printed": "ATU75728802",
+     "label_as_printed": null,
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Kickscale FlexCo",
+     "tax_id_as_printed": "ATU75728802",
+     "label_as_printed": null,
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Kickscale FlexCo",
+     "tax_id_as_printed": "ATU75728802",
+     "label_as_printed": null,
+     "other_entities": false,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "ATU75728802",
+   "legal_name": "Kickscale FlexCo",
+   "label_as_printed": null,
+   "other_entities": false,
+   "parsed": {
+    "country": "AT",
+    "raw": "ATU75728802",
+    "compact": "ATU75728802",
+    "number": "75728802",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "at-ottobock-austria",
+   "country": "AT",
+   "company": "Ottobock Austria",
+   "site": "https://www.ottobock.at",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "at-durst",
+   "country": "AT",
+   "company": "Durst",
+   "site": "https://www.durst-group.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "at-planradar",
+   "country": "AT",
+   "company": "PlanRadar",
+   "site": "https://www.planradar.com",
+   "page": "https://www.planradar.com/imprint/",
+   "candidates": [
+    "ATU68109325"
+   ],
+   "reads": [
+    {
+     "legal_name": "PlanRadar GmbH",
+     "tax_id_as_printed": "ATU68109325",
+     "label_as_printed": "UID:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "PlanRadar GmbH",
+     "tax_id_as_printed": "ATU68109325",
+     "label_as_printed": "UID:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "PlanRadar GmbH",
+     "tax_id_as_printed": "ATU68109325",
+     "label_as_printed": "UID:",
+     "other_entities": false,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "ATU68109325",
+   "legal_name": "PlanRadar GmbH",
+   "label_as_printed": "UID:",
+   "other_entities": false,
+   "parsed": {
+    "country": "AT",
+    "raw": "ATU68109325",
+    "compact": "ATU68109325",
+    "number": "68109325",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "at-hello-again",
+   "country": "AT",
+   "company": "Hello Again",
+   "site": "https://www.helloagain.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "no-kahoot",
+   "country": "NO",
+   "company": "Kahoot",
+   "site": "https://kahoot.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "no-cognite",
+   "country": "NO",
+   "company": "Cognite",
+   "site": "https://www.cognite.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "no-tibber",
+   "country": "NO",
+   "company": "Tibber",
+   "site": "https://tibber.com/no",
+   "page": "https://tibber.com/no/om-oss",
+   "candidates": [
+    "NO917245975MVA"
+   ],
+   "reads": [
+    {
+     "legal_name": "Tibber Norge AS",
+     "tax_id_as_printed": "NO917245975MVA",
+     "label_as_printed": "Org nr",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Tibber Norge AS",
+     "tax_id_as_printed": "NO917245975MVA",
+     "label_as_printed": "Org nr",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Tibber Norge AS",
+     "tax_id_as_printed": "NO917245975MVA",
+     "label_as_printed": "Org nr",
+     "other_entities": false,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "NO917245975MVA",
+   "legal_name": "Tibber Norge AS",
+   "label_as_printed": "Org nr",
+   "other_entities": false,
+   "parsed": {
+    "country": "NO",
+    "raw": "NO917245975MVA",
+    "compact": "NO917245975MVA",
+    "number": "917245975",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "no-oda",
+   "country": "NO",
+   "company": "Oda",
+   "site": "https://oda.com/no",
+   "page": "https://oda.com/no/legal/betingelser/",
+   "candidates": [
+    "912 262 510",
+    "927 939 460"
+   ],
+   "reads": [
+    {
+     "legal_name": "Oda Norway AS",
+     "tax_id_as_printed": "912 262 510",
+     "label_as_printed": "organisasjonsnummer",
+     "other_entities": true,
+     "problems": []
+    },
+    {
+     "legal_name": "Oda Norway AS",
+     "tax_id_as_printed": "912 262 510",
+     "label_as_printed": "organisasjonsnummer",
+     "other_entities": true,
+     "problems": []
+    },
+    {
+     "legal_name": "Oda Norway AS",
+     "tax_id_as_printed": "912 262 510",
+     "label_as_printed": "organisasjonsnummer",
+     "other_entities": true,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "912 262 510",
+   "legal_name": "Oda Norway AS",
+   "label_as_printed": "organisasjonsnummer",
+   "other_entities": true,
+   "parsed": {
+    "country": "NO",
+    "raw": "912 262 510",
+    "compact": "912262510",
+    "number": "912262510",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "no-vipps-mobilepay",
+   "country": "NO",
+   "company": "Vipps MobilePay",
+   "site": "https://vippsmobilepay.com",
+   "page": "https://vippsmobilepay.com/en-NO/about",
+   "candidates": [
+    "918 713 867"
+   ],
+   "reads": [
+    {
+     "legal_name": "Vipps MobilePay AS",
+     "tax_id_as_printed": "918 713 867 VAT",
+     "label_as_printed": "Org. no.",
+     "other_entities": false,
+     "problems": [
+      "id has the wrong shape for the country"
+     ]
+    },
+    {
+     "legal_name": "Vipps MobilePay AS",
+     "tax_id_as_printed": "918 713 867 VAT",
+     "label_as_printed": "Org. no.",
+     "other_entities": false,
+     "problems": [
+      "id has the wrong shape for the country"
+     ]
+    },
+    {
+     "legal_name": "Vipps MobilePay AS",
+     "tax_id_as_printed": "918 713 867 VAT",
+     "label_as_printed": "Org. no.",
+     "other_entities": false,
+     "problems": [
+      "id has the wrong shape for the country"
+     ]
+    }
+   ],
+   "outcome": "reads disagree"
+  },
+  {
+   "key": "no-xeneta",
+   "country": "NO",
+   "company": "Xeneta",
+   "site": "https://www.xeneta.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "no-autostore",
+   "country": "NO",
+   "company": "AutoStore",
+   "site": "https://www.autostoresystem.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "no-airthings",
+   "country": "NO",
+   "company": "Airthings",
+   "site": "https://www.airthings.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "no-tripletex",
+   "country": "NO",
+   "company": "Tripletex",
+   "site": "https://www.tripletex.no",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "no-fiken",
+   "country": "NO",
+   "company": "Fiken",
+   "site": "https://fiken.no",
+   "page": "https://fiken.no/fiken-for-as",
+   "candidates": [
+    "913 312 465"
+   ],
+   "reads": [
+    {
+     "legal_name": "Fiken AS",
+     "tax_id_as_printed": "913 312 465",
+     "label_as_printed": "Org.nr.",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Fiken AS",
+     "tax_id_as_printed": "913 312 465",
+     "label_as_printed": "Org.nr.",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Fiken AS",
+     "tax_id_as_printed": "913 312 465",
+     "label_as_printed": "Org.nr.",
+     "other_entities": false,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "913 312 465",
+   "legal_name": "Fiken AS",
+   "label_as_printed": "Org.nr.",
+   "other_entities": false,
+   "parsed": {
+    "country": "NO",
+    "raw": "913 312 465",
+    "compact": "913312465",
+    "number": "913312465",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "no-poweroffice",
+   "country": "NO",
+   "company": "PowerOffice",
+   "site": "https://poweroffice.com",
+   "page": "https://www.poweroffice.no/om-oss",
+   "candidates": [
+    "980 386 465"
+   ],
+   "reads": [
+    {
+     "legal_name": "PowerOffice",
+     "tax_id_as_printed": "980 386 465",
+     "label_as_printed": "Org. nr.",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "PowerOffice",
+     "tax_id_as_printed": "980 386 465",
+     "label_as_printed": "Org. nr.",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "PowerOffice",
+     "tax_id_as_printed": "980 386 465",
+     "label_as_printed": "Org. nr.",
+     "other_entities": false,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "980 386 465",
+   "legal_name": "PowerOffice",
+   "label_as_printed": "Org. nr.",
+   "other_entities": false,
+   "parsed": {
+    "country": "NO",
+    "raw": "980 386 465",
+    "compact": "980386465",
+    "number": "980386465",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "no-schibsted",
+   "country": "NO",
+   "company": "Schibsted",
+   "site": "https://schibsted.com",
+   "page": "https://schibsted.com/schibsteds-personvern-og-cookieerklaering/kontakt-oss/",
+   "candidates": [
+    "996 334 767"
+   ],
+   "reads": [
+    {
+     "legal_name": "Schibsted Media AS",
+     "tax_id_as_printed": "996 334 767",
+     "label_as_printed": "Org.nr.",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Schibsted Media AS",
+     "tax_id_as_printed": "996 334 767",
+     "label_as_printed": "Org.nr.",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Schibsted Media AS",
+     "tax_id_as_printed": "996 334 767",
+     "label_as_printed": "Org.nr.",
+     "other_entities": false,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "996 334 767",
+   "legal_name": "Schibsted Media AS",
+   "label_as_printed": "Org.nr.",
+   "other_entities": false,
+   "parsed": {
+    "country": "NO",
+    "raw": "996 334 767",
+    "compact": "996334767",
+    "number": "996334767",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "no-finn-no",
+   "country": "NO",
+   "company": "FINN.no",
+   "site": "https://www.finn.no",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "no-telenor-norge",
+   "country": "NO",
+   "company": "Telenor Norge",
+   "site": "https://www.telenor.no",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "no-dnb",
+   "country": "NO",
+   "company": "DNB",
+   "site": "https://www.dnb.no",
+   "page": "https://www.dnb.no/hjelp-og-veiledning",
+   "candidates": [
+    "984 851 006"
+   ],
+   "reads": [
+    {
+     "legal_name": "DNB Bank ASA",
+     "tax_id_as_printed": "984 851 006",
+     "label_as_printed": null,
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "DNB Bank ASA",
+     "tax_id_as_printed": "984 851 006",
+     "label_as_printed": null,
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "DNB Bank ASA",
+     "tax_id_as_printed": "984 851 006",
+     "label_as_printed": null,
+     "other_entities": false,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "984 851 006",
+   "legal_name": "DNB Bank ASA",
+   "label_as_printed": null,
+   "other_entities": false,
+   "parsed": {
+    "country": "NO",
+    "raw": "984 851 006",
+    "compact": "984851006",
+    "number": "984851006",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "no-bouvet",
+   "country": "NO",
+   "company": "Bouvet",
+   "site": "https://www.bouvet.no",
+   "page": "https://www.bouvet.no/om-bouvet",
+   "candidates": [
+    "974 442 167",
+    "996 756 246"
+   ],
+   "reads": [
+    {
+     "legal_name": "Bouvet ASA",
+     "tax_id_as_printed": "974 442 167",
+     "label_as_printed": "Organisasjonsnummer:",
+     "other_entities": true,
+     "problems": []
+    },
+    {
+     "legal_name": "Bouvet ASA",
+     "tax_id_as_printed": "974 442 167",
+     "label_as_printed": "Organisasjonsnummer:",
+     "other_entities": true,
+     "problems": []
+    },
+    {
+     "legal_name": "Bouvet ASA",
+     "tax_id_as_printed": "974 442 167",
+     "label_as_printed": "Organisasjonsnummer:",
+     "other_entities": true,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "974 442 167",
+   "legal_name": "Bouvet ASA",
+   "label_as_printed": "Organisasjonsnummer:",
+   "other_entities": true,
+   "parsed": {
+    "country": "NO",
+    "raw": "974 442 167",
+    "compact": "974442167",
+    "number": "974442167",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "no-visma-norge",
+   "country": "NO",
+   "company": "Visma Norge",
+   "site": "https://www.visma.no",
+   "page": "https://www.visma.com/legal-notice",
+   "candidates": [
+    "980 858 073",
+    "NO 980 858 073 MVA"
+   ],
+   "reads": [
+    {
+     "legal_name": "Visma Software International AS",
+     "tax_id_as_printed": "NO 980 858 073 MVA",
+     "label_as_printed": "VAT Identification:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Visma Software International AS",
+     "tax_id_as_printed": "NO 980 858 073 MVA",
+     "label_as_printed": "VAT Identification:",
+     "other_entities": false,
+     "problems": []
+    },
+    {
+     "legal_name": "Visma Software International AS",
+     "tax_id_as_printed": "NO 980 858 073 MVA",
+     "label_as_printed": "VAT Identification:",
+     "other_entities": false,
+     "problems": []
+    }
+   ],
+   "outcome": "extracted",
+   "tax_id_as_printed": "NO 980 858 073 MVA",
+   "legal_name": "Visma Software International AS",
+   "label_as_printed": "VAT Identification:",
+   "other_entities": false,
+   "parsed": {
+    "country": "NO",
+    "raw": "NO 980 858 073 MVA",
+    "compact": "NO980858073MVA",
+    "number": "980858073",
+    "format_ok": true,
+    "checksum_ok": true
+   }
+  },
+  {
+   "key": "no-unacast",
+   "country": "NO",
+   "company": "Unacast",
+   "site": "https://www.unacast.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "no-gelato",
+   "country": "NO",
+   "company": "Gelato",
+   "site": "https://www.gelato.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "no-sanity",
+   "country": "NO",
+   "company": "Sanity",
+   "site": "https://www.sanity.io",
+   "page": "https://www.sanity.io/contact/sales?ref=navbar",
+   "candidates": [
+    "1-99 100-199",
+    "200-499 500"
+   ],
+   "reads": [
+    {
+     "legal_name": null,
+     "tax_id_as_printed": null,
+     "label_as_printed": null,
+     "other_entities": false,
+     "problems": [
+      "no id returned"
+     ]
+    },
+    {
+     "legal_name": null,
+     "tax_id_as_printed": null,
+     "label_as_printed": null,
+     "other_entities": false,
+     "problems": [
+      "no id returned"
+     ]
+    },
+    {
+     "legal_name": null,
+     "tax_id_as_printed": null,
+     "label_as_printed": null,
+     "other_entities": false,
+     "problems": [
+      "no id returned"
+     ]
+    }
+   ],
+   "outcome": "reads disagree"
+  },
+  {
+   "key": "no-remarkable",
+   "country": "NO",
+   "company": "reMarkable",
+   "site": "https://remarkable.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "no-strise",
+   "country": "NO",
+   "company": "Strise",
+   "site": "https://www.strise.ai",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  },
+  {
+   "key": "no-kolonial-tise",
+   "country": "NO",
+   "company": "Kolonial Tise",
+   "site": "https://tise.com",
+   "page": null,
+   "candidates": [],
+   "reads": [],
+   "outcome": "no id on page"
+  }
+ ]
+}
