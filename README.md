@@ -1,15 +1,17 @@
 # tax-id-desk
 
-A billing setup that marks a business customer's VAT ID "Valid" because it has the right shape will apply reverse charge to it. If the buyer is not actually a VAT-registered business today, the seller owes the VAT it never charged. This desk takes tax IDs as customers typed them, cleans them up, checks each one live with the tax authority, keeps the authority's answer as proof, and works out what each invoice should say. Anything that would change the tax on invoices already sent goes to a review queue for a person.
+A billing setup that marks a business customer's VAT ID "Valid" because it has the right shape will apply reverse charge to it. If the buyer is not actually a VAT-registered business today, the seller owes the VAT it never charged. This desk takes business buyers' tax IDs, cleans them up, checks each one live with the tax authority, keeps the dated answer, and works out what each invoice should say. Anything that would change the tax on invoices already sent, or an ID that no longer matches the buyer, goes to a review queue for a person.
+
+The setting is a hypothetical US software company selling a subscription to business customers in Germany, Austria and Norway, registered for EU non-Union OSS and Norway's VOEC for its consumer sales. The baseline it compares against assumes invoices so far were issued on a format-only check. None of the companies below is a customer of anyone here: they are real, public IDs used as test data.
 
 **Demo:** https://pranavgudise.dev/tax-id-desk/
 
 ## What it ran on
 
-Real IDs, not test numbers. German and Austrian companies must print their VAT ID in their Impressum, and Norwegian companies print their organisation number with MVA. The desk reads those pages for 116 technology companies (see `data/companies.csv`) in two lists:
+Real IDs, not test numbers. German and Austrian companies must print their VAT ID in their Impressum, and Norwegian companies print their organisation number with MVA. The desk reads those pages for technology companies in `data/companies.csv` in two lists:
 
-- **Published today.** The live legal notice of each company.
-- **Published around 2019.** The same pages as the Internet Archive saved them between 2018 and 2020. This stands in for a customer list whose IDs were collected at signup years ago, which is what a new customer hands over in week one.
+- **Published today.** The live legal notice of each of the first 92 companies.
+- **Published around 2019.** The same pages, plus 24 companies that have merged, renamed or closed since, as the Internet Archive saved them between 2018 and 2020. This stands in for a customer list whose IDs were collected at signup years ago, which is what a new customer hands over in week one.
 
 Every ID from both lists is checked against the authority today: the EU's VIES service for Germany and Austria, and Norway's Brønnøysund register (VAT register flag, bankruptcy and winding-up flags, deleted entities).
 
@@ -18,7 +20,7 @@ Every ID from both lists is checked against the authority today: the EU's VIES s
 | | Published today | Published around 2019 |
 |---|---|---|
 | Companies | 92 | 53 of 116 (archive throttling stopped the rest) |
-| Legal notice with an ID found | 56 | 4 |
+| Legal notice with an ID found | 55 | 4 |
 | IDs read and agreed on by 3 reads | 55 | 4 |
 | Right shape and check digit | 55 | 4 |
 | Confirmed by the authority today | 55 | 4 |
@@ -27,8 +29,8 @@ Every ID from both lists is checked against the authority today: the EU's VIES s
 
 What the numbers say:
 
-- **Every ID a company publishes today is live.** A format check and the authority agree on all 55, so on this list nothing about the tax would change. The desk's value here is the proof it keeps (the VIES request time or the Brønnøysund record per ID), which a format check does not give you if a tax office asks later.
-- **Old IDs drift even when they still validate.** Two of the four 2019 IDs (Forto, AUTO1 Group) are no longer the ID those companies publish. The old numbers still pass VIES, because they belong to entities that still exist, so a recheck alone would not catch it. The desk compares against the current page and sends those two to a person to confirm which entity the customer is billed as.
+- **All 55 IDs read from today's pages are live.** A format check and the authority agree on every one, so on this list nothing about the tax would change, and the format-only risk does not show up in fresh IDs. What the desk adds here is a dated authority answer per ID. VIES only issues a consultation number when the seller's own VAT ID is sent with the request, which this public demo does not do, so a real deployment would send it to get proof that holds up with a tax office.
+- **Old IDs drift even when they still validate.** In 2 of the 4 IDs recovered from 2019 (Forto, AUTO1 Group), the ID is not the one the company publishes today. VIES still says both are valid but, for Germany, cannot say for whom, so a recheck alone would pass them. The desk compares against the current ID and sends both to a person to confirm which entity the customer is billed as. Four IDs is a small sample: the archive throttled most requests.
 - **Germany returns no names.** VIES answers "valid" for German IDs without the registered name or address, so a name check is impossible there. 31 of 31 German checks came back without a name. Austria and Norway returned names, and all of them matched the name on the page.
 - **Pages are the hard part, not the check.** 37 of 92 companies gave no usable ID: bot blocks (403/429), pages built in JavaScript, and links the crawler did not find. In a real onboarding the list comes from the customer's billing system, so this gap does not apply, but it is why a first week should start from the billing export.
 
@@ -39,8 +41,8 @@ For each ID:
 1. **Clean.** Strip spaces, dots and labels; keep the country prefix (Austria keeps its `U`).
 2. **Shape and check digit.** Germany ISO 7064 MOD 11,10; Austria's own formula; Norway MOD 11 with weights 3,2,7,6,5,4,3,2.
 3. **Authority.** VIES for DE/AT, Brønnøysund for NO. Unavailable answers are retried, then marked Retry, never guessed.
-4. **Decision.** Verified means reverse charge applies and the invoice carries the reverse-charge note (Article 196 for DE/AT, merverdiavgiftsloven § 11-3 for NO). Not confirmed means charge local VAT through EU non-Union OSS (19% DE, 20% AT) or VOEC (25% NO).
-5. **Act or ask.** If the authority confirms and nothing about the tax changes, the desk sets the status itself. If the answer would flip the tax on invoices already sent, or the name or the current ID does not match, it goes to `results/review_queue.csv` with the reason and the invoice wording a reviewer would approve.
+4. **Decision.** Verified means reverse charge applies and the invoice carries the reverse-charge note (Article 196 for DE/AT, merverdiavgiftsloven § 11-3 for NO). An EU ID VIES does not recognise, or a Norwegian number that is not in the business register or has been deleted, means the buyer is treated as a consumer: charge local VAT through EU non-Union OSS (19% DE, 20% AT) or VOEC (25% NO). A Norwegian business that is outside the VAT register, being wound up, or a sub-unit is still a business, so VOEC does not apply; those go to a person (bill the parent for a sub-unit).
+5. **Act or ask.** If the authority confirms and nothing about the tax changes, the desk sets the status itself. If the answer would flip the tax on invoices already sent, the name or the current ID does not match, or a Norwegian entity needs confirming, it goes to `results/review_queue.csv` with the reason and the invoice wording a reviewer would approve.
 
 Claude (claude-opus-5-5, Message Batches API) reads each legal-notice snippet three times. A read counts only if all three agree and code confirms that the ID and the company name appear verbatim on the page. The model never decides tax status; the authority does.
 
@@ -67,4 +69,4 @@ pytest
 
 ## A note on Sphere's docs
 
-While reading the Sphere API docs for how tax ID status is handled, I noticed the Stripe-hosted Checkout example shows a tax amount of 900 on a $100 line at 6%. At 6% it should be 600 (amounts in cents), so either the rate or the amount in the sample is off.
+While reading the Sphere docs for how tax ID status is handled, I noticed that in the Stripe-hosted Checkout guide, Step 1's sample response shows a tax amount of 900 on a taxable amount of 10000 at a percentage of 6.0 (South Carolina), while Step 2 creates a Stripe tax rate of 9.0 for the same sale. 900 on 10000 is 9%, so the 6.0 looks like the state rate alone, with local tax left out of the percentage.

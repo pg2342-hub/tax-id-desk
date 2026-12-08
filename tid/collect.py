@@ -45,7 +45,7 @@ KEYWORDS = {
 
 WAYBACK = re.compile(r"^https?://web\.archive\.org/web/(\d{14})id_/(.*)$")
 COHORT = "today"
-SNAPSHOT_MAX_YEAR = 2020
+SNAPSHOT_MIN_YEAR, SNAPSHOT_MAX_YEAR = 2018, 2020
 
 
 def get(url: str) -> tuple[int, str, str]:
@@ -179,7 +179,7 @@ def _get_archive(url: str) -> tuple[int, str, str]:
         if status not in (0, 429, 503):
             break
     m = WAYBACK.match(final)
-    if not m or int(m.group(1)[:4]) > SNAPSHOT_MAX_YEAR:
+    if not m or not SNAPSHOT_MIN_YEAR <= int(m.group(1)[:4]) <= SNAPSHOT_MAX_YEAR:
         return status, url, ""
     return status, f"{m.group(2)}#archived-{m.group(1)}", html
 
@@ -231,7 +231,9 @@ def main(cohort: str, budget_min: float = 1e9) -> None:
     path = ROOT / f"data/collected_{cohort}.json"
     out, start = [], time.monotonic()
     if cohort != "today" and path.exists():
-        out = json.loads(path.read_text(encoding="utf-8"))  # resume: keep companies already collected
+        # resume: keep companies already collected, except fetches the archive refused or dropped
+        out = [r for r in json.loads(path.read_text(encoding="utf-8"))
+               if r["found"] or not any(t["status"] in (0, 429, 503) for t in r["tried"])]
     done = {(r["country"], r["company"]) for r in out}
     for i, row in enumerate(rows, 1):
         if (row["country"], row["company"]) in done:

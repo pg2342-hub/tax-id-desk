@@ -175,7 +175,7 @@ details.all summary{{cursor:pointer;font:500 14px/1 var(--sans);padding:12px 0}}
 </style></head><body><main>
 <div class="head">
 <h1>Tax ID desk</h1>
-<p class="lead">Takes a list of business buyers with VAT and tax IDs typed in every format, cleans them up, checks each one live with the tax authority (the EU's VIES service and Norway's Brønnøysund register), and works out which reverse-charge decisions would change and what each invoice should say. Changes to invoices already sent wait for a person.</p>
+<p class="lead">Takes business buyers' VAT and tax IDs, cleans them up, checks each one live with the tax authority (the EU's VIES service and Norway's Brønnøysund register), and works out whether reverse charge holds and what each invoice should say. Anything that would change invoices already sent, or an ID that no longer matches the buyer, waits for a person.</p>
 </div>
 
 <section class="verdict" aria-labelledby="v-h">
@@ -194,10 +194,10 @@ details.all summary{{cursor:pointer;font:500 14px/1 var(--sans);padding:12px 0}}
 
 <div class="layout"><div class="content">
 <h2 id="why">Why it matters</h2>
-<p class="point">A format check only says an ID has the right number of digits. Reverse charge is a claim that the buyer is a VAT-registered business today, and if that is wrong the seller owes the VAT it never charged. This desk asks the authority, keeps the dated answer as proof, and only acts on its own when nothing about the tax changes.</p>
+<p class="point">A format check only says an ID has the right number of digits. Reverse charge is a claim that the buyer is a VAT-registered business today, and if that is wrong the seller owes the VAT it never charged. This desk asks the authority, keeps the dated answer (VIES gives a consultation number only when the seller's own VAT ID is sent with the request), and only acts on its own when nothing about the tax changes.</p>
 
 <h2 id="queue">Review queue</h2>
-<p class="note">{len(review)} of {len(ALL)} need a person: each would change the tax on invoices already sent or points at a different entity. Approving one applies the status and the invoice wording shown.</p>
+<p class="note">{len(review)} of {len(ALL)} need a person: the tax on invoices already sent would change, the name differs, or the company now publishes a different ID. Approving one applies the status and the invoice wording shown.</p>
 {queue_html}
 
 <h2 id="funnel">From a list of companies to confirmed IDs</h2>
@@ -206,7 +206,7 @@ details.all summary{{cursor:pointer;font:500 14px/1 var(--sans);padding:12px 0}}
 
 <h2 id="rules">What it does on its own</h2>
 <div class="rule2"><div><h3>Acts on its own</h3><ul><li>The authority confirms and the tax result stays the same: set Verified, store the dated answer.</li><li>The authority is down: keep the current status, check again later.</li></ul></div>
-<div><h3>Sends to review</h3><ul><li>Any change to the tax on invoices already sent.</li><li>A registry name that does not match the company on the page.</li></ul></div></div>
+<div><h3>Sends to review</h3><ul><li>Any change to the tax on invoices already sent.</li><li>A registry name that does not match the company on the page.</li><li>An old ID that is no longer the one the company publishes.</li><li>A Norwegian business outside the VAT register, being wound up, or a sub-unit (still a business, so no VOEC VAT, but a person confirms the entity).</li></ul></div></div>
 
 <h2 id="country">By country</h2>
 <div class="scroll"><table class="t"><thead><tr><th>Country</th><th>Companies</th><th>IDs checked</th><th>Confirmed</th><th>Not confirmed</th><th>To review</th></tr></thead><tbody>{''.join(per_country)}</tbody></table></div>
@@ -235,7 +235,7 @@ python -m tid.decide</pre></div>
 </main>
 <script>
 const ALL={json.dumps([tile_data(r) for r in ALL], ensure_ascii=False)};
-const NOTE={json.dumps({c: (f"IDs printed on {S[c]['funnel']['page_with_id']} of {S[c]['funnel']['companies']} companies' legal notices today." if c == "today" else f"IDs printed on {S[c]['funnel']['page_with_id']} of {S[c]['funnel']['companies']} companies' legal notices as the Internet Archive saved them between 2017 and 2020, the way a customer list holds IDs collected at signup years ago. Every one is checked against the authority today.") for c in ORDER}, ensure_ascii=False)};
+const NOTE={json.dumps({c: (f"IDs printed on {S[c]['funnel']['page_with_id']} of {S[c]['funnel']['companies']} companies' legal notices today." if c == "today" else f"IDs printed on {S[c]['funnel']['page_with_id']} of {S[c]['funnel']['companies']} companies' legal notices as the Internet Archive saved them between 2018 and 2020, the way a customer list holds IDs collected at signup years ago. Every one is checked against the authority today.") for c in ORDER}, ensure_ascii=False)};
 let cohort={json.dumps(ORDER[-1])},R=[];
 const C={{DE:"Germany",AT:"Austria",NO:"Norway"}};
 let mode="desk",sel=null;

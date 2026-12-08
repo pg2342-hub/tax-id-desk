@@ -26,7 +26,7 @@ import re
 from collections import Counter
 from pathlib import Path
 
-from tid.ids import Parsed, display
+from tid.ids import Parsed, display, parse
 
 ROOT = Path(__file__).resolve().parents[1]
 RATE = {"DE": 19, "AT": 20, "NO": 25}
@@ -78,7 +78,11 @@ def decide(r: dict) -> dict:
         d["desk_status"], d["reverse_charge"] = "Verified", True
     elif st == "UNAVAILABLE":
         d["desk_status"], d["reverse_charge"] = "Pending", baseline_rc
-    elif st in ("INVALID", "NOT_VAT_REGISTERED", "WINDING_UP", "SUB_UNIT"):
+    elif st in ("NOT_VAT_REGISTERED", "WINDING_UP", "SUB_UNIT"):
+        # Still a business: VOEC covers only non-business buyers, so no VAT is charged; the buyer
+        # accounts for it under mval. § 11-3. A person confirms the entity before the status is set.
+        d["desk_status"], d["reverse_charge"] = "Check", True
+    elif st == "INVALID":
         d["desk_status"], d["reverse_charge"] = "Invalid", False
     else:
         d["desk_status"], d["reverse_charge"] = "Not checked", baseline_rc
@@ -92,6 +96,11 @@ def decide(r: dict) -> dict:
                "WINDING_UP": "the entity is in bankruptcy or being wound up",
                "SUB_UNIT": "the number is a sub-unit; VAT is registered on its parent entity"}.get(st, st)
         reasons.append(f"Reverse charge would stop: {why}. Invoices already sent left out {RATE[p.country]}% VAT ({SCHEME[p.country]}).")
+    if st in ("NOT_VAT_REGISTERED", "WINDING_UP", "SUB_UNIT"):
+        why = {"NOT_VAT_REGISTERED": "The entity is in the business register but not the VAT register.",
+               "WINDING_UP": "The entity is in bankruptcy or being wound up.",
+               "SUB_UNIT": "The number is a sub-unit; bill the parent entity's organisation number."}[st]
+        reasons.append(why + " It is still a business buyer, so no VOEC VAT is charged; confirm the entity before the status is set.")
     if nm == "differs":
         reasons.append("The registry name differs from the company named on the page, so the ID may belong to another entity.")
     if r.get("other_entities") and nm == "differs":
@@ -127,7 +136,7 @@ def cohort_summary(cohort: str, today_ids: dict[str, str]) -> dict:
         decided.append(d)
     funnel = {
         "companies": len(recs),
-        "page_with_id": sum(1 for r in recs if r.get("candidates")),
+        "page_with_id": sum(1 for r in recs if any(parse(r["country"], c).checksum_ok for c in r.get("candidates") or [])),
         "extracted": len(decided),
         "reads_disagree": sum(1 for r in recs if r.get("outcome") == "reads disagree"),
         "format_valid": sum(1 for d in decided if d["format_status"] == "Valid"),
