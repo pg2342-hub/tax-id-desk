@@ -1,6 +1,7 @@
 name: run
 # Full run: fetch legal-notice pages, Claude reads them (Batches API, 3 reads each),
 # then live checks with VIES and Brønnøysund. Recheck: only the live checks, no model calls.
+# .run/cohorts lists the cohorts to run: "today" and/or an archive year such as "2019".
 on:
   workflow_dispatch:
     inputs:
@@ -11,7 +12,7 @@ on:
         description: "Reads per page"
         default: "3"
   push:
-    paths: [".run/full", ".run/recheck"]
+    paths: [".run/full", ".run/recheck", ".run/cohorts"]
 permissions:
   contents: write
 concurrency:
@@ -32,20 +33,22 @@ jobs:
         id: mode
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then echo "mode=${{ inputs.mode }}" >> "$GITHUB_OUTPUT"; echo "runs=${{ inputs.runs }}" >> "$GITHUB_OUTPUT";
-          elif git diff --name-only HEAD~1 HEAD | grep -q '.run/recheck'; then echo "mode=recheck" >> "$GITHUB_OUTPUT"; echo "runs=3" >> "$GITHUB_OUTPUT";
+          elif git diff --name-only HEAD~1 HEAD | grep -q 'recheck'; then echo "mode=recheck" >> "$GITHUB_OUTPUT"; echo "runs=3" >> "$GITHUB_OUTPUT";
           else echo "mode=full" >> "$GITHUB_OUTPUT"; echo "runs=3" >> "$GITHUB_OUTPUT"; fi
         shell: bash
       - name: Collect pages
         if: steps.mode.outputs.mode == 'full'
-        run: python -m tid.collect
+        run: for c in $(cat .run/cohorts); do python -m tid.collect --cohort "$c"; done
       - name: Extract IDs with Claude
         if: steps.mode.outputs.mode == 'full'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: python -m tid.extract --runs "${{ steps.mode.outputs.runs }}"
+        run: for c in $(cat .run/cohorts); do python -m tid.extract --cohort "$c" --runs "${{ steps.mode.outputs.runs }}"; done
       - name: Live checks
         run: |
-          if [ "${{ steps.mode.outputs.mode }}" = "recheck" ]; then python -m tid.verify --recheck; else python -m tid.verify; fi
+          for c in $(cat .run/cohorts); do
+            if [ "${{ steps.mode.outputs.mode }}" = "recheck" ]; then python -m tid.verify --recheck --cohort "$c"; else python -m tid.verify --cohort "$c"; fi
+          done
       - run: python -m tid.decide
       - run: |
           python scripts/build_demo.py

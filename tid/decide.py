@@ -15,7 +15,7 @@ the desk sets the status and keeps the proof. Anything that would change the tax
 already sent, or an ID that belongs to a different entity, goes to a review queue for the
 customer's controller.
 
-    python -m tid.decide             # writes results/summary.json and results/review_queue.csv
+    python -m tid.decide             # every cohort -> results/summary.json and results/review_queue.csv
 """
 
 from __future__ import annotations
@@ -108,11 +108,23 @@ def decide(r: dict) -> dict:
     return d
 
 
-def main() -> None:
-    data = json.loads((ROOT / "results/checks.json").read_text(encoding="utf-8"))
-    recs = data["records"]
-    meta = json.loads((ROOT / "data/extracted.json").read_text(encoding="utf-8"))["meta"]
-    decided = [decide(r) for r in recs if r.get("outcome") == "extracted"]
+def cohort_summary(cohort: str, today_ids: dict[str, str]) -> dict:
+    recs = json.loads((ROOT / f"results/checks_{cohort}.json").read_text(encoding="utf-8"))["records"]
+    meta = json.loads((ROOT / f"data/extracted_{cohort}.json").read_text(encoding="utf-8"))["meta"]
+    decided = []
+    for r in recs:
+        if r.get("outcome") != "extracted":
+            continue
+        d = decide(r)
+        d["cohort"] = cohort
+        d["archived_at"] = r["page"].split("#archived-")[1][:8] if r.get("page") and "#archived-" in r["page"] else None
+        now_id = today_ids.get(r["key"])
+        d["published_today"] = now_id
+        if cohort != "today" and now_id and now_id != d["normalized"]:
+            d["reasons"].append(f"The company publishes a different ID today: {now_id}.")
+            if d["action"] == "Auto":
+                d["action"] = "Review"
+        decided.append(d)
     funnel = {
         "companies": len(recs),
         "page_with_id": sum(1 for r in recs if r.get("candidates")),
@@ -132,7 +144,7 @@ def main() -> None:
             "actions": dict(Counter(d["action"] for d in rows)),
             "name_check": dict(Counter(d["name_check"] for d in rows)),
         }
-    summary = {
+    return {
         "model_meta": meta,
         "funnel": funnel,
         "by_country": by_country,
@@ -142,14 +154,25 @@ def main() -> None:
         "not_extracted": [{"company": r["company"], "country": r["country"], "outcome": r.get("outcome"), "page": r.get("page")}
                           for r in recs if r.get("outcome") != "extracted"],
     }
-    (ROOT / "results/summary.json").write_text(json.dumps(summary, indent=1, ensure_ascii=False), encoding="utf-8")
+
+
+def main() -> None:
+    cohorts = sorted((p.stem.split("_", 1)[1] for p in (ROOT / "results").glob("checks_*.json")), key=lambda c: c != "today")
+    today = cohort_summary("today", {}) if "today" in cohorts else {"records": []}
+    today_ids = {d["key"]: d["normalized"] for d in today["records"]}
+    out = {"cohorts": {}}
+    for c in cohorts:
+        out["cohorts"][c] = today if c == "today" else cohort_summary(c, today_ids)
+    (ROOT / "results/summary.json").write_text(json.dumps(out, indent=1, ensure_ascii=False), encoding="utf-8")
     with open(ROOT / "results/review_queue.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
-        w.writerow(["company", "country", "id_as_printed", "authority_status", "registry_name", "reasons", "invoice_note_if_approved", "approved_by"])
-        for d in decided:
-            if d["action"] == "Review":
-                w.writerow([d["company"], d["country"], d["as_printed"], d["authority_status"], d["registry_name"] or "", " ".join(d["reasons"]), d["invoice_note"], ""])
-    print(json.dumps({k: summary[k] for k in ("funnel", "actions", "tax_changes")}, indent=1))
+        w.writerow(["cohort", "company", "country", "id_as_printed", "authority_status", "registry_name", "reasons", "invoice_note_if_approved", "approved_by"])
+        for c, sm in out["cohorts"].items():
+            for d in sm["records"]:
+                if d["action"] == "Review":
+                    w.writerow([c, d["company"], d["country"], d["as_printed"], d["authority_status"], d["registry_name"] or "", " ".join(d["reasons"]), d["invoice_note"], ""])
+    for c, sm in out["cohorts"].items():
+        print(c, json.dumps({k: sm[k] for k in ("funnel", "actions", "tax_changes")}))
 
 
 if __name__ == "__main__":

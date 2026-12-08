@@ -1,7 +1,7 @@
 """Check every extracted ID live with its tax authority.
 
-    python -m tid.verify             # reads data/extracted.json, writes results/checks.json
-    python -m tid.verify --recheck   # re-checks the IDs already in results/checks.json (no model calls)
+    python -m tid.verify [--cohort 2019]   # reads data/extracted_<cohort>.json, writes results/checks_<cohort>.json
+    python -m tid.verify --recheck         # re-checks the IDs already checked (no model calls)
 """
 
 from __future__ import annotations
@@ -23,12 +23,12 @@ def check_one(p: Parsed) -> dict:
     return brreg(p.number)
 
 
-def main(recheck: bool) -> None:
+def main(recheck: bool, cohort: str) -> None:
     if recheck:
-        prev = json.loads((ROOT / "results/checks.json").read_text(encoding="utf-8"))
+        prev = json.loads((ROOT / f"results/checks_{cohort}.json").read_text(encoding="utf-8"))
         recs = prev["records"]
     else:
-        recs = json.loads((ROOT / "data/extracted.json").read_text(encoding="utf-8"))["records"]
+        recs = json.loads((ROOT / f"data/extracted_{cohort}.json").read_text(encoding="utf-8"))["records"]
     for r in recs:
         if r.get("outcome") != "extracted":
             continue
@@ -51,10 +51,12 @@ def main(recheck: bool) -> None:
             r["authority"] = check_one(Parsed(**r["parsed"]))
             print("retry", r["company"], r["authority"]["status"], flush=True)
     (ROOT / "results").mkdir(exist_ok=True)
-    (ROOT / "results/checks.json").write_text(json.dumps({"records": recs}, indent=1, ensure_ascii=False), encoding="utf-8")
+    (ROOT / f"results/checks_{cohort}.json").write_text(json.dumps({"records": recs}, indent=1, ensure_ascii=False), encoding="utf-8")
 
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--recheck", action="store_true")
-    main(ap.parse_args().recheck)
+    ap.add_argument("--cohort", default="today")
+    a = ap.parse_args()
+    main(a.recheck, a.cohort)

@@ -6,7 +6,7 @@ and says which one is the operating company's VAT ID, quoting it exactly. Code t
 that the quote is really on the page and has the right shape. Each page is read three times
 through the Message Batches API; a page counts only when all three reads agree.
 
-    python -m tid.extract --runs 3     # writes data/extracted.json
+    python -m tid.extract --runs 3 [--cohort 2019]   # writes data/extracted_<cohort>.json
 """
 
 from __future__ import annotations
@@ -85,9 +85,9 @@ def check(rec: dict, out: dict) -> list[str]:
     return problems
 
 
-def run(runs: int) -> None:
+def run(runs: int, cohort: str) -> None:
     client = anthropic.Anthropic()
-    recs = json.loads((ROOT / "data/collected.json").read_text(encoding="utf-8"))
+    recs = json.loads((ROOT / f"data/collected_{cohort}.json").read_text(encoding="utf-8"))
     for r in recs:
         r["key"] = re.sub(r"[^a-z0-9]+", "-", f"{r['country']}-{r['company']}".lower()).strip("-")
     # Code first: a page with no candidate ID never goes to the model.
@@ -140,13 +140,15 @@ def run(runs: int) -> None:
         out.append(entry)
     # Batches price: half of $4 input / $20 output per million tokens.
     cost = usage["input"] * 2 / 1e6 + usage["output"] * 10 / 1e6
-    meta = {"model": MODEL, "runs": runs, "batch_id": batch.id, "requests": len(reqs),
+    meta = {"cohort": cohort, "model": MODEL, "runs": runs, "batch_id": batch.id, "requests": len(reqs),
             "input_tokens": usage["input"], "output_tokens": usage["output"], "cost_usd": round(cost, 4)}
-    (ROOT / "data/extracted.json").write_text(json.dumps({"meta": meta, "records": out}, indent=1, ensure_ascii=False), encoding="utf-8")
+    (ROOT / f"data/extracted_{cohort}.json").write_text(json.dumps({"meta": meta, "records": out}, indent=1, ensure_ascii=False), encoding="utf-8")
     print(json.dumps(meta), Counter(e["outcome"] for e in out))
 
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--runs", type=int, default=3)
-    run(ap.parse_args().runs)
+    ap.add_argument("--cohort", default="today")
+    a = ap.parse_args()
+    run(a.runs, a.cohort)

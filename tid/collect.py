@@ -4,11 +4,17 @@ German and Austrian sites must publish an Impressum with the VAT ID (USt-IdNr / 
 Norwegian sites usually print the organisation number with MVA in the footer or on an
 about page. Nothing here calls a model: this step only finds pages and candidate IDs.
 
-    python -m tid.collect            # writes data/collected.json
+    python -m tid.collect                  # today's pages -> data/collected_today.json
+    python -m tid.collect --cohort 2019    # the same pages as archived around 2019 by the
+                                           # Internet Archive -> data/collected_2019.json
+
+The 2019 cohort stands in for a customer list whose IDs were collected years ago: each ID is
+what the company published then, checked against the authority today.
 """
 
 from __future__ import annotations
 
+import argparse
 import csv
 import json
 import re
@@ -37,7 +43,24 @@ KEYWORDS = {
 }
 
 
+WAYBACK = re.compile(r"^https?://web\.archive\.org/web/(\d{14})id_/(.*)$")
+COHORT = "today"
+SNAPSHOT_MAX_YEAR = 2020
+
+
 def get(url: str) -> tuple[int, str, str]:
+    """Fetch a page. In the 2019 cohort, fetch the Internet Archive copy nearest to 2019."""
+    if COHORT != "today":
+        status, final, html = _get(f"https://web.archive.org/web/{COHORT}id_/{url}")
+        m = WAYBACK.match(final)
+        if not m or int(m.group(1)[:4]) > SNAPSHOT_MAX_YEAR:
+            return 0, url, ""
+        time.sleep(1.0)
+        return status, f"{m.group(2)}#archived-{m.group(1)}", html
+    return _get(url)
+
+
+def _get(url: str) -> tuple[int, str, str]:
     try:
         r = requests.get(url, headers={"User-Agent": UA, "Accept-Language": "de,en;q=0.8,nb;q=0.6"}, timeout=20, allow_redirects=True)
         return r.status_code, r.url, r.text if "html" in r.headers.get("content-type", "") else ""
@@ -81,12 +104,19 @@ def legal_links(base: str, html: str) -> list[str]:
     for a in soup.find_all("a", href=True):
         label = (a.get_text(" ") or "") + " " + a["href"]
         if LINK_WORDS.search(label):
-            u = urljoin(base, a["href"]).split("#")[0]
+            u = urljoin(base.split("#")[0], a["href"]).split("#")[0]
+            u = WAYBACK.sub(lambda m: m.group(2), u)
             if urlparse(u).netloc.split(":")[0].endswith(host) and u not in out:
                 out.append(u)
     # Impressum and imprint first: they are the pages the law says must carry the ID.
-    out.sort(key=lambda u: 0 if re.search(r"impressum|imprint|legal", u, re.I) else 1)
-    return out[:5]
+    def rank(u: str) -> int:
+        if re.search(r"impressum|imprint|legal[-_]?notice|publisher|om-oss", u, re.I):
+            return 0
+        if re.search(r"legal|kontakt|contact|about|company", u, re.I):
+            return 1
+        return 2
+    out.sort(key=rank)
+    return out[:6]
 
 
 def collect_one(row: dict) -> dict:
@@ -124,7 +154,9 @@ def collect_one(row: dict) -> dict:
     }
 
 
-def main() -> None:
+def main(cohort: str) -> None:
+    global COHORT
+    COHORT = cohort
     rows = list(csv.DictReader(open(ROOT / "data/companies.csv", encoding="utf-8")))
     out = []
     for i, row in enumerate(rows, 1):
@@ -132,10 +164,12 @@ def main() -> None:
         out.append(rec)
         f = rec["found"]
         print(f"[{i}/{len(rows)}] {row['country']} {row['company']}: {len(f['candidates']) if f else 0} candidate(s)", flush=True)
-    (ROOT / "data/collected.json").write_text(json.dumps(out, indent=1, ensure_ascii=False), encoding="utf-8")
+    (ROOT / f"data/collected_{cohort}.json").write_text(json.dumps(out, indent=1, ensure_ascii=False), encoding="utf-8")
     found = sum(1 for r in out if r["found"])
     print(f"pages with a tax ID: {found} of {len(out)}")
 
 
 if __name__ == "__main__":
-    main()
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--cohort", default="today", help="today, or a year such as 2019 for archived pages")
+    main(ap.parse_args().cohort)

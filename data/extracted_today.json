@@ -6,7 +6,8 @@
   "requests": 168,
   "input_tokens": 243969,
   "output_tokens": 16301,
-  "cost_usd": 0.6509
+  "cost_usd": 0.6509,
+  "cohort": "today"
  },
  "records": [
   {
