@@ -134,13 +134,13 @@ def archived_legal_pages(site: str) -> list[str]:
     throttles. Returns archive URLs, the legal notice first, the capture nearest 2019 first.
     """
     host = urlparse(site).netloc.split(":")[0].removeprefix("www.")
-    params = [("url", host), ("matchType", "domain"), ("from", "2018"), ("to", str(SNAPSHOT_MAX_YEAR)),
+    params = [("url", host + "/*"), ("from", "2018"), ("to", str(SNAPSHOT_MAX_YEAR)),
               ("filter", "statuscode:200"), ("filter", "mimetype:text/html"), ("filter", "urlkey:" + LEGAL_KEY),
               ("collapse", "urlkey"), ("fl", "timestamp,original"), ("output", "json"), ("limit", "300")]
-    for wait in (4, 60):
+    for wait in (4, 30):
         time.sleep(wait)
         try:
-            r = requests.get(CDX, params=params, headers={"User-Agent": UA}, timeout=60)
+            r = requests.get(CDX, params=params, headers={"User-Agent": UA}, timeout=25)
             if r.status_code == 200:
                 rows = r.json()[1:] if r.text.strip() else []
                 break
@@ -230,7 +230,12 @@ def main(cohort: str, budget_min: float = 1e9) -> None:
     rows = list(csv.DictReader(open(ROOT / "data/companies.csv", encoding="utf-8")))
     path = ROOT / f"data/collected_{cohort}.json"
     out, start = [], time.monotonic()
+    if cohort != "today" and path.exists():
+        out = json.loads(path.read_text(encoding="utf-8"))  # resume: keep companies already collected
+    done = {(r["country"], r["company"]) for r in out}
     for i, row in enumerate(rows, 1):
+        if (row["country"], row["company"]) in done:
+            continue
         if time.monotonic() - start > budget_min * 60:
             print(f"time budget of {budget_min} min reached; stopping after {len(out)} companies", flush=True)
             break
