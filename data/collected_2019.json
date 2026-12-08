@@ -14,19 +14,6 @@
  },
  {
   "country": "DE",
-  "company": "Contentful",
-  "site": "https://www.contentful.com",
-  "fetched_at": "2026-12-08T13:18:43+00:00",
-  "tried": [
-   {
-    "url": "https://web.archive.org/web/2019id_/https://www.contentful.com",
-    "status": 0
-   }
-  ],
-  "found": null
- },
- {
-  "country": "DE",
   "company": "Staffbase",
   "site": "https://staffbase.com",
   "fetched_at": "2026-12-08T13:21:10+00:00",
@@ -34,19 +21,6 @@
    {
     "url": "https://web.archive.org/web/2019id_/https://staffbase.com",
     "status": 200
-   }
-  ],
-  "found": null
- },
- {
-  "country": "DE",
-  "company": "commercetools",
-  "site": "https://commercetools.com",
-  "fetched_at": "2026-12-08T13:25:09+00:00",
-  "tried": [
-   {
-    "url": "https://web.archive.org/web/2019id_/https://commercetools.com",
-    "status": 0
    }
   ],
   "found": null
@@ -87,19 +61,6 @@
  },
  {
   "country": "DE",
-  "company": "Pitch",
-  "site": "https://pitch.com",
-  "fetched_at": "2026-12-08T13:31:52+00:00",
-  "tried": [
-   {
-    "url": "https://web.archive.org/web/2019id_/https://pitch.com",
-    "status": 0
-   }
-  ],
-  "found": null
- },
- {
-  "country": "DE",
   "company": "N26",
   "site": "https://n26.com",
   "fetched_at": "2026-12-08T13:33:18+00:00",
@@ -120,19 +81,6 @@
    {
     "url": "https://web.archive.org/web/2019id_/https://traderepublic.com",
     "status": 200
-   }
-  ],
-  "found": null
- },
- {
-  "country": "DE",
-  "company": "Scalable Capital",
-  "site": "https://de.scalable.capital",
-  "fetched_at": "2026-12-08T13:40:18+00:00",
-  "tried": [
-   {
-    "url": "https://web.archive.org/web/2019id_/https://de.scalable.capital",
-    "status": 0
    }
   ],
   "found": null
@@ -165,19 +113,6 @@
  },
  {
   "country": "DE",
-  "company": "DeepL",
-  "site": "https://www.deepl.com",
-  "fetched_at": "2026-12-08T13:48:21+00:00",
-  "tried": [
-   {
-    "url": "https://web.archive.org/web/2019id_/https://www.deepl.com",
-    "status": 0
-   }
-  ],
-  "found": null
- },
- {
-  "country": "DE",
   "company": "Raisin",
   "site": "https://www.raisin.com",
   "fetched_at": "2026-12-08T13:50:47+00:00",
@@ -198,19 +133,6 @@
    {
     "url": "https://web.archive.org/web/2019id_/https://www.tado.com",
     "status": 200
-   }
-  ],
-  "found": null
- },
- {
-  "country": "DE",
-  "company": "Moss",
-  "site": "https://www.getmoss.com",
-  "fetched_at": "2026-12-08T13:56:26+00:00",
-  "tried": [
-   {
-    "url": "https://web.archive.org/web/2019id_/https://www.getmoss.com",
-    "status": 0
    }
   ],
   "found": null
@@ -248,61 +170,6 @@
     "DE310295470"
    ]
   }
- },
- {
-  "country": "DE",
-  "company": "Mondu",
-  "site": "https://www.mondu.ai",
-  "fetched_at": "2026-12-08T14:02:50+00:00",
-  "tried": [
-   {
-    "url": "https://web.archive.org/web/2019id_/https://www.mondu.ai",
-    "status": 0
-   }
-  ],
-  "found": null
- },
- {
-  "country": "DE",
-  "company": "FINN",
-  "site": "https://www.finn.com",
-  "fetched_at": "2026-12-08T14:05:05+00:00",
-  "tried": [
-   {
-    "url": "https://web.archive.org/web/20190822132637id_/http://dr.finn.com/about",
-    "status": 200
-   },
-   {
-    "url": "https://web.archive.org/web/20190724040345id_/http://rich.finn.com/about",
-    "status": 200
-   },
-   {
-    "url": "https://web.archive.org/web/20190308014349id_/http://www.maureen.finn.com:80/about",
-    "status": 0
-   }
-  ],
-  "found": null
- },
- {
-  "country": "DE",
-  "company": "Enpal",
-  "site": "https://www.enpal.de",
-  "fetched_at": "2026-12-08T14:08:47+00:00",
-  "tried": [
-   {
-    "url": "https://web.archive.org/web/20190820071831id_/https://www.enpal.de/impressum/",
-    "status": 0
-   },
-   {
-    "url": "https://web.archive.org/web/20190715222829id_/https://www.enpal.de/kontakt",
-    "status": 200
-   },
-   {
-    "url": "https://web.archive.org/web/20200922212603id_/https://www.enpal.de/presse/global-legal-chronicle-paolo-bossi-enpals-eu39-million-project-financing",
-    "status": 200
-   }
-  ],
-  "found": null
  },
  {
   "country": "DE",
@@ -405,19 +272,6 @@
  },
  {
   "country": "DE",
-  "company": "sevDesk",
-  "site": "https://sevdesk.de",
-  "fetched_at": "2026-12-08T14:30:58+00:00",
-  "tried": [
-   {
-    "url": "https://web.archive.org/web/2019id_/https://sevdesk.de",
-    "status": 0
-   }
-  ],
-  "found": null
- },
- {
-  "country": "DE",
   "company": "lexoffice",
   "site": "https://www.lexoffice.de",
   "fetched_at": "2026-12-08T14:35:04+00:00",
@@ -425,19 +279,6 @@
    {
     "url": "https://web.archive.org/web/2019id_/https://www.lexoffice.de",
     "status": 200
-   }
-  ],
-  "found": null
- },
- {
-  "country": "DE",
-  "company": "Blinkist",
-  "site": "https://www.blinkist.com",
-  "fetched_at": "2026-12-08T14:39:03+00:00",
-  "tried": [
-   {
-    "url": "https://web.archive.org/web/2019id_/https://www.blinkist.com",
-    "status": 0
    }
   ],
   "found": null
@@ -457,19 +298,6 @@
  },
  {
   "country": "DE",
-  "company": "HelloFresh",
-  "site": "https://www.hellofresh.de",
-  "fetched_at": "2026-12-08T14:45:36+00:00",
-  "tried": [
-   {
-    "url": "https://web.archive.org/web/2019id_/https://www.hellofresh.de",
-    "status": 0
-   }
-  ],
-  "found": null
- },
- {
-  "country": "DE",
   "company": "Zalando",
   "site": "https://www.zalando.de",
   "fetched_at": "2026-12-08T14:48:08+00:00",
@@ -483,19 +311,6 @@
  },
  {
   "country": "DE",
-  "company": "Delivery Hero",
-  "site": "https://www.deliveryhero.com",
-  "fetched_at": "2026-12-08T14:52:07+00:00",
-  "tried": [
-   {
-    "url": "https://web.archive.org/web/2019id_/https://www.deliveryhero.com",
-    "status": 0
-   }
-  ],
-  "found": null
- },
- {
-  "country": "DE",
   "company": "FlixBus",
   "site": "https://www.flixbus.de",
   "fetched_at": "2026-12-08T14:54:40+00:00",
@@ -503,19 +318,6 @@
    {
     "url": "https://web.archive.org/web/2019id_/https://www.flixbus.de",
     "status": 200
-   }
-  ],
-  "found": null
- },
- {
-  "country": "DE",
-  "company": "Mytheresa",
-  "site": "https://www.mytheresa.com",
-  "fetched_at": "2026-12-08T14:58:44+00:00",
-  "tried": [
-   {
-    "url": "https://web.archive.org/web/2019id_/https://www.mytheresa.com",
-    "status": 0
    }
   ],
   "found": null
@@ -587,19 +389,6 @@
  },
  {
   "country": "DE",
-  "company": "Leapsome",
-  "site": "https://www.leapsome.com",
-  "fetched_at": "2026-12-08T15:14:03+00:00",
-  "tried": [
-   {
-    "url": "https://web.archive.org/web/2019id_/https://www.leapsome.com",
-    "status": 0
-   }
-  ],
-  "found": null
- },
- {
-  "country": "DE",
   "company": "Factorial Deutschland",
   "site": "https://factorialhr.de",
   "fetched_at": "2026-12-08T15:16:29+00:00",
@@ -615,19 +404,6 @@
    {
     "url": "https://web.archive.org/web/20200623182358id_/https://factorialhr.de/contact-sales",
     "status": 200
-   }
-  ],
-  "found": null
- },
- {
-  "country": "AT",
-  "company": "Bitpanda",
-  "site": "https://www.bitpanda.com",
-  "fetched_at": "2026-12-08T15:20:24+00:00",
-  "tried": [
-   {
-    "url": "https://web.archive.org/web/2019id_/https://www.bitpanda.com",
-    "status": 0
    }
   ],
   "found": null
@@ -668,19 +444,6 @@
  },
  {
   "country": "AT",
-  "company": "TourRadar",
-  "site": "https://www.tourradar.com",
-  "fetched_at": "2026-12-08T15:30:42+00:00",
-  "tried": [
-   {
-    "url": "https://web.archive.org/web/2019id_/https://www.tourradar.com",
-    "status": 0
-   }
-  ],
-  "found": null
- },
- {
-  "country": "AT",
   "company": "Storyblok",
   "site": "https://www.storyblok.com",
   "fetched_at": "2026-12-08T15:33:19+00:00",
@@ -707,19 +470,6 @@
  },
  {
   "country": "AT",
-  "company": "Prewave",
-  "site": "https://www.prewave.com",
-  "fetched_at": "2026-12-08T15:40:38+00:00",
-  "tried": [
-   {
-    "url": "https://web.archive.org/web/2019id_/https://www.prewave.com",
-    "status": 0
-   }
-  ],
-  "found": null
- },
- {
-  "country": "AT",
   "company": "byrd",
   "site": "https://getbyrd.com",
   "fetched_at": "2026-12-08T15:43:13+00:00",
@@ -732,14 +482,1521 @@
   "found": null
  },
  {
+  "country": "DE",
+  "company": "Contentful",
+  "site": "https://www.contentful.com",
+  "fetched_at": "2026-12-08T18:54:07+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://www.contentful.com",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "commercetools",
+  "site": "https://commercetools.com",
+  "fetched_at": "2026-12-08T18:54:24+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20190325135613id_/https://commercetools.com/imprint",
+    "status": 200
+   }
+  ],
+  "found": {
+   "page": "https://commercetools.com/imprint#archived-20190325135613",
+   "windows": [
+    "merce IoT Chatbots Marketplace Social Commerce Augmented Reality Verticals Automotive B2B Electronics Fashion Retail Telecommunications Toys & Entertainment Travel Wholesale Exp. Driven Commerce Adobe Bloomreach Frontastic Magnolia Customers Partners Resources Careers News & Company News Press Releases Events Press Kit Media Coverage Blogs Business Blog Tech Blog Imprint Hans-Georg Gruber 2018-10-30T16:23:27+01:00 Imprint commercetools GmbH Adams-Lehmann-Str. 44 D-80797 München Phone: +49 (89) 9982996-0 Fax: +49 (89) 9982996-49 ondemand@commercetools.com Management Denis Werner Dirk Hörig Dr. Robert Zores Udo Rauch Commercial Register Amtsgericht München HRB 161496 VAT Identification Number DE 249425664 Disclaimer Despite careful control we assume no liability for the content of external links. Content and design of linked pages exclusively lie in the responsibility of their respective owners. Product Commerce Platform Merchant Center w/ PIM Integrations Commerce Solution API Commerce Microservices SUNRISE Quickstart Downloads API Booklet Microservices Booklet Feature Guide Blueprint Architecture Reimagine Retail Gartner MQ 2018 Forrester Wave 2018 IDC MarketScape 2018 Developer Documentation Merchant Center Getting Started Tutorials Tech Blog Support Status Company About News Events Careers Customers Partners Blog Contact Us Newsletter Stay tuned and subscribe for our newsletter ! Follow "
+   ],
+   "candidates": [
+    "DE 249425664"
+   ]
+  }
+ },
+ {
+  "country": "DE",
+  "company": "Pitch",
+  "site": "https://pitch.com",
+  "fetched_at": "2026-12-08T18:54:44+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20191020013555id_/https://pitch.com/legal-notice",
+    "status": 200
+   }
+  ],
+  "found": {
+   "page": "https://pitch.com/legal-notice#archived-20191020013555",
+   "windows": [
+    "Legal Notice — Pitch By navigating this website, you agree to our Cookie Policy Get early access Toggle menu Home About News Jobs Legal Notice Pitch Software GmbH Joachimstraße 7 10119 Berlin Germany +49 30 9837 0206 hello@pitch.com Managing Director (Geschäftsführer and redaktionell Verantwortlicher) Christian Reber-Prevot Commercial Register Local Court of Charlottenburg HRB 193605 B VAT-ID DE316292236 We assume no liability for the content of websites linked to us. The owners of these linked websites take sole responsibility for their contents. © Copyright 2019 Pitch Software GmbH. All rights reserved. Company Home About News Jobs Press Room Legal Legal Notice Privacy Policy Terms of Use ERDF Support Follow us Download a 🐶 Coloring Page Download the Game Want to get product updates and early access? Sign up We care about protecting your data. Here’s our Privacy Policy. You're on the list! Want priority access? We're looking for early adopters like you to give us feedback. Start survey You're on the list! Want priority access? We're looking for early adopters like you to give us feedback."
+   ],
+   "candidates": [
+    "DE316292236"
+   ]
+  }
+ },
+ {
+  "country": "DE",
+  "company": "Scalable Capital",
+  "site": "https://de.scalable.capital",
+  "fetched_at": "2026-12-08T18:55:00+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20181008193611id_/https://de.scalable.capital/impressum",
+    "status": 200
+   }
+  ],
+  "found": {
+   "page": "https://de.scalable.capital/impressum#archived-20181008193611",
+   "windows": [
+    "m: GmbH Sitz: München Gründungsjahr: 2014 Inhaltlicher Verantwortlicher nach § 55 II RStV Erik Podzuweit Prinzregentenstr. 48, 80538 München Zuständige Schlichtungsstelle Für vermögensrechtliche Streitigkeiten aus Finanzdienstleistungsverträgen ist die Schlichtungsstelle des Verbandes unabhängiger Vermögensverwalter Deutschland e.V. zuständig: VuV-Ombudsstelle, Stresemannallee 30, 60596 Frankfurt am Main, http://vuv-ombudsstelle.de/ Wir sind Mitglied im Verband unabhängiger Vermögensverwalter Deutschland e.V. und nach dessen Satzung verpflichtet, an Streitbeilegungsverfahren der VuV-Ombudsstelle teilzunehmen. Handelsregister HRB 217778, Amtsgericht München Umsatzsteuer-Identifikationsnummer DE300434774 Geschäftsführung Erik Podzuweit, Florian Prucker Zuständige Aufsicht Deutsche Bundesbank, Hauptverwaltung München Bundesanstalt für Finanzdienstleistungsaufsicht (BaFin) Die Scalable Capital Vermögensverwaltung GmbH ist ein Finanzdienstleistungsinstitut und hat von der BaFin die Erlaubnis zur Erbringung von Finanzdienstleistungen erhalten. Externe Datenschutzbeauftragte Externer Datenschutzbeauftragter RA Helge Kauert, LL.M. dataLEGAL Rechtsanwaltsgesellschaft mbH Oskar-von Miller-Ring 33 80333 Munich, Germany https://www.datalegal.de Die Vermögensanlage in Kapitalmärkte ist mit Risiken verbunden. Der Wert Ihrer Vermögensanlage kann fallen oder steigen. Es kann zu Verlusten des eingesetzten"
+   ],
+   "candidates": [
+    "DE300434774"
+   ]
+  }
+ },
+ {
+  "country": "DE",
+  "company": "DeepL",
+  "site": "https://www.deepl.com",
+  "fetched_at": "2026-12-08T18:55:46+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20200729002247id_/https://www.deepl.com/contact-us/",
+    "status": 200
+   },
+   {
+    "url": "https://web.archive.org/web/20200729002343id_/https://www.deepl.com/support/contact-form",
+    "status": 200
+   },
+   {
+    "url": "https://web.archive.org/web/20200729002226id_/https://www.deepl.com/support/contact-form?category=subscription",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "Moss",
+  "site": "https://www.getmoss.com",
+  "fetched_at": "2026-12-08T18:56:16+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://www.getmoss.com",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "Mondu",
+  "site": "https://www.mondu.ai",
+  "fetched_at": "2026-12-08T18:58:05+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://www.mondu.ai",
+    "status": 0
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "FINN",
+  "site": "https://www.finn.com",
+  "fetched_at": "2026-12-08T19:00:04+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://www.finn.com",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "Enpal",
+  "site": "https://www.enpal.de",
+  "fetched_at": "2026-12-08T19:00:22+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20190820071831id_/https://www.enpal.de/impressum/",
+    "status": 200
+   }
+  ],
+  "found": {
+   "page": "https://www.enpal.de/impressum/#archived-20190820071831",
+   "windows": [
+    "Impressum - Enpal Unser Service Warum Solar? Über Uns Jobs Partner werden Kontakt Seite auswählen Impressum Enpal GmbH Boxhagener Straße 80 10245 Berlin E-Mail: info@enpal.de Internet: www.enpal.de Telefon: +49 30 555 787 620 Fax: +49 30 555 787 621 Geschäftsführer: Mario Kohle Eingetragen beim Amtsgericht Charlottenburg Inhaltlich verantwortlich gemäß §55 Absatz 2 RStV: Mario Kohle Handelsregister: HRB 184043B USt-ID.: DE311761178 Datum der letzten Aktualisierung: 09. April 2019 Haftungshinweis: Wir weisen ausdrücklich darauf hin, dass wir für die Angebote Dritter im World Wide Web (sog “deep links”) nicht verantwortlich sind. Soweit Links auf die Angebote Dritter verweisen, enthalten diese nach unserer Kenntnis keine strafbaren oder anderweitig verbotenen Inhalte. Für diese Inhalte wird keinerlei Haftung übernommen. Urheberrechtlicher Hinweis: Inhalt und Struktur der Internet-Seiten von enpal.de sind urheberrechtlich geschützt. Jegliche Vervielfältigung von Informationen oder Daten, insbesondere die Verwendung von Texten, Textteilen, Bildmaterial oder sonstigen Inhalten bedarf der vorherigen Zustimmung durch den Anb"
+   ],
+   "candidates": [
+    "DE311761178"
+   ]
+  }
+ },
+ {
+  "country": "DE",
+  "company": "sevDesk",
+  "site": "https://sevdesk.de",
+  "fetched_at": "2026-12-08T19:00:37+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20180813173937id_/https://sevdesk.de/impressum/",
+    "status": 200
+   }
+  ],
+  "found": {
+   "page": "https://sevdesk.de/impressum/#archived-20180813173937",
+   "windows": [
+    "berater Preise Service Login Kostenlos testen sevDesk Close Funktionen Für Steuerberater Preise Service Login Kostenlos testen Wer steckt hinter sevDesk? Hinter der Buchhaltungssoftware sevDesk steht die SEVENIT GmbH – ein junges und schnell wachsendes Unternehmen. Wir sind ein Software Startup in Offenburg, am Fuße des Schwarzwalds. Unser Hauptprodukt ist sevDesk. Angaben gemäß § 5 TMG SEVENIT GmbH Hauptstraße 40 77652 Offenburg Telefon: +49-781-125508-10 Telefax: +49-781-125508-9 E-Mail: support@sevdesk.com Internet: www.sevdesk.de/unternehmen Geschäftsführer: Fabian Silberer Marco Reinbold Registergericht: Amtsgericht Freiburg Registernummer: HRB710506 Umsatzsteuer-Identifikationsnummer: DE291779897 +49-781-125508-10 Mo-Fr, 8.00-18.00 Uhr support@sevdesk.de Facebook Twitter Pinterest YouTube LinkedIn Deutsch Français Español Deutsch (at) Italian Greek English sevDesk Karriere Team Vorteile Impressum Datenschutz & IT-Sicherheit Affiliate & Partner Themen Buchhaltungssoftware Rechnungsprogramm online Online-Lagersoftware Kundenverwaltung Integrationen & Addons Steuerberater GoBD Für Steuerberater Steuerberater Portal (Login) Steuerberater suchen Service Blog FAQ Selbstständig machen Online-Hilfe Webinare App Store Google Play Made with in Offenburg In wenigen Sekunden kannst du die ersten Rechnungen schreiben Keine automatische Verlängerung nach der Testphase. Keine Kreditkarte erforderl"
+   ],
+   "candidates": [
+    "DE291779897"
+   ]
+  }
+ },
+ {
+  "country": "DE",
+  "company": "Blinkist",
+  "site": "https://www.blinkist.com",
+  "fetched_at": "2026-12-08T19:01:16+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20190531071725id_/https://www.blinkist.com/magazine/posts/high-expectations-legal-weed-mean-big-business",
+    "status": 200
+   },
+   {
+    "url": "https://web.archive.org/web/20191214204546id_/https://www.blinkist.com/de/about.html",
+    "status": 200
+   },
+   {
+    "url": "https://web.archive.org/web/20190826050427id_/https://www.blinkist.com/simplify/about",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "HelloFresh",
+  "site": "https://www.hellofresh.de",
+  "fetched_at": "2026-12-08T19:01:33+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20190719152513id_/https://www.hellofresh.de/impressum/?redirectedFromAccountArea=true",
+    "status": 200
+   }
+  ],
+  "found": {
+   "page": "https://www.hellofresh.de/impressum/?redirectedFromAccountArea=true#archived-20190719152513",
+   "windows": [
+    "Impressum | HelloFresh Impressum hellofresh.de ist ein Angebot der HelloFresh Deutschland SE & Co. KG: HelloFresh Deutschland SE & Co. KG Saarbrücker Strasse 37a 10405 Berlin Telefon: +49 (0)30 568 39 568 Internet: www.hellofresh.de E – Mail: kundenservice@hellofresh.de Geschäftsführer der geschäftsführenden Kommanditistin (HelloFresh Deutschland Management GmbH): Dominik S. Richter, Nils Herrmann, Björn Kuse Eingetragen beim Amtsgericht Charlottenburg, HRA 51246 B Steuernummer: 30/172/07591 USt-IdNr. DE 301496358 Öko-Kontrollstelle DE-ÖKO-006 Verantwortlicher für eigene Inhalte der HelloFresh Deutschland SE & Co. KG gem. § 55 RStV: Dominik Richter Die europäische Kommission unterhält unter der Internetadresse https://webgate.ec.europa.eu/odr/main/index.cfm?event=main.home.show&lng=DE eine Plattform zur Online-Streitbeilegung. Diese stellt eine zentrale Anlaufstelle für Verbraucher und Unternehmer dar, die Streitigkeiten, zum Beispiel im Zusammenhang mit einem Online-Kaufvertrag, außergerichtlich beilegen möchten. Die Teilnahme an der Online-Streitbeilegung ist freiwillig. Die HelloFresh Deutschland SE & Co. KG nimmt an der genannten Online-Streitbeilegung nicht teil. Für alle Links zu anderen Seiten"
+   ],
+   "candidates": [
+    "DE 301496358"
+   ]
+  }
+ },
+ {
+  "country": "DE",
+  "company": "Delivery Hero",
+  "site": "https://www.deliveryhero.com",
+  "fetched_at": "2026-12-08T19:01:51+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20180905082509id_/https://www.deliveryhero.com/imprint/",
+    "status": 200
+   }
+  ],
+  "found": {
+   "page": "https://www.deliveryhero.com/imprint/#archived-20180905082509",
+   "windows": [
+    "out Blog Corporate Blog Tech Blog Career Career Home Our hero culture Jobs Departments Faq Press Press Releases Media Coverage Press Downloads Investor Relations Contact Imprint Editorial responsibility Delivery Hero SE Information according to § 5 TMG (Telekommunikationsgesetz) Oranienburger Straße 70 10117 Berlin Germany Management Board Niklas Östberg (CEO) Emmanuel Thomassin (CFO) Supervisory Board Dr. Martin Enderle (Chairman) Contact Phone +49 (30) 54 44 59 000 Email info@deliveryhero.com Registergericht/district court: Amtsgericht Berlin-Charlottenburg / Local Court Charlottenburg Berlin Handelsregister/Commercial Register: HRB 198015 B Umsatzsteuer-Identifikationsnummer/ VAT–ID No.: DE 815294913 Responsible for the content according to § 55 RStV (Rundfunkstaatsvertrag / Interstate Broadcasting Agreement): Niklas Östberg Get in touch with us Oranienburger Straße 70 10117 Berlin Germany +49 (0)30 5444 59 000 info@deliveryhero.com Find us on Latest Tweet Imprint Disclaimer Security About Team Career Press Investor Relations Contact Copyright© 2018 Delivery Hero SE"
+   ],
+   "candidates": [
+    "DE 815294913"
+   ]
+  }
+ },
+ {
+  "country": "DE",
+  "company": "Mytheresa",
+  "site": "https://www.mytheresa.com",
+  "fetched_at": "2026-12-08T19:04:57+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://www.mytheresa.com",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "Leapsome",
+  "site": "https://www.leapsome.com",
+  "fetched_at": "2026-12-08T19:09:49+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20190919122217id_/https://www.leapsome.com/en/impressum",
+    "status": 503
+   },
+   {
+    "url": "https://web.archive.org/web/20201001192728id_/https://www.leapsome.com/customers/about-you",
+    "status": 0
+   },
+   {
+    "url": "https://web.archive.org/web/20200815044903id_/https://www.leapsome.com/customers/de-about-you",
+    "status": 0
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "AT",
+  "company": "Bitpanda",
+  "site": "https://www.bitpanda.com",
+  "fetched_at": "2026-12-08T19:10:09+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20180126141054id_/https://www.bitpanda.com/imprint",
+    "status": 200
+   }
+  ],
+  "found": {
+   "page": "https://www.bitpanda.com/imprint#archived-20180126141054",
+   "windows": [
+    "Imprint Toggle Navigation BITPANDA Buy Sell News Help Sign Up Login Deutsch English Imprint Information according to § 5 E-Commerce-Law: Coinimal GmbH Burggasse 116/3+3A 1070 Vienna | Austria Representation: Chief Executive Officer: Mr. Paul Klanschek Chief Executive Officer: Mr. Eric Demuth Contact: E-Mail: [email protected] Commercial Register: Eintragung im Handelsregister. Court: Handelsgericht Wien Register : FN 423018 k VAT No.: 425/5075 Umsatzsteuer-Identifikationsnummer gemäß §27 a Umsatzsteuergesetz: UID-No.: ATU69116734 Disclaimer google analytics This website uses Google Analytics, a web analytics service provided by Google, Inc. (\"Google\"). Google Analytics uses \"cookies\", which are text files placed on your computer to help the website analyse how visitors use the site. The information generated by the cookie about your use of the website (including your IP address) will be transmitted to and stored by Google on servers in the United States . Google will use this information for the purpose of evaluating your use of the website, compiling reports on website activity for website operators and providing other services relating to website activity and internet usage. Google may also transfer this informati"
+   ],
+   "candidates": [
+    "ATU69116734"
+   ]
+  }
+ },
+ {
+  "country": "AT",
+  "company": "TourRadar",
+  "site": "https://www.tourradar.com",
+  "fetched_at": "2026-12-08T19:11:42+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20190408141828id_/https://www.tourradar.com/legal-notice",
+    "status": 200
+   }
+  ],
+  "found": {
+   "page": "https://www.tourradar.com/legal-notice#archived-20190408141828",
+   "windows": [
+    "Legal Notice - TourRadar BEST SELECTION & PRICES BEST SELECTION BEST PRICES ONLY $99 DEPOSIT booking tours made easy Destinations Africa Asia Australia & NZ Europe North America Latin America Travel Styles Deals All Deals Last Minute Deals Early Bird Deals 2 for 1 Deals Flight Deals Help Help Centre Contact Us About Us Log In Sign Up Manage Bookings +1 844 311 3006 Log In Sign Up Manage Bookings Home / Legal Notice Legal Notice Last Updated: 04.09.2018 Head Office TourRadar GmbH ATU 67932437 Kärntner Ring 5-7 Top 201-203 1010 Vienna Austria Tel: +43 720 116651 Management Travis (CEO and Co-Founder) and Shawn (CFO and Co-Founder) Pittman Internet: www.tourradar.com Email: info@tourradar.com Commercial Court: Vienna, Austria Controlling Authority: Magistratisches Bezirksamt für den 15. Bezirk, Vienna, Austria FN (Company Registration): 393496 x UID (VAT No): ATU 67932437 TourRadar Terms of Use TourRadar Agent Terms Disclaimer 1. Online-contents The author reserves the right not to be responsible for the topicality, correctness, completeness or quality of the information provided. Liability claims regarding damage caused by the use of any information provided, including any kind of information which is incomplete or incorrect, will therefore be rejected. All offers are not-binding and without obligation. Parts of the pages or the complete publication including all offers and information might be extended, changed or partly or completely deleted by the author without separate announcement. 2. Referrals and links The Author is not responsible for any contents "
+   ],
+   "candidates": [
+    "ATU 67932437"
+   ]
+  }
+ },
+ {
+  "country": "AT",
+  "company": "Prewave",
+  "site": "https://www.prewave.com",
+  "fetched_at": "2026-12-08T19:12:04+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://www.prewave.com",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
   "country": "AT",
   "company": "Tricentis",
   "site": "https://www.tricentis.com",
-  "fetched_at": "2026-12-08T15:46:53+00:00",
+  "fetched_at": "2026-12-08T19:14:24+00:00",
   "tried": [
    {
-    "url": "https://web.archive.org/web/2019id_/https://www.tricentis.com",
+    "url": "https://web.archive.org/web/20190328094708id_/https://www.tricentis.com/contact-us/",
     "status": 0
+   },
+   {
+    "url": "https://web.archive.org/web/20180322153444id_/https://www.tricentis.com/legal-information/",
+    "status": 200
+   }
+  ],
+  "found": {
+   "page": "https://www.tricentis.com/legal-information/#archived-20180322153444",
+   "windows": [
+    "esting Experts Management Team Board of Directors Tricentis Growth Advisory Board Customers Partners Careers Locations News & Recognition Awards Recognitions In the News Press Releases Media Kit Legal Information Address Tricentis GmbH Saturn-Tower Leonard-Bernstein-Straße 10 1220 Vienna Austria Telephone: +43 (1) 2632409-0 Fax: +43 (1) 2632409-15 E-Mail: office(at)tricentis.com Webmaster: webmaster(at)tricentis.com Partners & CEOs Sandeep Johri Chief Executive Officer Wolfgang Platz Founder & Chief Strategy Officer Franz Fuchsberger Cofounder & Chief Sales Officer Business Purpose Consultancy Register Court Handelsregister Wien Company Registration Number FN 213896d VAT Registration Number ATU52717109 Responsible for the content in accordance with § 10 Section 3 MDStV Wolfgang Platz Notice of Liability Despite careful control, we cannot assume any liability for the content of the linked pages. The owner of the respective linked-to page is solely liable for the contents. Privacy Policy Click here to see our privacy policy Tricentis Tosca Automated Testing Tool Comparison Continuous Testing Continuous Load Testing Test Automation Challenges Services Academy Support Press Releases Resource Library Tricentis Blog Upcoming Events Upcoming Webinars Discover Tricentis Continuous Testing Experts Legal Information Terms & Conditions © 2010-2018 Tricentis GmbH. All rights reserved. Products Produc"
+   ],
+   "candidates": [
+    "ATU52717109"
+   ]
+  }
+ },
+ {
+  "country": "AT",
+  "company": "Adverity",
+  "site": "https://www.adverity.com",
+  "fetched_at": "2026-12-08T19:14:42+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20190819093758id_/https://www.adverity.com/de/impressum/",
+    "status": 200
+   }
+  ],
+  "found": {
+   "page": "https://www.adverity.com/de/impressum/#archived-20190819093758",
+   "windows": [
+    "Impressum - Adverity GmbH Return to Adverity's homepage JETZT STARTEN Produkt DataTap – Datenintegration Insights – Dashboards & Visualisierung Presense – KI-gestÃ¼tzte Augmented Analytics API Konnektoren Alle Advertising Analytics Allgemein Handel Social Media Website/SEO Andere LÃ¶sungen Agenturen Consumer Goods E-Commerce Unternehmen Blog HÃ¤ufig gestellte Fragen Karriere Kontakt Ressourcen Ãber Uns JETZT STARTEN DE DE IMPRESSUM Firmawortlaut: Adverity GmbH Rechtsform: Gesellschaft mit beschrÃ¤nkter Haftung GeschÃ¤ftsfÃ¼hrer: Martin Brunthaler, Mag.(FH) Alexander IgelsbÃ¶ck Unternehmensgegenstand: IT Dienstleistungen UID-Nummer: ATU70409426 Firmenbuchnummer: 448481g Firmenbuchgericht: Handelsgericht Wien Firmensitz: Wien, Ãsterreich Anschrift: Mariahilfer Strasse 41-43/B6, 1060 Wien, Ãsterreich Kontaktdaten: Tel.: +43 1 8903155 E-Mail: office@adverity.com Mitgliedschaften bei der Wirtschaftskammerorganisation: Mitglied der WKÃ, WKW; Sparte Information und Consulting Anwendbare Rechtsvorschriften und Zugang dazu: Berufsrecht: Gewerbeordnung AufsichtsbehÃ¶rde/GewerbebehÃ¶rde: Magistratisches Bezirksamt des VI. Bezirkes Gewerbeart: Freies Gewerbe Gewerbewortlaut: Dienstleistungen in der automatischen Datenverarbeitung und Informationstechnik Angaben zur Online-Streitbeilegung: Verbraucher haben die MÃ¶glichkeit, Beschwerden an"
+   ],
+   "candidates": [
+    "ATU70409426"
+   ]
+  }
+ },
+ {
+  "country": "AT",
+  "company": "Frequentis",
+  "site": "https://www.frequentis.com",
+  "fetched_at": "2026-12-08T19:20:50+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20181215161208id_/https://www.frequentis.com/de/imprint",
+    "status": 0
+   },
+   {
+    "url": "https://web.archive.org/web/20180821132056id_/http://www.frequentis.com:80/en/imprint",
+    "status": 0
+   },
+   {
+    "url": "https://web.archive.org/web/20190716183432id_/https://www.frequentis.com/index.php/de/imprint",
+    "status": 200
+   }
+  ],
+  "found": {
+   "page": "https://www.frequentis.com/index.php/de/imprint#archived-20190716183432",
+   "windows": [
+    "& CSR Security Investor Relations Investment story Shares Prospectus Financial publications Financial calendar Corporate governance IR contact details Support Downloads Support Sprache Englisch Deutsch Kontakt Contact us Follow us: Facebook Linkedin Twitter Youtube Frequentis English Deutsch Impressum Frequentis AG Rechtsform: Aktiengesellschaft nach österreichischem Recht Geschäftszweck: Elektrotechnik, Nachrichtentechnik und Computertechnik Sitz der Gesellschaft: 1100 Wien, Österreich Addresse: Innovationsstraße 1, 1100 Wien, Österreich Telefon: +43/1/81150 - 0 E-Mail: Kontaktformular Fax: +43/1/81150 - 5009 Firmenbuchnummer (Österreich): 72115b Firmenbuchgericht: Handelsgericht Wien UID: ATU14715600 Mitglied der WKÖ: Wirtschaftskammer Wien Berufsrecht: Gewerbeordnung: http://www.ris.bka.gv.at Der Medieninhaber dieser Website ist die Frequentis AG. (Offenlegung nach §24,25 Mediengesetz.) Impressum Deutschland FREQUENTIS Deutschland GmbH Ohmstraße 12 63225 Langen Deutschland Telefon: +49/6103/300 E-Mail: info@frequentis.de Rechtsform: Gesellschaft mit beschränkter Haftung Vertretungsberechtigter Geschäftsführer: Dr. Reinhard Grimm Sitz der Gesellschaft: Langen/Hessen Handelsregisternummer: HRB 34963 Registergericht: Amtsgericht Offenbach am Main UID Nr.: DE 154335662 Besucheradresse: Graurheindorfer Str. 159 D – 53117 Bonn ELARA Leitstellentechnik GmbH Schloß-Rahe-Straße 19A 52072 Aachen"
+   ],
+   "candidates": [
+    "ATU14715600"
+   ]
+  }
+ },
+ {
+  "country": "AT",
+  "company": "Kapsch TrafficCom",
+  "site": "https://www.kapsch.net",
+  "fetched_at": "2026-12-08T19:21:11+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20191218055859id_/https://www.kapsch.net/bg/Imprint",
+    "status": 200
+   }
+  ],
+  "found": {
+   "page": "https://www.kapsch.net/bg/Imprint#archived-20191218055859",
+   "windows": [
+    " on kapsch.net, you consent to the use of cookies. Loading  Kapsch Bulgaria   Search  Bulgaria Kapsch worldwide Austria --- Algeria Argentina Australia Belarus Bulgaria Belgium Canada Chile China Czech Republic France Germany Hungary Italy Kazakhstan Macedonia Morocco Poland Portugal Romania Russia South Africa Spain Sweden Switzerland United Kingdom USA EN Bulgarian English Deutsch Companies Kapsch Telematik Technologies Bulgaria EAD Kapsch worldwide   Imprint. Kapsch Aktiengesellschaft Headquarters Address Am Europlatz 2, 1120 Vienna, Austria Phone +43 50 811 0 Fax +43 50 811 9990 Email info@kapsch.net Website www.kapsch.net Company Register FN 146904 k Registered Office Vienna VAT: ATU40698107, ARA 6118 Member of the Chamber of Commerce of Vienna Supervisory Authority: Municipal Authority of the City of Vienna for the 12th district Applicable laws: www.ris.bka.gv.at Kapsch Aktiengesellschaft mainly provides administrative support to the Kapsch Group, a globally operating technology corporation specializing in digitalization and mobility. Contact Imprint Terms of use Cookie Policy Privacy Statement LinkedIn Facebook Twitter Xing YouTube  Kapsch Bulgaria    Bulgaria Kapsch worldwide Austria --- Algeria Argentina Australia Belarus Bulgaria Belgium Canada Chile China Czech Republic France Germany Hungary Italy Kazakhstan Macedonia Morocco Poland Portugal Romania Russia South Afri"
+   ],
+   "candidates": [
+    "ATU40698107"
+   ]
+  }
+ },
+ {
+  "country": "AT",
+  "company": "Fabasoft",
+  "site": "https://www.fabasoft.com",
+  "fetched_at": "2026-12-08T19:21:38+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20191015162119id_/https://www.fabasoft.com/en/imprint",
+    "status": 200
+   }
+  ],
+  "found": {
+   "page": "https://www.fabasoft.com/en/imprint#archived-20191015162119",
+   "windows": [
+    "International Services GmbH Honauerstrasse 4 4020 Linz Austria Phone: +43 732 606162-0 Fax: +43 732 606162-609 Further information: office@fabasoft.com Inquiries and all other topics concerning Investor Relations: ir@fabasoft.com Other locations can be found at Locations . Commercial register number/court: FN 271303a, Landesgericht Linz Supervisory authority: Municipal administration city of Linz (Magistrat der Landeshauptstadt Linz) Professional association and trade/professional regulations: Wirtschaftskammer Oberösterreich, Fachgruppe Unternehmensberatung, Buchhaltung und Informationstechnik 1994 Industrial Code (Austria) and further regulations available on www.ris.bka.gv.at UID number: ATU62253206 Business purpose: Provision of services relating to information, consulting and support in the area of automated data processing and information technology in Austria and abroad; Provision of services in the area of automated data processing and information technology in Austria and abroad; Operation of a commercial enterprise, sale of software products in Austria and abroad; Exercise of the non-regulated trade “Buch-, Kunst-, Musikverlag” (book, art and music publishing), operation of publishing activities in Austria and abroad Managing Directors: Oliver Albl Helmut Fallmann Leopold Bauernfeind Ownership: Fabasoft AG maintains sole ownership of Fabasoft International Services GmbH. Princip"
+   ],
+   "candidates": [
+    "ATU62253206"
+   ]
+  }
+ },
+ {
+  "country": "AT",
+  "company": "Runtastic",
+  "site": "https://www.runtastic.com",
+  "fetched_at": "2026-12-08T19:24:44+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://www.runtastic.com",
+    "status": 0
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "AT",
+  "company": "Red Bull",
+  "site": "https://www.redbull.com/at-de",
+  "fetched_at": "2026-12-08T19:26:19+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://www.redbull.com/at-de",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "AT",
+  "company": "Austrian Airlines",
+  "site": "https://www.austrian.com",
+  "fetched_at": "2026-12-08T19:26:33+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20200808160549id_/https://www.austrian.com/am/en/imprint",
+    "status": 200
+   }
+  ],
+  "found": {
+   "page": "https://www.austrian.com/am/en/imprint#archived-20200808160549",
+   "windows": [
+    "ons 24 and 25 of the Media Act and entries in accordance with Section 5 ECG Media controller and publisher : Austrian Airlines AG Office Park 2, PO Box 100 A-1300 Vienna Airport Head office: Vienna Legal form: Limited Company ​ impressum@austrian.com Information and bookings : Tel.: ​ +43 5 1766 1000 (local rate within Austria, Mon-Sun, bank holidays 08:00 - 20:00) ​ Contact form Complaints and customer feedback – Feedback Management: by post: Austrian Airlines Feedback Management PO box 33 1300 Vienna Airport Austria by fax: +43 5 1766-51002 by contact form: www.austrian.com/feedback Company registration number 111 000k, Vienna Commercial Court Supervisory authority: Aviation authority UID ATU 15416707 Chamber membership : Wirtschaftskammer Österreich Fachverband Luftfahrt Business purpose: a) air operation of all types, in particular the carriage of persons, baggage, post and goods by air travel (either scheduled or charter flights) as well as the operation of other commercial flights; b) the operation of commercial travel (GISA [Company Information System Austria] number: 14697944); c) the operation of automatic data processing and information technology services; c) the creation and sale of aerial photographs; e) the training of personnel and other persons; f) the practice of all activities related to aviation. Board members : Dr. Alexis von Hoensbroech (CEO) Mag. Wolfgang Jani (CFO) D"
+   ],
+   "candidates": [
+    "ATU 15416707"
+   ]
+  }
+ },
+ {
+  "country": "AT",
+  "company": "A1 Telekom Austria",
+  "site": "https://www.a1.net",
+  "fetched_at": "2026-12-08T19:26:59+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20190824051913id_/https://www.a1.net/big-kontakt",
+    "status": 200
+   },
+   {
+    "url": "https://web.archive.org/web/20190817133337id_/https://www.a1.net/a1-payment-kontakt",
+    "status": 200
+   },
+   {
+    "url": "https://web.archive.org/web/20180813060629id_/https://www.a1.net/business-kontakt",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "AT",
+  "company": "willhaben",
+  "site": "https://www.willhaben.at",
+  "fetched_at": "2026-12-08T19:30:07+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://www.willhaben.at",
+    "status": 0
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "AT",
+  "company": "shpock",
+  "site": "https://www.shpock.com",
+  "fetched_at": "2026-12-08T19:31:56+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20190324144644id_/https://www.shpock.com/de-at/i/XIW6zQoPVTbdU1XT/terms-and-conditions.imprint",
+    "status": 200
+   },
+   {
+    "url": "https://web.archive.org/web/20190324145554id_/https://www.shpock.com/de-de/i/XIW6zQoPVTbdU1XT/terms-and-conditions.imprint",
+    "status": 200
+   },
+   {
+    "url": "https://web.archive.org/web/20190324143714id_/https://www.shpock.com/en-gb/i/XIW6zQoPVTbdU1XT/terms-and-conditions.imprint",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "AT",
+  "company": "Hokify",
+  "site": "https://hokify.at",
+  "fetched_at": "2026-12-08T19:32:12+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20180903195908id_/https://hokify.at/imprint",
+    "status": 200
+   }
+  ],
+  "found": {
+   "page": "https://hokify.at/imprint#archived-20180903195908",
+   "windows": [
+    "Impressum | hokify Jobsuche Lebenslauf Tipps Inserat schalten Anmelden toggle menu Menü Jobsuche Lebenslauf Tipps Für Arbeitgeber Login Registrieren Impressum hokify ist ein Produkt der JobSwipr GmbH Raimundgasse 3/21 1020 Wien, Österreich Keine persönlichen Bewerbungstermine! Bei hokify kann man sich nur online bewerben. Jobsuche Office Wien Lagergasse 2/3 1030 Wien, Österreich Unternehmensgegenstand: Arbeitsvermittlung, Dienstleistungen in der automatischen Datenverarbeitung und Informationstechnik Gerichtsstand: Handelsgericht Wien, 439296z UID: ATU69885109 DVR: 4015650 Geschäftsführer: Simon Tretter MSc Karl Edlbauer MSc Daniel Laiminger MSc Das hokify Team Die Geschichte zu hokify Web: www.hokify.com E-mail: info@hokify.com Tel: +43 1 9346 898 0 Rechtliche Hinweise Unsere Partner und Kunden Unsere Netzwerkpartner hokify Jobsuche Magazin FAQ Für Arbeitgeber Über hokify Presse Karriere Team Werte Geschichte Rechtliches AGB Datenschutz Impressum Folge uns Facebook Instagram Twitter Snapchat Unsere Partner und Kunden"
+   ],
+   "candidates": [
+    "ATU69885109"
+   ]
+  }
+ },
+ {
+  "country": "AT",
+  "company": "Kickscale",
+  "site": "https://www.kickscale.com",
+  "fetched_at": "2026-12-08T19:32:23+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20201022131131id_/https://www.kickscale.com/about",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "AT",
+  "company": "Ottobock Austria",
+  "site": "https://www.ottobock.at",
+  "fetched_at": "2026-12-08T19:33:04+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20180903211444id_/https://www.ottobock.at/footer/impressum/",
+    "status": 200
+   },
+   {
+    "url": "https://web.archive.org/web/20201001170700id_/https://www.ottobock.at/forms/form_orthetik_contact.html",
+    "status": 200
+   },
+   {
+    "url": "https://web.archive.org/web/20201001161613id_/https://www.ottobock.at/forms/form_prothetik_contact.html",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "AT",
+  "company": "Durst",
+  "site": "https://www.durst-group.com",
+  "fetched_at": "2026-12-08T19:33:43+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20190630173655id_/https://durst-group.com/Imprint",
+    "status": 200
+   },
+   {
+    "url": "https://web.archive.org/web/20190630192753id_/https://durst-group.com/de/Imprint",
+    "status": 200
+   },
+   {
+    "url": "https://web.archive.org/web/20190516055247id_/https://durst-group.com/en/Imprint",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "AT",
+  "company": "PlanRadar",
+  "site": "https://www.planradar.com",
+  "fetched_at": "2026-12-08T19:35:21+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20190521234856id_/https://www.planradar.com/imprint/",
+    "status": 200
+   }
+  ],
+  "found": {
+   "page": "https://www.planradar.com/imprint/#archived-20190521234856",
+   "windows": [
+    "PlanRadar Imprint Log in Sign up Menu Chat Features Customers Pricing Contact Log in Sign up +44 20 396 629 06 En De Fr Es Hr Cs Pl Ru Language en Deutsch de Français fr Español es Hrvatski hr český cs Polski pl русский ru Imprint Company data Company Name: PlanRadar GmbH Company ID: FN 400573 d Court of Commercial Registration: Handelsgericht Wien Legal Form: GmbH UID: ATU68109325 Web: https://www.planradar.com E-Mail: [email protected] Disclosure Owner: PlanRadar GmbH Headquarters: Vienna Company purpose: Development and distribution of consumer and enterprise software. Managing Directors: Domagoj Dolinsek, Ibrahim Imam, Sander van de Rijdt Data Protection Officer: Constantin Köck E-Mail: [email protected] Phone: +43 720 517 136 Copyright © 2019 PlanRadar. All rights reserved. Investors & partners PlanRadar uses web tracking & cookies to provide you with optimal service. By visiting this site, you declare your agreement with this Policy Ok Get started for free About us About Us Press Jobs Blog Events Product Features Pricing Contact Sales Partners Webapp Manual Lega"
+   ],
+   "candidates": [
+    "ATU68109325"
+   ]
+  }
+ },
+ {
+  "country": "AT",
+  "company": "Hello Again",
+  "site": "https://www.helloagain.com",
+  "fetched_at": "2026-12-08T19:36:04+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://www.helloagain.com",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "NO",
+  "company": "Kahoot",
+  "site": "https://kahoot.com",
+  "fetched_at": "2026-12-08T19:36:36+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20190724042516id_/https://kahoot.com/explore/all-about-animal-poop/",
+    "status": 200
+   },
+   {
+    "url": "https://web.archive.org/web/20190724042205id_/https://kahoot.com/explore/all-about-smartphones/",
+    "status": 200
+   },
+   {
+    "url": "https://web.archive.org/web/20190721172439id_/https://kahoot.com/explore/biology-all-about-turkeys/",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "NO",
+  "company": "Cognite",
+  "site": "https://www.cognite.com",
+  "fetched_at": "2026-12-08T19:37:08+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20190408022107id_/https://www.cognite.com/contact-us/",
+    "status": 200
+   },
+   {
+    "url": "https://web.archive.org/web/20200806013716id_/https://www.cognite.com/ja-jp/contact-us",
+    "status": 200
+   },
+   {
+    "url": "https://web.archive.org/web/20200610053009id_/https://www.cognite.com/en/contact-us-today",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "NO",
+  "company": "Tibber",
+  "site": "https://tibber.com/no",
+  "fetched_at": "2026-12-08T19:37:22+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20201127115949id_/https://tibber.com/no/om-oss",
+    "status": 200
+   }
+  ],
+  "found": {
+   "page": "https://tibber.com/no/om-oss#archived-20201127115949",
+   "windows": [
+    "Power-ups og smarte dingser som kan hjelpe våre kunder med å redusere strømforbruket ytterligere. Våre kunder kommer med forespørsler om både produkter og integrasjoner i appen, og vi gjør alt for å oppfylle ønskene deres! Tibber Tribe vokser Vi søker etter spesialister, ingeniører, programmerere, cheerleadere, utviklere og kundeservicethelter – for å nevne noe. Fremfor alt ser vi etter mennesker som jobber lidenskapelig, målrettet, og som aldri blir hindret av en utfordring eller to. Sjekk ut alle ledige stillinger på vår karriereside. Bli med i vår #tibbertribe ⚡️ Jobb med oss Om Tibber Avtalevilkår For utviklere Jobber Google Play App Store Tibber Norge AS, Øyrane 12, 6800 Førde | Org nr 917 245 975 | © 2020"
+   ],
+   "candidates": [
+    "917 245 975"
+   ]
+  }
+ },
+ {
+  "country": "NO",
+  "company": "Oda",
+  "site": "https://oda.com/no",
+  "fetched_at": "2026-12-08T19:37:40+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://oda.com/no",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "NO",
+  "company": "Vipps MobilePay",
+  "site": "https://vippsmobilepay.com",
+  "fetched_at": "2026-12-08T19:40:46+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://vippsmobilepay.com",
+    "status": 0
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "NO",
+  "company": "Xeneta",
+  "site": "https://www.xeneta.com",
+  "fetched_at": "2026-12-08T19:41:06+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20190724121501id_/https://www.xeneta.com/contact?hsLang=en",
+    "status": 200
+   }
+  ],
+  "found": {
+   "page": "https://www.xeneta.com/contact?hsLang=en#archived-20190724121501",
+   "windows": [
+    "Contact us Home Page For Shippers For Freight Forwarders Products Start Here Sign in Contact Us Get in touch. We'd love to hear from you. We have helped many companies save over 50% on their ocean freight spend leading them to gain full transparency and improvements into their entire supply chain. Put Xeneta expertise to work for you! Our Offices Headquarters Xeneta AS Torggata 8 Oslo, NO 0181, Norway +47 21 64 24 10 Hamburg Xeneta GmbH Schauenburgerstraße 10 Hamburg, DE 20095, Germany New York Xeneta LLC 1740 Broadway 15th floor New York, NY 10019, United States Tel: +1 (646) 859-7200 VAT Xeneta AS, NO 915 736 076 Xeneta GmbH, DE 309035921 How can we help you? Back to top Information for... Shippers & BCOs Freight Forwarders & Carriers Knowledge Base XSI® Public Indices Reports Blog Products Methods Resources Customers Xeneta Help Shipping Terms Glossary Quick Start Guide Company About us Careers Press Contact us Terms & Conditions Privacy Policy Newsletter Sign Up Copyright © 2019 Xeneta Youtube LinkedIn Twitter Facebook"
+   ],
+   "candidates": [
+    "NO 915 736 076",
+    "309035921"
+   ]
+  }
+ },
+ {
+  "country": "NO",
+  "company": "AutoStore",
+  "site": "https://www.autostoresystem.com",
+  "fetched_at": "2026-12-08T19:41:37+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20180116225957id_/http://www.autostoresystem.com:80/Contact-Us",
+    "status": 200
+   },
+   {
+    "url": "https://web.archive.org/web/20190609122405id_/https://autostoresystem.com/contact/",
+    "status": 200
+   },
+   {
+    "url": "https://web.archive.org/web/20200807185252id_/https://autostoresystem.com/about-autostore/",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "NO",
+  "company": "Airthings",
+  "site": "https://www.airthings.com",
+  "fetched_at": "2026-12-08T19:42:15+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20200409054134id_/https://www.airthings.com/business/contact",
+    "status": 200
+   },
+   {
+    "url": "https://web.archive.org/web/20201027012759id_/https://www.airthings.com/professionals/contact-us",
+    "status": 200
+   },
+   {
+    "url": "https://web.archive.org/web/20200614120336id_/https://www.airthings.com/da/business/contact",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "NO",
+  "company": "Tripletex",
+  "site": "https://www.tripletex.no",
+  "fetched_at": "2026-12-08T19:42:39+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20201001012442id_/https://www.tripletex.no/ny-om-oss-test/",
+    "status": 200
+   },
+   {
+    "url": "https://web.archive.org/web/20190723014707id_/https://www.tripletex.no/kontakt-oss/",
+    "status": 200
+   }
+  ],
+  "found": {
+   "page": "https://www.tripletex.no/kontakt-oss/#archived-20190723014707",
+   "windows": [
+    "ve webinarer Webinarer Klasseromskurs Youtube-kanal Blogg Kundehistorier Oppstartshjelpen Tips & Triks Kontakt Kontakt oss Om oss Jobb Ansatthistorier Produktinnspill Hjem › Kontakt oss Kontakt oss Ring oss Ring oss på 22 83 60 00 (08.00 -16.00) Tast 1 for Support Tast 2 for Salg Tast 3 for fakturaspørsmål Send oss epost Salg, oppgradering av pakker eller produkter: salg@tripletex.no Fakturaspørsmål: faktura@tripletex.no Support : support@tripletex.no Kurs: kurs@tripletex.no PR/mediekontakt: hege@tripletex.no Spørsmål ang. personvern: personvern@tripletex.no Er du leverandør og skal sende oss faktura: tripletex@ebilag.com Besøk oss Vår besøksadresse er Karenslyst allé 56, 0277 Oslo Org. nr: 914286018 MVA Jeg vil bestille nå Jeg vil prøve gratis Om systemet Faktura og regnskap Lønn og reiseregning Prosjektstyring og timeføring Endringslogg Sikkerhet Personvernerklæring Databehandleravtale Systemsikkerhet Driftsstatus Kontakt Kontakt oss Om oss Ledergruppen Jobb i Tripletex facebook Youtube Instagram linkedin"
+   ],
+   "candidates": [
+    "914286018 MVA"
+   ]
+  }
+ },
+ {
+  "country": "NO",
+  "company": "Fiken",
+  "site": "https://fiken.no",
+  "fetched_at": "2026-12-08T19:43:00+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://fiken.no",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "NO",
+  "company": "PowerOffice",
+  "site": "https://poweroffice.com",
+  "fetched_at": "2026-12-08T19:43:38+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://poweroffice.com",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "NO",
+  "company": "Schibsted",
+  "site": "https://schibsted.com",
+  "fetched_at": "2026-12-08T19:46:47+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://schibsted.com",
+    "status": 0
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "NO",
+  "company": "FINN.no",
+  "site": "https://www.finn.no",
+  "fetched_at": "2026-12-08T19:47:22+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20190103171523id_/https://www.finn.no/auth/login?redirectUrl=https%3A%2F%2Fwww.finn.no%2Fcontact.html%3Fci%3D0%26finnkode%3D91313744%26cacheBuster%3D1546535723057",
+    "status": 200
+   },
+   {
+    "url": "https://web.archive.org/web/20190103172011id_/https://www.finn.no/auth/login?redirectUrl=https%3A%2F%2Fwww.finn.no%2Fcontact.html%3Fci%3D0%26finnkode%3D65117881%26cacheBuster%3D1546536010707",
+    "status": 200
+   },
+   {
+    "url": "https://web.archive.org/web/20190103172204id_/https://www.finn.no/auth/login?redirectUrl=https%3A%2F%2Fwww.finn.no%2Fcontact.html%3Fci%3D0%26finnkode%3D68359145%26cacheBuster%3D1546536123240",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "NO",
+  "company": "Telenor Norge",
+  "site": "https://www.telenor.no",
+  "fetched_at": "2026-12-08T19:48:05+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20191211145055id_/https://www.telenor.no/contact/",
+    "status": 200
+   },
+   {
+    "url": "https://web.archive.org/web/20190723083541id_/https://www.telenor.no/openmind/kontakt/",
+    "status": 200
+   },
+   {
+    "url": "https://web.archive.org/web/20190717075438id_/https://www.telenor.no/om/kontaktoss/index.jsp",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "NO",
+  "company": "DNB",
+  "site": "https://www.dnb.no",
+  "fetched_at": "2026-12-08T19:48:21+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20180816053612id_/https://www.dnb.no/om-oss",
+    "status": 200
+   }
+  ],
+  "found": {
+   "page": "https://www.dnb.no/om-oss#archived-20180816053612",
+   "windows": [
+    "ksjen Lenke Internasjonale finansielle institusjoner Informasjon om KYC/AML og vilkår og betingelser (engelsk) Lenke Generalforsamling Her får du informasjon om generalforsamlingen i DNB. Lenke Facebook Twitter Google+ Skriv ut Privat Konto og kort Lån og eiendom Sparing Forsikring Pensjon Valuta Bedrift Konto, betaling Finansiering Investering Markets Pensjon Forsikring Konsern & Institusjoner Finansiell rådgivning Finansielle markeder Online tjenester Bransje Pensjon, forsikring Om oss Om oss Investor relations Jobb og karriere Presse Samfunnsansvar DNB-konsernet Personvern Hovedkontor: Dronning Eufemias gate 30,0191 Oslo Postadresse: DNB, Postboks 1600 Sentrum, 0021 Oslo Org.nr. DNB ASA: 981 276 957 © DNB Vilkår for bruk Personvern"
+   ],
+   "candidates": [
+    "981 276 957"
+   ]
+  }
+ },
+ {
+  "country": "NO",
+  "company": "Bouvet",
+  "site": "https://www.bouvet.no",
+  "fetched_at": "2026-12-08T19:48:55+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20190717234530id_/https://www.bouvet.no/prosjekter/komplett-selskapsoppsett-med-automatiserte-forretningsprosesser",
+    "status": 200
+   },
+   {
+    "url": "https://web.archive.org/web/20190820234348id_/https://www.bouvet.no/bouvet-deler/utbrudd/min-dag-i-et-konsulentselskap",
+    "status": 200
+   },
+   {
+    "url": "https://web.archive.org/web/20201125163933id_/https://www.bouvet.no/bli-en-av-oss/ledige-stillinger/har-du-lyst-til-a-jobbe-som-integrasjonsutvikler-for-norges-mest-attraktive-it-selskap-381",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "NO",
+  "company": "Visma Norge",
+  "site": "https://www.visma.no",
+  "fetched_at": "2026-12-08T19:51:11+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20200925135529id_/https://www.visma.no/regnskapsbyra/om-oss/",
+    "status": 200
+   },
+   {
+    "url": "https://web.archive.org/web/20200925120040id_/https://www.visma.no/digital-marketing/om-oss/",
+    "status": 0
+   },
+   {
+    "url": "https://web.archive.org/web/20190824181712id_/https://www.visma.no/hrm/kontakt-salg/",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "NO",
+  "company": "Unacast",
+  "site": "https://www.unacast.com",
+  "fetched_at": "2026-12-08T19:52:07+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20181223162554id_/https://www.unacast.com/contact",
+    "status": 200
+   },
+   {
+    "url": "https://web.archive.org/web/20191212212131id_/https://www.unacast.com/about",
+    "status": 200
+   },
+   {
+    "url": "https://web.archive.org/web/20190702042813id_/https://www.unacast.com/about/board",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "NO",
+  "company": "Gelato",
+  "site": "https://www.gelato.com",
+  "fetched_at": "2026-12-08T19:52:44+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20191016165728id_/https://www.gelato.com/de/kontakt/",
+    "status": 200
+   },
+   {
+    "url": "https://web.archive.org/web/20201211053824id_/https://www.gelato.com/fr/contact/",
+    "status": 200
+   },
+   {
+    "url": "https://web.archive.org/web/20201211054123id_/https://www.gelato.com/it/contact/",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "NO",
+  "company": "Sanity",
+  "site": "https://www.sanity.io",
+  "fetched_at": "2026-12-08T19:53:05+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20190407212234id_/https://www.sanity.io/contact",
+    "status": 200
+   }
+  ],
+  "found": {
+   "page": "https://www.sanity.io/contact#archived-20190407212234",
+   "windows": [
+    "Contact Why Sanity? Blog Docs Pricing Plugins Get started Log in Why sanity? Content studio Hosted backend Blog Docs Pricing Plugins Get started Have a question or would like a demo? Our team is happy to answer your questions, discuss your project or give you a demo of Sanity. Fill out the form below and we’ll be in touch as soon as possible. For technical support, please visit our community Slack . Name E-mail Company website Company size 1-10 11-20 21-50 51-100 More than 100 Anything else? Contact me GitHub Join our Slack @sanity_io Youtube Stack Overflow Blog SANITY AS Thorvald Meyers gate 49 0555 Oslo NORWAY hello@sanity.io +47 400 80 600 Data Protection Officer Erik Grinaker dpo@sanity.io Choose Sanity Why Sanity? Use Cases Contact Security and Compliance Terms of Service Privacy Policy Careers Content Studio Built for developers Block editor Real-time Customizable Content Manager Picture perfect Hosted backend GROQ Real time Enterprise CLI Asset pipeline Documentation Introduction Content Studio Data store Front-ends Asset pipeline Reference Github Join our Slack YouTube Stack Overflow Follow @sanity_io Read our Blog Edit Cookie Consent • Security and Compliance • Terms of Service • Privacy Policy • SANITY AS – Thorv. Meyers gate 49 – 0555 Oslo – NORWAY – hello@sanity.io +47 400 80 600 NO918714529MVA"
+   ],
+   "candidates": [
+    "1-10 11-20 21",
+    "NO918714529MVA"
+   ]
+  }
+ },
+ {
+  "country": "NO",
+  "company": "reMarkable",
+  "site": "https://remarkable.com",
+  "fetched_at": "2026-12-08T19:56:37+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20190403181328id_/https://remarkable.com/legal",
+    "status": 200
+   },
+   {
+    "url": "https://web.archive.org/web/20190403181325id_/https://remarkable.com/contact",
+    "status": 0
+   },
+   {
+    "url": "https://web.archive.org/web/20190403181326id_/https://remarkable.com/legal/eula",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "NO",
+  "company": "Strise",
+  "site": "https://www.strise.ai",
+  "fetched_at": "2026-12-08T19:58:05+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20200602000120id_/https://strise.ai/about-us/team",
+    "status": 200
+   },
+   {
+    "url": "https://web.archive.org/web/20200605015201id_/https://strise.ai/about-us/careers",
+    "status": 200
+   },
+   {
+    "url": "https://web.archive.org/web/20200530133547id_/https://strise.ai/about-us/our-vision",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "NO",
+  "company": "Kolonial Tise",
+  "site": "https://tise.com",
+  "fetched_at": "2026-12-08T19:58:23+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://tise.com",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "Gorillas",
+  "site": "https://gorillas.io",
+  "fetched_at": "2026-12-08T19:58:48+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20200608172059id_/https://gorillas.io/imprint/",
+    "status": 200
+   },
+   {
+    "url": "https://web.archive.org/web/20200807041300id_/https://gorillas.io/de/imprint/",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "Lilium",
+  "site": "https://lilium.com",
+  "fetched_at": "2026-12-08T20:01:50+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://lilium.com",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "Volocopter",
+  "site": "https://www.volocopter.com",
+  "fetched_at": "2026-12-08T20:02:14+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20190423203325id_/https://www.volocopter.com/de/imprint/",
+    "status": 200
+   }
+  ],
+  "found": {
+   "page": "https://www.volocopter.com/de/imprint/#archived-20190423203325",
+   "windows": [
+    " Verbot sind ausdrÃ¼cklich vorbehalten. 5. Rechtswirksamkeit dieses Haftungsausschlusses Dieser Haftungsausschluss ist als Teil des Internetangebotes zu betrachten, von dem aus auf diese Seite verwiesen wurde. Sofern Teile oder einzelne Formulierungen dieses Textes der geltenden Rechtslage nicht, nicht mehr oder nicht vollstÃ¤ndig entsprechen sollten, bleiben die Ã¼brigen Teile des Dokumentes in ihrem Inhalt und ihrer GÃ¼ltigkeit davon unberÃ¼hrt. Impressum Volocopter GmbH Zeiloch 20 76646 Bruchsal / Germany Tel: +49 7251 93694-0 Fax: +49 7251 93694-99 E-Mail: info@volocopter.com CEO/GeschÃ¤ftsfÃ¼hrer: Florian Reuter, Jan-Hendrik Boelens, Rene Griemens AG Mannheim â¢ HRB 702987 USt-Id. Nr: DE257583335 Web-Design: The Foreign Office â¢ www.theforeignoffice.co DatenschutzerklÃ¤rung Impressum Copyright Â© 2017 Volocopter GmbH Alle Rechte vorbehalten."
+   ],
+   "candidates": [
+    "DE257583335"
+   ]
+  }
+ },
+ {
+  "country": "DE",
+  "company": "Kontist",
+  "site": "https://kontist.com",
+  "fetched_at": "2026-12-08T20:02:29+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20181130144028id_/https://kontist.com/imprint",
+    "status": 200
+   }
+  ],
+  "found": {
+   "page": "https://kontist.com/imprint#archived-20181130144028",
+   "windows": [
+    "Impressum Produkt Preise Sicherheit Hilfe Konto erÃ¶ffnen Produkt Preise Sicherheit Hilfe Banking App GeschÃ¤ftskonto Mastercard Buchhaltung Durch weitere Benutzung dieser Website stimmst du unseren Cookie-Richtlinien zu. Okay Impressum Kontist GmbH SchÃ¶nhauser Allee 149 10435 Berlin Deutschland Handelsregister: Amtsgericht Charlottenburg HRB 175936 B GeschÃ¤ftsfÃ¼hrung: Christopher Plantener USt. ID Nr. DE306346226 E-Mail: support@kontist.com Telefon: +493031198600 Bei deinen Finanzen kannst du dir keine Ungewissheit erlauben! Mit der Echtzeit-SteuereinschÃ¤tzung und virtuellen Unterkonten hilft dir Kontist, jederzeit deine Finanzen im Blick zu behalten. Kontist GmbH , SchÃ¶nhauser Allee 149 10435 Berlin , Deutschland Impressum AGB Unternehmen Ãber uns Jobs Presse Blog Kontist Preise Integrationen Geplante Features Hilfe Status Kontakt Schreib uns bei Fragen Mon-Don 9-17 Uhr & Fr 9-16 Uhr Video Verifikationen: Mon-Son 8-24 Uhr (+49) 30 311 986 00 support@kontist.com English"
+   ],
+   "candidates": [
+    "DE306346226"
+   ]
+  }
+ },
+ {
+  "country": "DE",
+  "company": "Penta",
+  "site": "https://getpenta.com",
+  "fetched_at": "2026-12-08T20:03:02+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20181015194821id_/https://getpenta.com/de/impressum",
+    "status": 200
+   },
+   {
+    "url": "https://web.archive.org/web/20180822203648id_/https://getpenta.com/de/impressum.html",
+    "status": 200
+   },
+   {
+    "url": "https://web.archive.org/web/20190722031850id_/https://getpenta.com/en/imprint/",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "Nuri",
+  "site": "https://nuri.com",
+  "fetched_at": "2026-12-08T20:03:32+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://nuri.com",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "TIER Mobility",
+  "site": "https://www.tier.app",
+  "fetched_at": "2026-12-08T20:03:50+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20191215070758id_/https://www.tier.app/impressum/",
+    "status": 200
+   }
+  ],
+  "found": {
+   "page": "https://www.tier.app/impressum/#archived-20191215070758",
+   "windows": [
+    "ER Skip to content Get the app How TIER works Where to find us Join our ride! TIER in the city TIER Jobs myTIER Help Contact Partnership with TIER Press Blog Privacy Policy Terms & Conditions Imprint Imprint Angaben gemäß § 5 TMG: Kontakt E-Mail: info@tier.app Tel: +49 30 568 38651 Für Presseanfragen: press@tier.app Für Supportanfragen: support@tier.app Firmenadresse TIER Mobility GmbH c/o WeWork Eichhornstr 3 10785 Berlin Germany Anschrift Büro TIER Mobility GmbH c/o WeWork, 7th Floor Eichhornstr 3 10785 Berlin Germany Geschäftsführer: Die Tier Mobility GmbH wird vertreten durch Lawrence Leuschner Handelsregister: Amtsgericht Charlottenburg, HRB 198977 B Umsatzsteuer-Identifikationsnummer: DE319609697 Hauptsitz der Firma: Berlin, Deutschland Online-Streitbeilegung gemäß Artikel 14 Absatz 1 ODR-VO: Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) zur Verfügung, die unter http://ec.europa.eu/consumers/odr/ verfügbar ist. Wir sind weder verpflichtet noch bereit, an dem Streitschlichtungsverfahren teilzunehmen. TIER Jobs Press Help Privacy Policy Terms & Conditions Imprint X We use cookies in our website. By clicking “Accept”, you consent to the use of the cookies explicitly. Visit Cookie Settings to adjust your preferences. Read More Reject Accept Settings Privacy & Cookies Policy Privacy Overview This website uses cookies to improve your experience while you"
+   ],
+   "candidates": [
+    "DE319609697"
+   ]
+  }
+ },
+ {
+  "country": "DE",
+  "company": "Wirecard",
+  "site": "https://www.wirecard.com",
+  "fetched_at": "2026-12-08T20:04:04+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20190508230408id_/https://www.wirecard.com/legal-notice",
+    "status": 200
+   }
+  ],
+  "found": {
+   "page": "https://www.wirecard.com/legal-notice#archived-20190508230408",
+   "windows": [
+    "s in various industries Case studies Learn more about the success stories of our customers Insights Here we provide you with deep insights - studies, infographics and reports Support Here you will find tutorials and a direct contact to our support team Videos Here you will find tutorials and a direct contact to our support Payment Base Learn more about innovative payment solutions and products by Wirecard Contact us now Contact Legal Notice Wirecard AG Managing Board: Dr. Markus Braun, CEO Alexander von Knoop Jan Marsalek Susanne Steidl Chairman of the Supervisory Board: Wulf Matthias Address: Einsteinring 35 85609 Aschheim Germany Register Number: HRB 169227, Register Court: Munich VAT ID: DE 201591202 Phone: +49 (0) 89 4424–1400 Fax: +49 (0) 89 4424–1500 E-mail: contact@wirecard.com Notification of voting rights to: Fax: +49 (0) 89 4424–1700 Digitize now Wirecard is one of the world´s fastest growing digital platforms for financial commerce. We offer our customers a constantly growing ecosystem of value-added services related to digital payment transactions: online, mobile and at the point of sale. Contact us now Solutions Accepting payments Making payments Industries Digital Retail Travel & mobility Financial services Company About Wirecard Investor Relations Careers Newsroom Social Media Blog Knowledge Hub Overview E-Books & White Papers Case Studies Insights Support Videos Payment Bas"
+   ],
+   "candidates": [
+    "DE 201591202"
+   ]
+  }
+ },
+ {
+  "country": "DE",
+  "company": "Coup",
+  "site": "https://joincoup.com",
+  "fetched_at": "2026-12-08T20:07:01+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://joincoup.com",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "Kreditech",
+  "site": "https://www.kreditech.com",
+  "fetched_at": "2026-12-08T20:07:41+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20180819153406id_/https://www.kreditech.com/imprint/",
+    "status": 200
+   },
+   {
+    "url": "https://web.archive.org/web/20180924211225id_/https://www.kreditech.com/imprint/assets/img/favicon.png",
+    "status": 200
+   },
+   {
+    "url": "https://web.archive.org/web/20180819154134id_/https://www.kreditech.com/contact/",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "DE",
+  "company": "Finanzcheck",
+  "site": "https://www.finanzcheck.de",
+  "fetched_at": "2026-12-08T20:07:56+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20180823101759id_/https://www.finanzcheck.de/impressum/",
+    "status": 200
+   }
+  ],
+  "found": {
+   "page": "https://www.finanzcheck.de/impressum/#archived-20180823101759",
+   "windows": [
+    "eratung 0800 433 88 77 Mo - So von 08 - 20 Uhr Kreditvergleich Kredit Kreditrechner Autokredit Ratenkredit Umschuldung Baufinanzierung Kundenbereich Impressum FFG FINANZCHECK Finanzportale GmbH Winterstraße 2 22765 Hamburg Tel.: 0800 - 433 88 77 E-Mail: kredite@finanzcheck.de Plattform der EU-Kommission zur Online-Streitbeilegung: www.ec.europa.eu/consumers/odr Über das folgende Formular können Sie Kontakt mit uns aufnehmen. Wir werden uns alsbald bei Ihnen melden. Vorname Name Email-Adresse Betreff Ihr Anliegen Absenden Geschäftsführer: Moritz Thiele, Andreas Kupke Tel.: +49 40524769560 Sitz der Gesellschaft: Hamburg HR B: 112 143 Registergericht Hamburg Umsatzsteuer-Identifikationsnummer: DE268753685 Erlaubnis nach § 34c GewO erteilt durch die Freie und Hansestadt Hamburg, Bezirksamt Mitte, Klosterwall 2, 20095 Hamburg. Erlaubnis § 34d GewO: Die FFG FINANZCHECK Finanzportale GmbH ist Versicherungsmakler mit Erlaubnispflicht nach § 34d Abs. 1 GewO. Registrierungsnummer D-9B78-8OV8Y-17 Versicherungsvermittlerregister: www.vermittlerregister.info Aufsichtsbehörde für die Erlaubnis nach § 34d Gewerbeordnung: Handelskammer Hamburg Adolphsplatz 1 20457 Hamburg www.hk24.de Beteiligungen: Die FFG FINANZCHECK Finanzportale GmbH hält keine unmittelbaren oder mittelbaren Beteiligungen an einem Versicherungsunternehmen. Kein Versicherungsunternehmen hält unmittelbare oder mittelbare Beteiligungen a"
+   ],
+   "candidates": [
+    "DE268753685"
+   ]
+  }
+ },
+ {
+  "country": "DE",
+  "company": "Movinga",
+  "site": "https://www.movinga.de",
+  "fetched_at": "2026-12-08T20:08:10+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20190716160458id_/https://www.movinga.de/impressum",
+    "status": 200
+   }
+  ],
+  "found": {
+   "page": "https://www.movinga.de/impressum#archived-20190716160458",
+   "windows": [
+    "Movinga | Impressum 0800 724 5068 FAQ Anmelden Umzug planen IMPRESSUM Movinga GmbH Perleberger StraÃe 42 Â 10559Â Berlin Â +49 30 56 83 96 30 â service@movinga.de Handelsregister Amtsgericht Berlin (Charlottenburg), HRB 167739 USt-IdNr. DE301407018 GeschÃ¤ftsfÃ¼hrung Finn Age HÃ¤nsel Verantwortlicher fÃ¼r journalistisch-redaktionelle Inhalte gem. Â§ 55 II RstV: Finn Age HÃ¤nsel (Anschrift wie oben) Datenschutzbeauftragte: Tanja Voigt Kontakt:Â datenschutz@movinga.com GeschÃ¤ftszeiten Mo â Fr:Â 07:30 UhrÂ bis 21:00 Uhr Sa: Â Â Â Â Â Â Â Â Â 08:00 UhrÂ bis 18:00 Uhr RECHTSHINWEIS: Alle Rechte sind vorbehalten, soweit nicht ausdrÃ¼cklich etwas anderes angegeben wird. Bei Zitaten wird um Quellenangabe gebeten. Alle Inhalte vermitteln lediglich einen unverbindlichen Ãberblick Ã¼ber die Movinga GmbH. FÃ¼r die Richtigkeit, VollstÃ¤ndigkeit oder AktualitÃ¤t der Daten wird keine GewÃ¤hr Ã¼bernommen. Dies betrifft auch die Hyperlinks. Ãnder"
+   ],
+   "candidates": [
+    "DE301407018"
+   ]
+  }
+ },
+ {
+  "country": "DE",
+  "company": "smacc",
+  "site": "https://www.smacc.io",
+  "fetched_at": "2026-12-08T20:08:25+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20190822203606id_/https://www.smacc.io/en/imprint/",
+    "status": 200
+   }
+  ],
+  "found": {
+   "page": "https://www.smacc.io/en/imprint/#archived-20190822203606",
+   "windows": [
+    "Imprint - SMACC Toggle navigation Login About Us Login Imprint SMACC GmbH Albert-Einstein-Ring 11 14532 Kleinmachnow 030-209970-0 contact@smacc.io Eingetragen im Handelsregister am Amtsgericht Potsdam HRB 28233 P Vertreten durch die Geschäftsführer: Dr. Ulrich Erxleben und Janosch Novak Umsatzsteuer-Identifikationsnummer gem. §27a Umsatzsteuergesetz: DE301637191 Home About Us Career Contact Terms & Conditions Privacy Solutions A/P Automation Full Service AI Data Capturing (Hypatos) Resources SMACC API Support +49 30 2099 700 service@smacc.io English Deutsch © SMACC GmbH, Imprint Close Full Name Email Phone Company Size Your Business Size (required) Start-up/Micro (1-10 Employees) Small Business (11-150 Employees) Enterprise (>150 Employees) Tax Advisor Please leave this field empty."
+   ],
+   "candidates": [
+    "DE301637191"
+   ]
+  }
+ },
+ {
+  "country": "DE",
+  "company": "Number26",
+  "site": "https://number26.de",
+  "fetched_at": "2026-12-08T20:08:57+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://number26.de",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "AT",
+  "company": "Bikemap",
+  "site": "https://www.bikemap.net",
+  "fetched_at": "2026-12-08T20:11:57+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://www.bikemap.net",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "AT",
+  "company": "wikifolio",
+  "site": "https://www.wikifolio.com",
+  "fetched_at": "2026-12-08T20:12:26+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20180624044625id_/https://www.wikifolio.com/en/int/imprint",
+    "status": 200
+   }
+  ],
+  "found": {
+   "page": "https://www.wikifolio.com/en/int/imprint#archived-20180624044625",
+   "windows": [
+    "Legal notice and ownership structure | wikifolio.com +49 (0) 211 247 907 70 Germany Austria Switzerland International (beta) Menu Close Menu Log in How it works Discover wikifolios About us Help Blog Search Advanced search Close Search Log in Register +49 (0) 211 247 907 70 Germany Austria Switzerland International (beta) Legal Notice wikifolio Financial Technologies AG is the media owner and publisher of the website www.wikifolio.com. wikifolio Financial Technologies AG VAT ID No. ATU64383214 Company Register No. 311504 w Register Court Vienna Registered office: Austria, 1090 Vienna, Berggasse 31 office@wikifolio.com Member of the WKÖ, Vienna Chamber of Commerce Auhorization: Services in the field of automated data processing and information technology Occupational group: IT Services Specialist group: Business Consulting and Information Technology Supervisory Authority: Municipal District Office of the I. District Trade Act: www.ris.bka.gv.at Company Management Andreas Kern, CEO and Founder of wikifolio.com Company shares Group of investors around Speed Invest, Austria (24%) VHB ventures, Germany (16%) Andreas Kern, Founder & CEO (12%) PostFinance AG, Switzerland (11%) NewAlpha "
+   ],
+   "candidates": [
+    "ATU64383214"
+   ]
+  }
+ },
+ {
+  "country": "AT",
+  "company": "payolution",
+  "site": "https://www.payolution.com",
+  "fetched_at": "2026-12-08T20:13:23+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://www.payolution.com",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "AT",
+  "company": "Shpock (Finderly)",
+  "site": "https://www.shpock.at",
+  "fetched_at": "2026-12-08T20:14:07+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://www.shpock.at",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "NO",
+  "company": "Kolonial.no",
+  "site": "https://kolonial.no",
+  "fetched_at": "2026-12-08T20:17:12+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://kolonial.no",
+    "status": 0
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "NO",
+  "company": "Vipps",
+  "site": "https://www.vipps.no",
+  "fetched_at": "2026-12-08T20:17:45+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20190716191513id_/https://www.vipps.no/om-oss/",
+    "status": 200
+   }
+  ],
+  "found": {
+   "page": "https://www.vipps.no/om-oss/#archived-20190716191513",
+   "windows": [
+    "i bruk ny teknologi og samarbeidet med andre. Det er mange systemer og ulike interesser som skal spille på lag for at folk skal kunne vippse penger seg imellom, betale i butikken eller logge seg inn for å sjekke selvangivelsen på en trygg og rask måte. I dag er Vipps det ledende selskapet innen smartbetaling i Norge. Gjennom sammenslåingen med BankID og BankAxept leverer vi også en rekke andre betalingsløsninger for person til bedrift, netthandel, faktura og betaling i butikk. Og mer skal det bli, i inn- og utland! Vi er et norsk selskap som drar nytte av å være en del av et samfunn som raskt tar i bruk ny teknologi. Det er derfor vi kan tilby forenkling i verdensklasse. Organisasjonsnummer 918 713 867 Pressekontakt Har du mediehenvendelser om Vipps? Kontakt vår Vipps-entusiast. Pressemeldinger finner du på NTB . Hanne Nordstrøm-Næss hanne@vipps.no +47 909 10 895 Vipps bryr seg Vi jobber for mangfold - Hun spanderer Vi vippser lyspunkt sammen med Petter Uteligger Vipps Hent logoer og retningslinjer for bruk BankAxept Hent logoer og retningslinjer for bruk BankID Hent logoer og retningslinjer for bruk Vil du være med å skape forenkling i verdensklasse? Betaling og identifisering blir befriende enkelt med Vipps. Vil du hjelpe oss å gjøre livet enda lettere for folk og bedrifter? Se ledige stillinger i Vipps Vi vil bli bedre! I Vipps ønsker vi hele tiden å forbedre oss. Har du en tilbakemeld"
+   ],
+   "candidates": [
+    "918 713 867"
+   ]
+  }
+ },
+ {
+  "country": "NO",
+  "company": "Sbanken",
+  "site": "https://sbanken.no",
+  "fetched_at": "2026-12-08T20:18:00+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20190730143323id_/https://sbanken.no/om-oss/kunde/",
+    "status": 200
+   }
+  ],
+  "found": {
+   "page": "https://sbanken.no/om-oss/kunde/#archived-20190730143323",
+   "windows": [
+    ". Hvordan kan jeg ta ut penger fra kontoen min? Du kan ta ut penger i butikk eller i minibank. Hvis du ikke har kort fra Sbanken, kan du ta ut penger ved å overføre til en konto i en annen bank du har kort i. Hjalp dette svaret deg? Ja Nei Hva savnet du? Avbryt Takk for tilbakemeldingen din! Dette hjelper oss til å gjøre banken bedre. Søk i alle spørsmål Søk Snarveier Open banking Bli kunde Aktuelt Offisielle kanaler Priser Kontakt Hjelp og kontakt Sperre kort Klage Ledige stillinger For media Juridisk Bruk av cookies Brukervilkår Personvernerklæring Kontakt oss 06 – 24, alle dager 55 26 00 00 Facebook - Sbanken Twitter - Sbanken Linkedin - Sbanken Instagram - Sbanken © Org.nr. Sbanken ASA: 915287700 2019-07-30T16:33:24 - 4"
+   ],
+   "candidates": [
+    "915287700"
+   ]
+  }
+ },
+ {
+  "country": "NO",
+  "company": "Bank Norwegian",
+  "site": "https://www.banknorwegian.no",
+  "fetched_at": "2026-12-08T20:18:44+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/20190821195337id_/https://www.banknorwegian.no/c/kundeservice/kontakt-oss/",
+    "status": 200
+   },
+   {
+    "url": "https://web.archive.org/web/20180817225507id_/https://www.banknorwegian.no/OmOss",
+    "status": 200
+   },
+   {
+    "url": "https://web.archive.org/web/20190821204137id_/https://www.banknorwegian.no/OmOss/Styret",
+    "status": 200
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "NO",
+  "company": "Easee",
+  "site": "https://easee.com",
+  "fetched_at": "2026-12-08T20:20:28+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://easee.com",
+    "status": 0
+   }
+  ],
+  "found": null
+ },
+ {
+  "country": "NO",
+  "company": "Huddly",
+  "site": "https://www.huddly.com",
+  "fetched_at": "2026-12-08T20:22:09+00:00",
+  "tried": [
+   {
+    "url": "https://web.archive.org/web/2019id_/https://www.huddly.com",
+    "status": 200
    }
   ],
   "found": null
